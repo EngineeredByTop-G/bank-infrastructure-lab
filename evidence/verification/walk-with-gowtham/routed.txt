@@ -1,0 +1,22 @@
+lab-plan ROUTED_FIXTURE runs/20261220T231637087-0e8a7774
+Plan: 19 to add, 0 to change, 0 to destroy.
+PASS lab-plan
+PASS runs/20261220T231637087-0e8a7774/manifest.json
+Routed build 1
+lab-up ROUTED_FIXTURE runs/20261220T231637913-194acd03
+PASS lab-up
+PASS runs/20261220T231637913-194acd03/manifest.json
+lab-test ROUTED_FIXTURE runs/20261220T231650946-4cbdfb83
+No changes. Your infrastructure matches the configuration.
+realpath(<build>/bin/Release/net10.0/Portfolio.dll) failed: Permission denied
+The user's home directory could not be determined. Set the 'DOTNET_CLI_HOME' environment variable to specify the directory to use.
+System.IO.InvalidDataException: service startup
+   at Check.Require(Boolean ok, String name) in <build>/integration/Run.cs:line 12
+   at Lab.StartServer() in <build>/change-lab/Lab.cs:line 93
+   at Lab.Preflight(Boolean withdraw) in <build>/change-lab/Lab.cs:line 302
+   at Program.<Main>$(String[] args) in <build>/integration/Program.cs:line 36
+FAIL runs/20261220T231650946-4cbdfb83/manifest.json
+lab-down ROUTED_FIXTURE runs/20261220T231652181-86d8da86
+Destroy complete! Resources: 19 destroyed.
+PASS lab-down
+PASS runs/20261220T231652181-86d8da86/manifest.json

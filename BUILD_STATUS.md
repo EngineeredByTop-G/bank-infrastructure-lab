@@ -4,7 +4,23 @@
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
 
-## Public 3D portfolio · 20 December 2026 UTC
+## Walk With Gowtham · 20 December 2026 UTC
+
+[Take the guided tour](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Try the projects](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects) · [Make the decisions](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [See the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)
+
+The public browser model uses a rigged 3D presenter, a generated character texture and particle effects. The original personal photo and video references stay outside the published files. Voice is optional and uses the device’s speech synthesis. Written dialogue remains available. Reduced motion and a static fallback preserve both paths through the lab.
+
+| Release check | Result |
+|---|---|
+| Portable programs | **PASS** on a clean Linux export with `make doctor bootstrap verify sanitize recompute`. R01–R17, N01–N16 and F01–F20 passed, including 100 paired seeds, file and UDP replay, the manual pause, four integrated outcomes and the instrumented C++ test. The expected failure of the totals-only control was observed. [Native transcript](evidence/verification/walk-with-gowtham/verify.txt) |
+| Isolated routing | **PASS** on the [second invocation](evidence/verification/walk-with-gowtham/routed-check.txt) of `bash tools/routed-release.sh`. Both cycles removed 19 resources and no bp80 namespaces remained. The [first attempt](evidence/verification/walk-with-gowtham/routed.txt) removed its resources when the service could not traverse the private build directory. The rerun used the unprivileged build owner for the service and a writable .NET home. Folder permissions stayed unchanged. |
+| Integrated event 19 | **PASS** in [run 20261220T231825219-530e5480](evidence/verification/walk-with-gowtham/story.json). The [fresh measurements](evidence/verification/walk-with-gowtham/metrics.json) show a verified route at 561.3 ms, a verified commit at 621.2 ms, one of three early reads missed and zero outstanding writes. Replay restored eligibility without a second credit. The interactive tour keeps its original recording and its original timings. |
+| Data integrity | **PASS** on eight Node tests. Python checked 1,489 files in 77 manifests and verified the digest of 87 native inputs. The native recomputation produced byte-identical results for 108 UDP trials. |
+| Browser | **PASS** at 320, 390, 768, 1024 and 1440 px. Tested guided and independent entry, 3D walking and presentation, camera controls, project controls, seven correct and seven incorrect responses, four recorded outcomes, results navigation, static mode and all twelve chart configurations. The browser reported no page or HTTP errors. The local browser reported active speech synthesis, and autoplay advanced after pause and resume. Narration quality and voice selection depend on the visitor’s browser. |
+
+Follow the browser and data reproduction commands below. Repeat the network gate in the dedicated Ubuntu guest using the [Change Lab instructions](change-lab/README.md). For a private temporary checkout, pass the build owner’s numeric UID and GID as `LAB_UID` and `LAB_GID` and point `DOTNET_CLI_HOME` to a directory writable by that user. The saved transcripts replace the temporary build path with `<build>`.
+
+## Earlier public 3D portfolio · 20 December 2026 UTC
 
 [Open the lab](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Play the incident](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Investigate](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [Public source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
 

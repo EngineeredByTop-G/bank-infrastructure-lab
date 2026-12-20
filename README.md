@@ -1,10 +1,10 @@
-# The missing 19th event
+# Walk With Gowtham · The missing 19th event
 
 [![Explore the banking infrastructure lab in 3D](web/preview.jpg)](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/)
 
-**[Open the 3D lab](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Play the incident](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Investigate](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [Explore the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)**
+**[Open the 3D lab](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Start guided tour](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Investigate](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [Explore the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)**
 
-A synthetic banking infrastructure portfolio by [Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G). The public site runs an interactive model in your browser. The native programs, fixtures and recorded results are included here.
+A synthetic banking infrastructure portfolio by [Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G). Choose the animated tour with optional device narration or try the three [independent browser experiments](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects). The character is a 3D interpretation built from a generated reference texture. The web experience uses synthetic data. The native programs, fixtures and recorded results are included here.
 
 | System | Try it in your browser | Run it from the repository root in Ubuntu |
 |---|---|---|
