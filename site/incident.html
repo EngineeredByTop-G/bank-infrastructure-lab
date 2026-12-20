@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The missing nineteenth event · Gowtham Gowda Nagaraju</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Gowtham Gowda Nagaraju</a><nav aria-label="Projects"><a href="register.html">Register</a><a href="change.html">Change Lab</a><a href="feed.html">Feed Recovery</a><a href="incident.html">Incident ↗</a></nav></header>
+<main id="main"><div class="kicker">London &nbsp; / &nbsp; 04 / Five-minute demonstration</div><h1>The missing nineteenth event</h1><p class="lead">One instruction. One lost response. Four decisions.</p><p class='meta'>ROUTED_FIXTURE · FOUR_MEMBER_FIXTURE · <a href='../evidence/examples/20261220T212646605-51a1db1f/manifest.json'>PASS ↗</a></p>
+<p>TX19 commits before its reply is dropped. The service finds EV19 by instruction ID. Both feed legs deliberately withhold it. Only a new evaluation can approve the request after replay.</p>
+<ol><li><strong>HOLD_RECONCILIATION</strong><br>Official 48 · mirror cursor 18 · head 18</li><li><strong>HOLD_INSUFFICIENT</strong><br>Official 48 · mirror cursor 18 · head 18</li><li><strong>PENDING_SYNC</strong><br>Official 51 · mirror cursor 18 · head 19</li><li><strong>ELIGIBLE</strong><br>Official 51 · mirror cursor 19 · head 19</li></ol><pre>make story</pre>
+<p><a href='../evidence/examples/20261220T212646605-51a1db1f/story.json'>Case record</a> · <a href='../evidence/examples/20261220T212646605-51a1db1f/instruction.json'>Receipt</a> · <a href='../evidence/examples/20261220T212646605-51a1db1f/pause/gaps.json'>Gap</a> · <a href='../evidence/examples/20261220T212646605-51a1db1f/resume/ordered.csv'>Released stream</a> · <a href='../evidence/examples/20261220T212646605-51a1db1f/timeline.csv'>Probe log</a></p>
+<h2>What changes the decision?</h2>
+<p>Keep the same transfer and change the evidence available to the operator. Expand a case to see its command and recorded decision.</p>
+<section class="outcomes" aria-label="Compare four outcomes">
+<article><span class="kicker">SIMULATED</span>
+<h3>Replay succeeds</h3><strong>ELIGIBLE</strong>
+<p>Mirror 19 · head 19</p><p>The missing credit arrives once. A second copy has no economic effect.</p>
+<details><summary>Inspect the run</summary><pre>make story</pre>
+<p><a href='../evidence/examples/20261220T212656417-43db785a/story.json'>Evaluation record</a> · <a href='../evidence/examples/20261220T212656417-43db785a/manifest.json'>Checksums</a></p>
+<small>Evaluation 8e00d79d80cd400598b0baf257f1beff</small></details></article>
+<article><span class="kicker">SIMULATED</span>
+<h3>Replay is unavailable</h3><strong>PENDING_SYNC</strong>
+<p>Mirror 18 · head 19</p><p>The service confirms 19. Two attempts fail to retrieve the last event.</p>
+<details><summary>Inspect the run</summary><pre>make story-unavailable</pre>
+<p><a href='../evidence/examples/20261220T212649040-7f22cd65/story.json'>Evaluation record</a> · <a href='../evidence/examples/20261220T212649040-7f22cd65/manifest.json'>Checksums</a></p>
+<small>Evaluation 3ee0192e3f0f478280dd36135d1c51ef</small></details></article>
+<article><span class="kicker">SIMULATED</span>
+<h3>A copy changes amount</h3><strong>HOLD_CONFLICT</strong>
+<p>Mirror 18 · head 19</p><p>Two payloads claim the same identity. The mirror keeps its last trusted position.</p>
+<details><summary>Inspect the run</summary><pre>make story-conflict</pre>
+<p><a href='../evidence/examples/20261220T212651404-467e4a47/story.json'>Evaluation record</a> · <a href='../evidence/examples/20261220T212651404-467e4a47/manifest.json'>Checksums</a></p>
+<small>Evaluation 4c326121b4104a65abd5b6a22cc85539</small></details></article>
+<article><span class="kicker">SIMULATED</span>
+<h3>The ending signal is lost</h3><strong>PENDING_SYNC</strong>
+<p>Mirror 19 · head unknown</p><p>Both books agree. The desk still needs independent evidence that the stream is current.</p>
+<details><summary>Inspect the run</summary><pre>make story-no-head</pre>
+<p><a href='../evidence/examples/20261220T212653943-6d7c9bf9/story.json'>Evaluation record</a> · <a href='../evidence/examples/20261220T212653943-6d7c9bf9/manifest.json'>Checksums</a></p>
+<small>Evaluation 3306b95f297d489f980ddbe6d56b74b5</small></details></article>
+</section>
+<p><a href='../docs/demo.md'>Five-minute interview script</a> · <a href='../integration/Story.cs'>Integration runner</a></p></main>
+<footer>Personal engineering lab · Synthetic holdings · Local evidence
+<p>Codex implemented and ran these experiments from Gowtham’s brief. Owner demonstration and independent review remain open. <a href="../docs/engineering-log.md">Engineering log</a></p></footer></body></html>

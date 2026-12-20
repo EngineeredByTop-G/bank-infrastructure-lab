@@ -1,0 +1,15 @@
+{
+  "listener_stopped": {
+    "route": "primary",
+    "answered": false
+  },
+  "restarted": {
+    "route": "primary",
+    "answered": true
+  },
+  "paths_down": {
+    "route": "none",
+    "answered": false
+  },
+  "collector": "verified"
+}

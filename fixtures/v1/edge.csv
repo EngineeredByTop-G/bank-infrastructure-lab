@@ -1,0 +1,6 @@
+stream_id,epoch,as_of_seq,asset,account,units
+S1,E1,18,FUND,A,48
+S1,E1,18,FUND,B,32
+S1,E1,18,FUND,D,0
+S1,E1,18,FUND,E,
+S1,E1,18,BOND,A,2

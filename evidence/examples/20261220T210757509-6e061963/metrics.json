@@ -1,0 +1,21 @@
+{
+  "profile": "SIMULATED",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "reads": 16,
+  "answers": 15,
+  "writes": 7,
+  "acknowledgements": 6,
+  "rejected": 0,
+  "unknown_replies": 1,
+  "early_reads_missed": 0,
+  "early_reads_planned": 3,
+  "recovery": "VERIFIED",
+  "unresolved_lower_bound_ms": null,
+  "unique_verified": 6,
+  "outstanding": 0,
+  "oldest_pending_ms": 0,
+  "max_observed_intercommit_ms": 1233.3276000000005,
+  "verified_route_ms": 587.2801999999992,
+  "first_verified_commit_ms": 1040.4854999999989,
+  "elapsed_ms": 15013.639
+}

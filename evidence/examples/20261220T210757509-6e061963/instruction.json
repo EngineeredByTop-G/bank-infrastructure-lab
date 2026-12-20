@@ -1,0 +1,39 @@
+{
+  "request": {
+    "stream": "S1",
+    "epoch": "E1",
+    "seq": 19,
+    "event_id": "EV19",
+    "instruction_id": "TX19",
+    "asset": "FUND",
+    "from": "B",
+    "to": "A",
+    "units": 3
+  },
+  "lost": null,
+  "lookup": {
+    "state": "COMMITTED",
+    "reason": null,
+    "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+    "event_id": "EV19",
+    "seq": 19
+  },
+  "retry": {
+    "state": "COMMITTED",
+    "reason": null,
+    "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+    "event_id": "EV19",
+    "seq": 19
+  },
+  "actual": {
+    "stream": "S1",
+    "epoch": "E1",
+    "seq": 19,
+    "event_id": "EV19",
+    "instruction_id": "TX19",
+    "asset": "FUND",
+    "from": "B",
+    "to": "A",
+    "units": 3
+  }
+}

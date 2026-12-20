@@ -1,0 +1,5 @@
+seq,event,origin,trigger,cursor,A,B,C
+16,EV16,replay,replay,16,45,35,20
+17,EV17,replay,replay,17,45,32,23
+18,EV18,replay,replay,18,48,32,20
+19,EV19,replay,replay,19,51,29,20

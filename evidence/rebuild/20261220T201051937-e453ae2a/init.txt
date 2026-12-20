@@ -1,0 +1,9 @@
+Initializing the backend...
+Initializing modules...
+- endpoint in modules/endpoint
+- router in modules/router
+- segment in modules/segment
+Initializing provider plugins...
+- terraform.io/builtin/terraform is built in to Terraform
+
+Terraform has been successfully initialized!

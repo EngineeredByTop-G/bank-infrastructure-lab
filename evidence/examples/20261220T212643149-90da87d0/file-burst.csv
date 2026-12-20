@@ -1,0 +1,13 @@
+ordinal,leg,seq,action,cursor,state,A,B,C,pending,bytes,duplicates,late,head,missing,elapsed_us
+1,feed_a,16,received,16,SYNCING,45,35,20,0,0,0,0,-,,975
+2,feed_b,16,duplicate,16,SYNCING,45,35,20,0,0,1,0,-,,981
+3,feed_a,17,publisher_omission,16,SYNCING,45,35,20,0,0,1,0,-,,982
+4,feed_b,17,publisher_omission,16,SYNCING,45,35,20,0,0,1,0,-,,983
+5,feed_a,18,publisher_omission,16,SYNCING,45,35,20,0,0,1,0,-,,984
+6,feed_b,18,publisher_omission,16,SYNCING,45,35,20,0,0,1,0,-,,984
+7,feed_a,19,buffered,16,GAPPED,45,35,20,1,33,1,0,-,17-18 ,989
+8,feed_b,19,duplicate,16,GAPPED,45,35,20,1,33,2,0,-,17-18 ,993
+9,control,19,manifest,16,GAPPED,45,35,20,1,33,2,0,19,17-18 ,994
+10,replay,17,request,16,GAPPED,45,35,20,1,33,2,0,19,17-18 ,995
+11,replay,17,repaired,19,CURRENT_THROUGH(19),51,29,20,0,0,2,0,19,,1035
+12,control,19,finish,19,CURRENT_THROUGH(19),51,29,20,0,0,2,0,19,,1036

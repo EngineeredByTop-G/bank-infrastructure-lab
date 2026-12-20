@@ -1,0 +1,21 @@
+hostname r${id}
+%{ for ifname,cost in links ~}
+interface ${ifname}
+ ip ospf area 0.0.0.0
+%{ if cost > 0 ~}
+ ip ospf network point-to-point
+ ip ospf cost ${cost}
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+%{ endif ~}
+!
+%{ endfor ~}
+router ospf
+ ospf router-id 10.255.0.${id}
+ timers throttle spf 20 50 500
+%{ for ifname,cost in links ~}
+%{ if cost == 0 ~}
+ passive-interface ${ifname}
+%{ endif ~}
+%{ endfor ~}
+!

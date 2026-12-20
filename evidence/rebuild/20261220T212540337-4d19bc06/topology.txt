@@ -1,0 +1,302 @@
+---r1---
+hostname r1
+interface a12
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 10
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface b13
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 30
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface west
+ ip ospf area 0.0.0.0
+!
+router ospf
+ ospf router-id 10.255.0.1
+ timers throttle spf 20 50 500
+ passive-interface west
+!
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.255.0.2        1 Full/-          10.185s            3.813s 10.80.10.2      a12:10.80.10.1                       2     0     0
+10.255.0.3        1 Full/-          4.617s             3.381s 10.80.10.10     b13:10.80.10.9                       2     0     0
+
+Codes: K - kernel route, C - connected, S - static, R - RIP,
+       O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+O   10.80.0.0/24 [110/10] is directly connected, west, weight 1, 00:00:10
+O   10.80.10.0/30 [110/10] is directly connected, a12, weight 1, 00:00:10
+O>* 10.80.10.4/30 [110/20] via 10.80.10.2, a12, weight 1, 00:00:00
+O   10.80.10.8/30 [110/30] is directly connected, b13, weight 1, 00:00:10
+O>* 10.80.10.12/30 [110/50] via 10.80.10.2, a12, weight 1, 00:00:00
+O>* 10.80.20.0/24 [110/30] via 10.80.10.2, a12, weight 1, 00:00:00
+a12 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.1/30, Broadcast 10.80.10.3, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.1, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.552s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b13 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.9/30, Broadcast 10.80.10.11, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.1, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.552s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+west is up
+  ifindex 4, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.0.1/24, Broadcast 10.80.0.255, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.1, Network Type BROADCAST, Cost: 10
+  Transmit Delay is 1 sec, State Waiting, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: <None>
+  Timer intervals configured, Hello 10s, Dead 40s, Wait 40s, Retransmit 5
+    No Hellos (Passive interface)
+  Neighbor Count is 0, Adjacent neighbor count is 0
+
+10.80.0.0/24 dev west proto kernel scope link src 10.80.0.1 
+10.80.10.0/30 dev a12 proto kernel scope link src 10.80.10.1 
+10.80.10.4/30 nhid 20 via 10.80.10.2 dev a12 proto ospf metric 20 
+10.80.10.8/30 dev b13 proto kernel scope link src 10.80.10.9 
+10.80.10.12/30 nhid 20 via 10.80.10.2 dev a12 proto ospf metric 20 
+10.80.20.0/24 nhid 20 via 10.80.10.2 dev a12 proto ospf metric 20 
+---r2---
+hostname r2
+interface a12
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 10
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface a24
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 10
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+router ospf
+ ospf router-id 10.255.0.2
+ timers throttle spf 20 50 500
+!
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.255.0.1        1 Full/-          10.226s            3.512s 10.80.10.1      a12:10.80.10.2                       3     0     0
+10.255.0.4        1 Full/-          10.226s            3.156s 10.80.10.6      a24:10.80.10.5                       1     0     0
+
+Codes: K - kernel route, C - connected, S - static, R - RIP,
+       O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+O>* 10.80.0.0/24 [110/20] via 10.80.10.1, a12, weight 1, 00:00:04
+O   10.80.10.0/30 [110/10] is directly connected, a12, weight 1, 00:00:11
+O   10.80.10.4/30 [110/10] is directly connected, a24, weight 1, 00:00:11
+O>* 10.80.10.8/30 [110/40] via 10.80.10.1, a12, weight 1, 00:00:04
+O>* 10.80.10.12/30 [110/40] via 10.80.10.6, a24, weight 1, 00:00:04
+O>* 10.80.20.0/24 [110/20] via 10.80.10.6, a24, weight 1, 00:00:04
+a12 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.2/30, Broadcast 10.80.10.3, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.2, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.772s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+a24 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.5/30, Broadcast 10.80.10.7, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.2, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.772s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+
+10.80.0.0/24 nhid 15 via 10.80.10.1 dev a12 proto ospf metric 20 
+10.80.10.0/30 dev a12 proto kernel scope link src 10.80.10.2 
+10.80.10.4/30 dev a24 proto kernel scope link src 10.80.10.5 
+10.80.10.8/30 nhid 15 via 10.80.10.1 dev a12 proto ospf metric 20 
+10.80.10.12/30 nhid 16 via 10.80.10.6 dev a24 proto ospf metric 20 
+10.80.20.0/24 nhid 16 via 10.80.10.6 dev a24 proto ospf metric 20 
+---r3---
+hostname r3
+interface b13
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 30
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface b34
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 30
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+router ospf
+ ospf router-id 10.255.0.3
+ timers throttle spf 20 50 500
+!
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.255.0.1        1 Full/-          4.703s             3.467s 10.80.10.9      b13:10.80.10.10                      2     0     0
+10.255.0.4        1 Full/-          9.887s             3.111s 10.80.10.14     b34:10.80.10.13                      1     0     0
+
+Codes: K - kernel route, C - connected, S - static, R - RIP,
+       O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+O>* 10.80.0.0/24 [110/60] via 10.80.10.14, b34, weight 1, 00:00:00
+O>* 10.80.10.0/30 [110/50] via 10.80.10.14, b34, weight 1, 00:00:00
+O>* 10.80.10.4/30 [110/40] via 10.80.10.14, b34, weight 1, 00:00:00
+O   10.80.10.8/30 [110/30] is directly connected, b13, weight 1, 00:00:10
+O   10.80.10.12/30 [110/30] is directly connected, b34, weight 1, 00:00:10
+O>* 10.80.20.0/24 [110/40] via 10.80.10.14, b34, weight 1, 00:00:00
+b13 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.10/30, Broadcast 10.80.10.11, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.3, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.294s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b34 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.13/30, Broadcast 10.80.10.15, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.3, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.295s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+
+10.80.0.0/24 nhid 14 via 10.80.10.14 dev b34 proto ospf metric 20 
+10.80.10.0/30 nhid 14 via 10.80.10.14 dev b34 proto ospf metric 20 
+10.80.10.4/30 nhid 14 via 10.80.10.14 dev b34 proto ospf metric 20 
+10.80.10.8/30 dev b13 proto kernel scope link src 10.80.10.10 
+10.80.10.12/30 dev b34 proto kernel scope link src 10.80.10.13 
+10.80.20.0/24 nhid 14 via 10.80.10.14 dev b34 proto ospf metric 20 
+---r4---
+hostname r4
+interface a24
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 10
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface b34
+ ip ospf area 0.0.0.0
+ ip ospf network point-to-point
+ ip ospf cost 30
+ ip ospf hello-interval 1
+ ip ospf dead-interval 4
+!
+interface east
+ ip ospf area 0.0.0.0
+!
+router ospf
+ ospf router-id 10.255.0.4
+ timers throttle spf 20 50 500
+ passive-interface east
+!
+
+Neighbor ID     Pri State           Up Time         Dead Time Address         Interface                        RXmtL RqstL DBsmL
+10.255.0.2        1 Full/-          10.309s            3.690s 10.80.10.5      a24:10.80.10.6                       1     0     0
+10.255.0.3        1 Full/-          9.926s             3.257s 10.80.10.13     b34:10.80.10.14                      1     0     0
+
+Codes: K - kernel route, C - connected, S - static, R - RIP,
+       O - OSPF, I - IS-IS, B - BGP, E - EIGRP, N - NHRP,
+       T - Table, v - VNC, V - VNC-Direct, A - Babel, F - PBR,
+       f - OpenFabric,
+       > - selected route, * - FIB route, q - queued, r - rejected, b - backup
+       t - trapped, o - offload failure
+
+O>* 10.80.0.0/24 [110/30] via 10.80.10.5, a24, weight 1, 00:00:00
+O>* 10.80.10.0/30 [110/20] via 10.80.10.5, a24, weight 1, 00:00:00
+O   10.80.10.4/30 [110/10] is directly connected, a24, weight 1, 00:00:10
+O>* 10.80.10.8/30 [110/50] via 10.80.10.5, a24, weight 1, 00:00:00
+O   10.80.10.12/30 [110/30] is directly connected, b34, weight 1, 00:00:10
+O   10.80.20.0/24 [110/10] is directly connected, east, weight 1, 00:00:10
+a24 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.6/30, Broadcast 10.80.10.7, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.4, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.072s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b34 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.14/30, Broadcast 10.80.10.15, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.4, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.072s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+east is up
+  ifindex 4, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.20.1/24, Broadcast 10.80.20.255, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.4, Network Type BROADCAST, Cost: 10
+  Transmit Delay is 1 sec, State Waiting, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: <None>
+  Timer intervals configured, Hello 10s, Dead 40s, Wait 40s, Retransmit 5
+    No Hellos (Passive interface)
+  Neighbor Count is 0, Adjacent neighbor count is 0
+
+10.80.0.0/24 nhid 22 via 10.80.10.5 dev a24 proto ospf metric 20 
+10.80.10.0/30 nhid 22 via 10.80.10.5 dev a24 proto ospf metric 20 
+10.80.10.4/30 dev a24 proto kernel scope link src 10.80.10.6 
+10.80.10.8/30 nhid 22 via 10.80.10.5 dev a24 proto ospf metric 20 
+10.80.10.12/30 dev b34 proto kernel scope link src 10.80.10.14 
+10.80.20.0/24 dev east proto kernel scope link src 10.80.20.1 
+10.80.20.10 from 10.80.0.10 via 10.80.10.2 dev a12 
+    cache iif west 
+10.80.0.10 from 10.80.20.10 via 10.80.10.5 dev a24 
+    cache iif east 

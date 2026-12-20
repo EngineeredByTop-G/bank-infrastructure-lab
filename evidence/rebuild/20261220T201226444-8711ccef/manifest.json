@@ -1,0 +1,46 @@
+{
+  "run_id": "20261220T201226444-8711ccef",
+  "command": "make lab-up",
+  "start_utc": "2026-12-20T20:12:26.5307552Z",
+  "monotonic_origin": 705402240018,
+  "ticks_per_second": 1000000000,
+  "elapsed_ms": 13887.1792,
+  "profile": "ROUTED_FIXTURE",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "outcome": "PASS",
+  "assertions": [
+    "lab-up"
+  ],
+  "error": null,
+  "source": "434906124ad54d562ddab5d829aca1cccf3283d1d15c19606ee247c6467118d3",
+  "end_source": "434906124ad54d562ddab5d829aca1cccf3283d1d15c19606ee247c6467118d3",
+  "tree": "export",
+  "versions": "10.0.116\n3.45.1\ng\u002B\u002B (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\ncmake version 3.28.3\nTerraform v1.12.2\nfrr\t8.4.4-1.1ubuntu6.8",
+  "host": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64\n12\nMemTotal:        7810252 kB\nmodel name\t: AMD Ryzen 5 7530U with Radeon Graphics",
+  "seed": 1901,
+  "inputs": {
+    "contracts/v1/EV19.sha256": "5a5e8ff7fd0c25ed83309acbc09ff6aa5dd1ffbb00cf8657b83c0430c78ed1cb",
+    "contracts/v1/README.md": "d4f7be3c5c7e6d9bbfc7001682177620bb9891294ab427501460b9de740d6c45",
+    "fixtures/v1/bad-mirror-18.csv": "7d407fbfa347610e2f7870816f77f61b073b03394073ce49fb0312935df6ddc6",
+    "fixtures/v1/committed.csv": "69deeb4818a162141e4b8bbcdb7ee8e50ee87d9788a6d398404159488d3f5cfe",
+    "fixtures/v1/decisions.txt": "7061e5beb04ae78e0ac9c87b97016101f9c5d527d6d0045591b407ff6a57f0cc",
+    "fixtures/v1/edge.csv": "6ac9968c17630ee4c233b02ba876b4f1b5a8db4aa9f9c51954ad9fd9d24c114c",
+    "fixtures/v1/expected-18.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "fixtures/v1/expected-positions.csv": "6a657c6ec1ae4cca1c62c7ad1ce12e0ba7961208cebd722bd39d45ec9c98652a",
+    "fixtures/v1/head.txt": "fa91070621b41f183ac0ee56bcc0671cdc0bcfca57d31fbb0b6f40c82d2811ce",
+    "fixtures/v1/health.csv": "76d4ba3b20afd9dc7147ece6bd3e094458b3a29ee933e208c5e7d254772ed262",
+    "fixtures/v1/opening.csv": "178e3de4b27653dabc72e8e83b206eedb609162ca51b76d08fb27887c1b553af",
+    "fixtures/v1/seed.csv": "86a4d3b7cb8982a7c29650502d974596cebea787763ce8e90c860bd697e2a43c"
+  },
+  "files": {
+    "apply.txt": "fe8d0bbda948e17016b552fb34f7e9335f23a50fcb82eff7e86fa0880db9c0a9",
+    "init.txt": "0a3574ed67bc7a7c52309890cf7970b8981186aa26066faf4542cc53b592fe1a",
+    "matrix.txt": "8eb8009e569f042dab01cba64a1689c391c68aa4f118ed8ee49a0590895cb3f9",
+    "primary.txt": "20ece94fd90f568f47adedb545f533e40670573d184fb943ea6756faeed7c577",
+    "result.json": "9a9200a3888e9d8c8f550f62829603a83ab06dc3690afdd60dd53cfb3cae9b95",
+    "steady.txt": "dd48eefac90b330dfe592453ae6b0afef56088546df3b043dd7eeb30fb438a3b",
+    "summary.md": "1f9781923627609cbcc101d40c822580f8c784ca1c947311781be0a0f34d88aa",
+    "topology.txt": "91ce28b3b3df50ddcc21efd01623ce475a0e60a129ac091db0ddb06335d03198",
+    "validate.txt": "f7997225125835fdd14060ac776d273f394b874f9a481b9e2122c83dc8adc5c1"
+  }
+}

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The missing 19th event | Gowtham Gowda Nagaraju</title>
+<meta name="description" content="A banking infrastructure portfolio. Reconcile two books, reroute traffic and recover a lost event in Gowtham's interactive 3D lab.">
+<meta name="theme-color" content="#050a10"><meta property="og:title" content="The missing 19th event · Gowtham Gowda Nagaraju"><meta property="og:description" content="Both books total 100. Only one is right. Investigate a banking incident across three working systems."><meta property="og:type" content="website"><meta property="og:image" content="https://gowtham-banking-lab.quirkypeace32.chatgpt.site/preview.jpg">
+<link rel="icon" href="./mark.svg"><link rel="preload" as="font" type="font/woff2" crossorigin href="./manrope.woff2"><link rel="stylesheet" href="./lab.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header id="overview"><div class="wrap bar">
+<a class="brand" href="#overview"><img src="mark.svg" alt="" width="34" height="38">Gowtham Gowda Nagaraju</a>
+<nav aria-label="Main"><a href="#overview" class="active">Overview</a><a href="#projects">Projects</a><a href="#incident" data-film>Incident</a><a href="#evidence">Evidence</a></nav>
+<div class="social"><a data-icon="github" href="https://github.com/EngineeredByTop-G" aria-label="GitHub profile" title="GitHub"></a><a data-icon="linkedin" href="https://www.linkedin.com/in/gowtham-gowdan22/" aria-label="LinkedIn profile" title="LinkedIn"></a><button id="menu" aria-label="Open menu" aria-expanded="false" data-icon="menu"></button></div>
+</div></header>
+<main>
+<section id="hero"><div class="wrap feature">
+<div class="intro">
+<div class="eyebrow"><span></span>Banking infrastructure lab</div>
+<h1>The missing<br><em>19th event.</em></h1>
+<p>Two ledgers total 100. One is wrong. Trace a 51-unit request through a network change, a lost update and the recovery that proves what happened.</p>
+<div class="actions"><button class="primary" data-film><i data-icon="play"></i>Play incident</button><a class="btn" href="#projects"><i data-icon="layers"></i>Explore projects</a></div>
+</div>
+<div id="model" aria-label="Interactive 3D model of the three projects">
+<div id="scene"></div>
+<button class="pin" data-lab="0">Register</button><button class="pin" data-lab="1">Change Lab</button><button class="pin" data-lab="2">Feed Recovery</button>
+<div class="model-controls"><span id="hint"><i data-icon="rotate"></i>Drag to rotate</span><button data-icon="home" title="Reset view" aria-label="Reset view" id="home"></button><button id="motion" title="Pause motion" aria-label="Pause motion" data-icon="pause"></button></div>
+</div></div></section>
+<section id="projects" class="wrap">
+<div class="systems" aria-label="Choose a project">
+<button data-lab="0"><i data-icon="db"></i><span><strong>Register</strong><small>Ledger reconciliation</small></span><b>01</b></button>
+<button data-lab="1"><i data-icon="net"></i><span><strong>Change Lab</strong><small>Network failover</small></span><b>02</b></button>
+<button data-lab="2"><i data-icon="waves"></i><span><strong>Feed Recovery</strong><small>Ordered event replay</small></span><b>03</b></button>
+</div>
+<div class="labhead"><div><div class="eyebrow" id="tech"></div><h2 id="labtitle"></h2></div><div class="modes"><button id="reset"><i data-icon="reset"></i>Reset</button><a id="src" href="https://github.com/EngineeredByTop-G/bank-infrastructure-lab"><i data-icon="code"></i>View source</a></div></div>
+<div id="lab"></div>
+<p class="note">Interactive browser model · Synthetic FUND units · No real accounts or network changes</p>
+</section>
+<section id="incident" class="wrap"><div class="case"><div><div class="eyebrow">Integrated demonstration</div><h2>Would you release 51 units?</h2><p>Take the operator’s seat. Decide when to hold, reroute and replay. Compare your decisions with four recorded outcomes.</p></div><div class="actions"><button class="primary" data-investigate><i data-icon="search"></i>Investigate</button><button data-film><i data-icon="play"></i>Watch run</button></div></div></section>
+<section id="evidence" class="wrap">
+<div class="eyebrow">Recorded evidence · 20 Dec 2026</div><h2>Inside the test runs</h2>
+<div class="proof">
+<div><h3>53 release checks passed</h3><p>Register R01–R17, Change Lab N01–N16 and Feed Recovery F01–F20. The synthetic lab ran on a single host with Ubuntu on WSL2 and a four-member voting fixture.</p><a class="textlink" href="https://github.com/EngineeredByTop-G/bank-infrastructure-lab/blob/main/BUILD_STATUS.md">Read the build report</a></div>
+<div><h3>571.6 ms to verify the route</h3><p>After R2 was withdrawn, R3 carried traffic in both directions. The first verified commit came at 642.7 ms. One of the first three reads missed. No writes remained unresolved.</p><a href="metrics.json" class="textlink">Inspect run metrics</a></div>
+</div>
+<div class="bench">
+<div class="bench-top"><div><h3>How much arrived in order?</h3><p>108 UDP trials · Three repeats per configuration</p></div>
+<div class="filters"><label>Events / s<select id="rate"><option>1000</option><option selected>5000</option></select></label><label>Buffer slots<select id="limit"><option>256</option><option selected>6000</option></select></label><label>Loss pattern<select id="loss"></select></label></div></div>
+<div id="plot" aria-live="polite">Loading measurements…</div>
+<p class="note">Bars show the share of scheduled events released in order. Each p99 range covers released events only. Loss was injected at the sender. These single-host measurements do not predict production latency.</p>
+<a class="textlink" href="./trials.csv" download>Download all 108 trials (CSV)</a>
+</div></section>
+</main>
+<footer><div class="wrap"><div><strong>Gowtham Gowda Nagaraju</strong><p>Banking infrastructure · Independent engineering portfolio</p></div><div class="actions"><a href="https://github.com/EngineeredByTop-G/bank-infrastructure-lab"><i data-icon="github"></i>Repository</a><a href="https://www.linkedin.com/in/gowtham-gowdan22/"><i data-icon="linkedin"></i>LinkedIn</a></div></div></footer>
+<dialog aria-labelledby="movietitle"><div id="movie"></div></dialog>
+<noscript>Enable JavaScript to run the interactive lab. The source code and recorded data are available from the repository link below.</noscript>
+<script type="module" src="./app.js"></script>
+</body></html>

@@ -1,0 +1,2 @@
+100,100,CLEAR
+EXPECTED FAIL: totals-only missed all three breaks

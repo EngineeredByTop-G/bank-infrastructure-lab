@@ -1,0 +1,156 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # module.endpoint["c"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 c"
+    }
+
+  # module.endpoint["log"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 log"
+    }
+
+  # module.endpoint["mon"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 mon"
+    }
+
+  # module.endpoint["r1"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r1"
+    }
+
+  # module.endpoint["r2"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r2"
+    }
+
+  # module.endpoint["r3"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r3"
+    }
+
+  # module.endpoint["r4"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r4"
+    }
+
+  # module.endpoint["s"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 s"
+    }
+
+  # module.router["r1"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r1 aG9zdG5hbWUgcjEKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIHdlc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjEKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSB3ZXN0CiEK"
+    }
+
+  # module.router["r2"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r2 aG9zdG5hbWUgcjIKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjIKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK"
+    }
+
+  # module.router["r3"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r3 aG9zdG5hbWUgcjMKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjMKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK"
+    }
+
+  # module.router["r4"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r4 aG9zdG5hbWUgcjQKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGVhc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjQKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSBlYXN0CiEK"
+    }
+
+  # module.segment["a12"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 a12 r1 r2 10.1/30 10.2/30"
+    }
+
+  # module.segment["a24"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 a24 r2 r4 10.5/30 10.6/30"
+    }
+
+  # module.segment["b13"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 b13 r1 r3 10.9/30 10.10/30"
+    }
+
+  # module.segment["b34"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 b34 r3 r4 10.13/30 10.14/30"
+    }
+
+  # module.segment["east"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 east r4 s 20.1/24 20.10/24"
+    }
+
+  # module.segment["mgmt"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 mgmt mon log 99.1/24 99.2/24"
+    }
+
+  # module.segment["west"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 west c r1 0.10/24 0.1/24"
+    }
+
+Plan: 19 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + topology = {
+      + costs   = {
+          + r1 = {
+              + a12  = 10
+              + b13  = 30
+              + west = 0
+            }
+          + r2 = {
+              + a12 = 10
+              + a24 = 10
+            }
+          + r3 = {
+              + b13 = 30
+              + b34 = 30
+            }
+          + r4 = {
+              + a24  = 10
+              + b34  = 30
+              + east = 0
+            }
+        }
+      + links   = {
+          + a12  = "r1 r2 10.1/30 10.2/30"
+          + a24  = "r2 r4 10.5/30 10.6/30"
+          + b13  = "r1 r3 10.9/30 10.10/30"
+          + b34  = "r3 r4 10.13/30 10.14/30"
+          + east = "r4 s 20.1/24 20.10/24"
+          + mgmt = "mon log 99.1/24 99.2/24"
+          + west = "c r1 0.10/24 0.1/24"
+        }
+      + network = "10.80"
+    }

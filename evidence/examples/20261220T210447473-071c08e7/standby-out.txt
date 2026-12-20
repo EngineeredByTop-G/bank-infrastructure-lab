@@ -1,0 +1,4 @@
+3: b13@if3: <BROADCAST,MULTICAST> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default qlen 1000
+    link/ether a2:bd:b6:da:d7:11 brd ff:ff:ff:ff:ff:ff link-netns bp80-r1
+2: b34@if2: <BROADCAST,MULTICAST> mtu 1500 qdisc noqueue state DOWN mode DEFAULT group default qlen 1000
+    link/ether 4a:4a:a2:ad:67:bc brd ff:ff:ff:ff:ff:ff link-netns bp80-r4

@@ -1,0 +1,166 @@
+cmake version 3.28.3
+dotnet restore --locked-mode
+dotnet build -c Release --no-restore --nologo
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+cmake --build .build -j 3
+dotnet format whitespace --no-restore --verify-no-changes
+clang-format --dry-run -Werror feed-recovery/*.cpp feed-recovery/*.hpp
+dotnet build -c Release --no-restore --nologo
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+cmake --build .build -j 3
+dotnet bin/Release/net10.0/Portfolio.dll test
+test FILE runs/20261215T043856530-d5b38b8e
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R06 contiguous recovery
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+1: PASS F01
+1: PASS F02
+1: PASS F03
+1: PASS F04
+1: PASS F05 broken highest-only=CLEAR
+1: PASS F06
+1: PASS F07
+1: PASS F08
+1: PASS F09
+1: PASS F10
+1: PASS F11
+1: PASS F12 stalled B, replay races A
+1: PASS deadline and ranks
+1: PASS seeds 1901..2000 recoverable and incomplete
+100% tests passed, 0 tests failed out of 1
+PASS F01-F12 and 100 paired seeds
+PASS runs/20261215T043856530-d5b38b8e/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll register-demo
+register-demo FILE runs/20261215T043900708-2d6b3405
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R06 contiguous recovery
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+PASS runs/20261215T043900708-2d6b3405/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll change-demo
+change-demo SIMULATED runs/20261215T043904832-646485d4
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PASS N03 DEFER without standby
+PASS N04 listener versus no route and isolated collector
+PASS N05 HTTP-only control missed stalled commits
+PASS N07 pairs stall, three connected voters progress
+PASS N08 rollback, zero backlog, fresh commit · simulation only
+PASS runs/20261215T043904832-646485d4/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll feed-demo
+feed-demo FILE runs/20261215T043912372-a55efa30
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261215T043912372-a55efa30/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll feed-udp
+feed-udp UDP_LOOPBACK runs/20261215T043912887-4413c8ad
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261215T043912887-4413c8ad/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story
+story SIMULATED runs/20261215T043913352-6c4e0cc5
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=2bae9ed64c05470da7291427bc0359c2
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=467ac0e9209f43e7a987d76ced989746
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PENDING_SYNC A=51 applied=18 head=19 evaluation=10103f7a0b1d4575987fd34b79e7550d
+PASS independent ending head exposes missing final transfer
+ELIGIBLE A=51 applied=19 head=19 evaluation=8b288e837e384c04871bc1d43434977f
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261215T043913352-6c4e0cc5/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-unavailable
+story-unavailable SIMULATED runs/20261215T043915650-199de1e6
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=60aebb09a38c4a7197ec6094e14dd2b4
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=c557b558262b4a5aafb2324ac3c6b50a
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PENDING_SYNC A=51 applied=18 head=19 evaluation=81f72ce8eb9149e68efe1bd9058d3ae3
+PASS independent ending head exposes missing final transfer
+PENDING_SYNC A=51 applied=18 head=19 evaluation=94658177158f464e8b6324a7137b112d
+PASS N03 DEFER without standby
+PASS four evaluations · unavailable
+PASS last trusted mirror frozen
+PASS runs/20261215T043915650-199de1e6/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-conflict
+story-conflict SIMULATED runs/20261215T043918013-87084b90
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=ab9ebc18c35c4aec84e34b44e7c48dc7
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=3317f9d5d2084bd382a7d6b64c8247ed
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PENDING_SYNC A=51 applied=18 head=19 evaluation=3aaa6accbda34bcc94a28ad4f23bf8a5
+PASS independent ending head exposes missing final transfer
+HOLD_CONFLICT A=51 applied=18 head=19 evaluation=1f71fc0e66394cd8838246edcd94bbd7
+PASS N03 DEFER without standby
+PASS four evaluations · conflict
+PASS last trusted mirror frozen
+PASS runs/20261215T043918013-87084b90/manifest.json
+bash tools/pause-test.sh
+story SIMULATED runs/20261215T043920318-1a357f99
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=0ea8028434804e16941e18abc3eac864
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=8cc3e94c3ac14162a89ab986f60216f2
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PENDING_SYNC A=51 applied=18 head=19 evaluation=ca43130ff2804199afa3d45849de563a
+PASS independent ending head exposes missing final transfer
+Inspect runs/20261215T043920318-1a357f99/paused.json. Resume with touch runs/20261215T043920318-1a357f99/resume.ready within 120 seconds.
+ELIGIBLE A=51 applied=19 head=19 evaluation=3f027415752e4526a1ce6fb897a67343
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261215T043920318-1a357f99/manifest.json
+PASS manual pause marker and receiver output coexist
+dotnet bin/Release/net10.0/Portfolio.dll report
+PASS five static pages and local evidence links
+PASS runs/20261215T043923335-bc5b1db5/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll verify
+verify FILE runs/20261215T043924098-4d223e85
+PASS register-demo verified runs/20261215T043900708-2d6b3405
+PASS test verified runs/20261215T043856530-d5b38b8e
+PASS change-demo verified runs/20261215T043904832-646485d4
+PASS feed-demo verified runs/20261215T043912372-a55efa30
+PASS feed-udp verified runs/20261215T043912887-4413c8ad
+PASS story verified runs/20261215T043920318-1a357f99
+PASS story-unavailable verified runs/20261215T043915650-199de1e6
+PASS story-conflict verified runs/20261215T043918013-87084b90
+PASS release checksums and local links
+PASS runs/20261215T043924098-4d223e85/manifest.json
+cmake -S feed-recovery -B .build/instrumented -DINSTRUMENT=ON -DCMAKE_BUILD_TYPE=Debug
+cmake --build .build/instrumented -j 2
+ctest --test-dir .build/instrumented --output-on-failure
+100% tests passed, 0 tests failed out of 1
+dotnet bin/Release/net10.0/Portfolio.dll recompute ""
+recompute UDP_LOOPBACK runs/20261215T043938755-29ddeb0f
+PASS 108 trials reconciled
+PASS raw recomputation byte-identical
+PASS 108 trials · 36 groups of three
+PASS runs/20261215T043938755-29ddeb0f/manifest.json

@@ -1,0 +1,42 @@
+{
+  "replies": [
+    {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "21ecaf78472273ef22f8deedb1f536677e99191ac2e67397983d6b665556b8c2",
+      "event_id": "E1",
+      "seq": 19
+    },
+    {
+      "state": "REJECTED",
+      "reason": "SEQUENCE_REUSE",
+      "digest": "8eea4f30465018840338ca5737b02f09b5fc27be3b4d5e661a61c84dcd73e319",
+      "event_id": null,
+      "seq": null
+    }
+  ],
+  "busy": {
+    "state": "RETRY",
+    "reason": "BUSY",
+    "digest": null,
+    "event_id": null,
+    "seq": null
+  },
+  "positions": [
+    {
+      "asset": "FUND",
+      "account": "A",
+      "units": 18
+    },
+    {
+      "asset": "FUND",
+      "account": "B",
+      "units": 62
+    },
+    {
+      "asset": "FUND",
+      "account": "C",
+      "units": 20
+    }
+  ]
+}

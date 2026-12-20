@@ -1,0 +1,253 @@
+module.endpoint["mon"].terraform_data.node: Refreshing state... [id=3e2e0ed9-e944-16f6-68ad-81aafec227ec]
+module.endpoint["log"].terraform_data.node: Refreshing state... [id=b103009c-f355-8de9-637a-73270fe4d9d5]
+module.endpoint["r2"].terraform_data.node: Refreshing state... [id=9c12156f-04fb-708f-3a67-b16f46184d4d]
+module.endpoint["r4"].terraform_data.node: Refreshing state... [id=a6c87aa6-d8c4-2f63-965d-cfe64a0fb470]
+module.endpoint["c"].terraform_data.node: Refreshing state... [id=dcb86d13-1b79-d419-6673-c34198fd6a6d]
+module.endpoint["r1"].terraform_data.node: Refreshing state... [id=7e3e476c-3040-14fc-2277-a0f2c08f0f9e]
+module.endpoint["s"].terraform_data.node: Refreshing state... [id=232c869e-316e-a2d0-4bf8-c9dbb64b3999]
+module.endpoint["r3"].terraform_data.node: Refreshing state... [id=c5585528-28d8-8733-4095-32040ed8cf94]
+module.segment["b34"].terraform_data.node: Refreshing state... [id=46be49be-301a-3603-c1c8-413acf92f325]
+module.segment["a24"].terraform_data.node: Refreshing state... [id=415f4fce-7ad6-e904-41c5-74303772ec84]
+module.segment["east"].terraform_data.node: Refreshing state... [id=f6408669-d113-6a93-f3a9-fa36327639a7]
+module.segment["a12"].terraform_data.node: Refreshing state... [id=0ceebb53-28ff-2c9b-04aa-ff5969f88edf]
+module.segment["mgmt"].terraform_data.node: Refreshing state... [id=f8a60469-bf66-8f0e-680a-2d449d7e909f]
+module.segment["west"].terraform_data.node: Refreshing state... [id=0c0020d4-b551-1fb7-f0d5-c824fa6d4033]
+module.segment["b13"].terraform_data.node: Refreshing state... [id=4f6806e4-1d99-a7de-909c-3bf5feaa762c]
+module.router["r3"].terraform_data.node: Refreshing state... [id=850ba8e9-945d-f569-8384-e46cff37ba90]
+module.router["r1"].terraform_data.node: Refreshing state... [id=8d07bf04-b723-9b4b-4f53-148191e6a417]
+module.router["r4"].terraform_data.node: Refreshing state... [id=0e5c53c5-6422-7c28-7a86-ae11039b8bc0]
+module.router["r2"].terraform_data.node: Refreshing state... [id=61c2eda0-0fcc-2d74-1df2-9b53ff2cf5b3]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # module.endpoint["c"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "dcb86d13-1b79-d419-6673-c34198fd6a6d" -> null
+      - triggers_replace = "bp80 c" -> null
+    }
+
+  # module.endpoint["log"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "b103009c-f355-8de9-637a-73270fe4d9d5" -> null
+      - triggers_replace = "bp80 log" -> null
+    }
+
+  # module.endpoint["mon"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "3e2e0ed9-e944-16f6-68ad-81aafec227ec" -> null
+      - triggers_replace = "bp80 mon" -> null
+    }
+
+  # module.endpoint["r1"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "7e3e476c-3040-14fc-2277-a0f2c08f0f9e" -> null
+      - triggers_replace = "bp80 r1" -> null
+    }
+
+  # module.endpoint["r2"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "9c12156f-04fb-708f-3a67-b16f46184d4d" -> null
+      - triggers_replace = "bp80 r2" -> null
+    }
+
+  # module.endpoint["r3"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "c5585528-28d8-8733-4095-32040ed8cf94" -> null
+      - triggers_replace = "bp80 r3" -> null
+    }
+
+  # module.endpoint["r4"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "a6c87aa6-d8c4-2f63-965d-cfe64a0fb470" -> null
+      - triggers_replace = "bp80 r4" -> null
+    }
+
+  # module.endpoint["s"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "232c869e-316e-a2d0-4bf8-c9dbb64b3999" -> null
+      - triggers_replace = "bp80 s" -> null
+    }
+
+  # module.router["r1"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "8d07bf04-b723-9b4b-4f53-148191e6a417" -> null
+      - triggers_replace = "bp80 r1 aG9zdG5hbWUgcjEKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIHdlc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjEKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSB3ZXN0CiEK" -> null
+    }
+
+  # module.router["r2"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "61c2eda0-0fcc-2d74-1df2-9b53ff2cf5b3" -> null
+      - triggers_replace = "bp80 r2 aG9zdG5hbWUgcjIKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjIKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK" -> null
+    }
+
+  # module.router["r3"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "850ba8e9-945d-f569-8384-e46cff37ba90" -> null
+      - triggers_replace = "bp80 r3 aG9zdG5hbWUgcjMKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjMKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK" -> null
+    }
+
+  # module.router["r4"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "0e5c53c5-6422-7c28-7a86-ae11039b8bc0" -> null
+      - triggers_replace = "bp80 r4 aG9zdG5hbWUgcjQKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGVhc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjQKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSBlYXN0CiEK" -> null
+    }
+
+  # module.segment["a12"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "0ceebb53-28ff-2c9b-04aa-ff5969f88edf" -> null
+      - triggers_replace = "bp80 a12 r1 r2 10.1/30 10.2/30" -> null
+    }
+
+  # module.segment["a24"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "415f4fce-7ad6-e904-41c5-74303772ec84" -> null
+      - triggers_replace = "bp80 a24 r2 r4 10.5/30 10.6/30" -> null
+    }
+
+  # module.segment["b13"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "4f6806e4-1d99-a7de-909c-3bf5feaa762c" -> null
+      - triggers_replace = "bp80 b13 r1 r3 10.9/30 10.10/30" -> null
+    }
+
+  # module.segment["b34"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "46be49be-301a-3603-c1c8-413acf92f325" -> null
+      - triggers_replace = "bp80 b34 r3 r4 10.13/30 10.14/30" -> null
+    }
+
+  # module.segment["east"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "f6408669-d113-6a93-f3a9-fa36327639a7" -> null
+      - triggers_replace = "bp80 east r4 s 20.1/24 20.10/24" -> null
+    }
+
+  # module.segment["mgmt"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "f8a60469-bf66-8f0e-680a-2d449d7e909f" -> null
+      - triggers_replace = "bp80 mgmt mon log 99.1/24 99.2/24" -> null
+    }
+
+  # module.segment["west"].terraform_data.node will be destroyed
+  - resource "terraform_data" "node" {
+      - id               = "0c0020d4-b551-1fb7-f0d5-c824fa6d4033" -> null
+      - triggers_replace = "bp80 west c r1 0.10/24 0.1/24" -> null
+    }
+
+Plan: 0 to add, 0 to change, 19 to destroy.
+
+Changes to Outputs:
+  - topology = {
+      - costs   = {
+          - r1 = {
+              - a12  = 10
+              - b13  = 30
+              - west = 0
+            }
+          - r2 = {
+              - a12 = 10
+              - a24 = 10
+            }
+          - r3 = {
+              - b13 = 30
+              - b34 = 30
+            }
+          - r4 = {
+              - a24  = 10
+              - b34  = 30
+              - east = 0
+            }
+        }
+      - links   = {
+          - a12  = "r1 r2 10.1/30 10.2/30"
+          - a24  = "r2 r4 10.5/30 10.6/30"
+          - b13  = "r1 r3 10.9/30 10.10/30"
+          - b34  = "r3 r4 10.13/30 10.14/30"
+          - east = "r4 s 20.1/24 20.10/24"
+          - mgmt = "mon log 99.1/24 99.2/24"
+          - west = "c r1 0.10/24 0.1/24"
+        }
+      - network = "10.80"
+    } -> null
+module.router["r1"].terraform_data.node: Destroying... [id=8d07bf04-b723-9b4b-4f53-148191e6a417]
+module.router["r1"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r1"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router down"]
+module.router["r1"].terraform_data.node: Destruction complete after 0s
+module.router["r3"].terraform_data.node: Destroying... [id=850ba8e9-945d-f569-8384-e46cff37ba90]
+module.router["r3"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r3"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router down"]
+module.router["r3"].terraform_data.node: Destruction complete after 0s
+module.router["r2"].terraform_data.node: Destroying... [id=61c2eda0-0fcc-2d74-1df2-9b53ff2cf5b3]
+module.router["r2"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r2"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router down"]
+module.router["r2"].terraform_data.node: Destruction complete after 1s
+module.router["r4"].terraform_data.node: Destroying... [id=0e5c53c5-6422-7c28-7a86-ae11039b8bc0]
+module.router["r4"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r4"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router down"]
+module.router["r4"].terraform_data.node: Destruction complete after 0s
+module.segment["a24"].terraform_data.node: Destroying... [id=415f4fce-7ad6-e904-41c5-74303772ec84]
+module.segment["a24"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["a24"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["a24"].terraform_data.node: Destruction complete after 0s
+module.segment["a12"].terraform_data.node: Destroying... [id=0ceebb53-28ff-2c9b-04aa-ff5969f88edf]
+module.segment["a12"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["a12"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["a12"].terraform_data.node: Destruction complete after 0s
+module.segment["b13"].terraform_data.node: Destroying... [id=4f6806e4-1d99-a7de-909c-3bf5feaa762c]
+module.segment["b13"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["b13"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["b13"].terraform_data.node: Destruction complete after 0s
+module.segment["west"].terraform_data.node: Destroying... [id=0c0020d4-b551-1fb7-f0d5-c824fa6d4033]
+module.segment["west"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["west"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["west"].terraform_data.node: Destruction complete after 0s
+module.segment["mgmt"].terraform_data.node: Destroying... [id=f8a60469-bf66-8f0e-680a-2d449d7e909f]
+module.segment["mgmt"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["mgmt"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["mgmt"].terraform_data.node: Destruction complete after 0s
+module.segment["east"].terraform_data.node: Destroying... [id=f6408669-d113-6a93-f3a9-fa36327639a7]
+module.segment["east"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["east"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["east"].terraform_data.node: Destruction complete after 0s
+module.segment["b34"].terraform_data.node: Destroying... [id=46be49be-301a-3603-c1c8-413acf92f325]
+module.segment["b34"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["b34"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment down"]
+module.segment["b34"].terraform_data.node: Destruction complete after 1s
+module.endpoint["r2"].terraform_data.node: Destroying... [id=9c12156f-04fb-708f-3a67-b16f46184d4d]
+module.endpoint["r2"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r2"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["r2"].terraform_data.node: Destruction complete after 0s
+module.endpoint["r4"].terraform_data.node: Destroying... [id=a6c87aa6-d8c4-2f63-965d-cfe64a0fb470]
+module.endpoint["r4"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r4"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["r4"].terraform_data.node: Destruction complete after 0s
+module.endpoint["s"].terraform_data.node: Destroying... [id=232c869e-316e-a2d0-4bf8-c9dbb64b3999]
+module.endpoint["s"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["s"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["s"].terraform_data.node: Destruction complete after 0s
+module.endpoint["r3"].terraform_data.node: Destroying... [id=c5585528-28d8-8733-4095-32040ed8cf94]
+module.endpoint["r3"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r3"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["r3"].terraform_data.node: Destruction complete after 0s
+module.endpoint["r1"].terraform_data.node: Destroying... [id=7e3e476c-3040-14fc-2277-a0f2c08f0f9e]
+module.endpoint["r1"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r1"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["r1"].terraform_data.node: Destruction complete after 0s
+module.endpoint["c"].terraform_data.node: Destroying... [id=dcb86d13-1b79-d419-6673-c34198fd6a6d]
+module.endpoint["c"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["c"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["c"].terraform_data.node: Destruction complete after 0s
+module.endpoint["log"].terraform_data.node: Destroying... [id=b103009c-f355-8de9-637a-73270fe4d9d5]
+module.endpoint["log"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["log"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["log"].terraform_data.node: Destruction complete after 0s
+module.endpoint["mon"].terraform_data.node: Destroying... [id=3e2e0ed9-e944-16f6-68ad-81aafec227ec]
+module.endpoint["mon"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["mon"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint down"]
+module.endpoint["mon"].terraform_data.node: Destruction complete after 0s
+
+Destroy complete! Resources: 19 destroyed.

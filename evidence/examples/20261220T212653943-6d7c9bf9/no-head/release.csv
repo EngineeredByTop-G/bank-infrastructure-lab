@@ -1,0 +1,5 @@
+seq,event,origin,trigger,cursor,A,B,C
+16,EV16,feed_a,feed_a,16,45,35,20
+17,EV17,feed_a,feed_a,17,45,32,23
+18,EV18,feed_a,feed_a,18,48,32,20
+19,EV19,feed_a,feed_a,19,51,29,20

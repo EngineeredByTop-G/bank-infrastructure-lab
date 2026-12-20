@@ -1,0 +1,39 @@
+{
+  "run": "20261220T205653305-a0bd64fc",
+  "build": "e0cf4b3932c99cf92db415b9d838aa0d2921ce44bf3da4d35f56fbd7ed287821",
+  "profile": "SIMULATED",
+  "result": "FAIL",
+  "error": "three votes",
+  "observer": [
+    {
+      "run_id": "20261220T205653305-a0bd64fc",
+      "scenario": "N07",
+      "path": "route_primary",
+      "attempt": "57",
+      "observed_at_utc": "2026-12-20T20:57:04.5452913Z",
+      "planned_ms": "9042.677",
+      "send_ms": "9042.677",
+      "observed_ms": "11046.611",
+      "operation": "POST /instructions",
+      "outcome": "UNREACHABLE_OR_LOST",
+      "detail": "HT22 ce3eb846eed07eff90ed605b5908a0c00b306b2a46de0a0185be9609f14fad72",
+      "latency_ms": "2003.934",
+      "endpoint": "loopback"
+    }
+  ],
+  "stored_receipt": {
+    "id": "HT22",
+    "state": "COMMITTED",
+    "event": "HE22",
+    "digest": "ce3eb846eed07eff90ed605b5908a0c00b306b2a46de0a0185be9609f14fad72"
+  },
+  "committed_events": [
+    {
+      "seq": 22,
+      "event": "HE22",
+      "instruction": "HT22",
+      "units": 1,
+      "digest": "ce3eb846eed07eff90ed605b5908a0c00b306b2a46de0a0185be9609f14fad72"
+    }
+  ]
+}

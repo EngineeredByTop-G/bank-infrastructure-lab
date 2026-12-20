@@ -1,0 +1,163 @@
+dotnet restore --locked-mode
+  Determining projects to restore...
+  Restored <fresh-demo>/Portfolio.csproj (in 486 ms).
+make cs feed register-build change-build feed-build
+make[1]: Entering directory '<fresh-demo>'
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-demo>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.08
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.13", minimum required is "3")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-demo>/.build
+cmake --build .build -j 3
+gmake[2]: Entering directory '<fresh-demo>/.build'
+gmake[3]: Entering directory '<fresh-demo>/.build'
+gmake[4]: Entering directory '<fresh-demo>/.build'
+gmake[4]: Leaving directory '<fresh-demo>/.build'
+gmake[4]: Entering directory '<fresh-demo>/.build'
+[ 66%] Building CXX object CMakeFiles/feed.dir/bench.cpp.o
+[ 66%] Building CXX object CMakeFiles/feed.dir/main.cpp.o
+[100%] Linking CXX executable feed
+gmake[4]: Leaving directory '<fresh-demo>/.build'
+[100%] Built target feed
+gmake[3]: Leaving directory '<fresh-demo>/.build'
+gmake[2]: Leaving directory '<fresh-demo>/.build'
+dotnet restore register/Register.csproj --locked-mode
+  Determining projects to restore...
+  Restored <fresh-demo>/register/Register.csproj (in 283 ms).
+dotnet build register/Register.csproj -c Release --no-restore --nologo
+  Register -> <fresh-demo>/register/bin/Release/net10.0/Register.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.27
+dotnet restore change-lab/ChangeLab.csproj --locked-mode
+  Determining projects to restore...
+  Restored <fresh-demo>/change-lab/ChangeLab.csproj (in 381 ms).
+dotnet build change-lab/ChangeLab.csproj -c Release --no-restore --nologo
+  ChangeLab -> <fresh-demo>/change-lab/bin/Release/net10.0/ChangeLab.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.06
+dotnet restore feed-recovery/app/FeedRecovery.csproj --locked-mode
+  Determining projects to restore...
+  Restored <fresh-demo>/feed-recovery/app/FeedRecovery.csproj (in 184 ms).
+dotnet build feed-recovery/app/FeedRecovery.csproj -c Release --no-restore --nologo
+  FeedRecovery -> <fresh-demo>/feed-recovery/app/bin/Release/net10.0/FeedRecovery.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.21
+make[1]: Leaving directory '<fresh-demo>'
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-demo>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.21
+dotnet bin/Release/net10.0/Portfolio.dll register-demo
+register-demo FILE runs/20261220T212617352-45c2249d
+100,100,CLEAR
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R01 complete totals and exception count
+PASS R06 contiguous recovery
+PASS R02 incomplete FUND totals never become partial sums
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R04 reused event identity quarantined even when funds are insufficient
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+PASS runs/20261220T212617352-45c2249d/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll change-demo
+change-demo SIMULATED runs/20261220T212620123-6fdefe8a
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PASS N03 DEFER without standby
+PASS N04 listener versus no route and isolated collector
+PASS N05 HTTP-only control missed stalled commits
+PASS N07 all 16 four-member masks
+PASS N07 pairs stall, three connected voters progress
+PASS N08 rollback, zero backlog, fresh commit · simulation only
+PASS runs/20261220T212620123-6fdefe8a/manifest.json
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-demo>/.build
+cmake --build .build -j 3
+gmake[1]: Entering directory '<fresh-demo>/.build'
+gmake[2]: Entering directory '<fresh-demo>/.build'
+gmake[3]: Entering directory '<fresh-demo>/.build'
+gmake[3]: Leaving directory '<fresh-demo>/.build'
+[100%] Built target feed
+gmake[2]: Leaving directory '<fresh-demo>/.build'
+gmake[1]: Leaving directory '<fresh-demo>/.build'
+dotnet bin/Release/net10.0/Portfolio.dll feed-demo
+feed-demo FILE runs/20261220T212629191-ed60efb8
+file CURRENT_THROUGH(19) cursor=19 late=1
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261220T212629191-ed60efb8/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll feed-udp
+feed-udp UDP_LOOPBACK runs/20261220T212630028-0d91d82f
+udp CURRENT_THROUGH(19) cursor=19 late=1
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261220T212630028-0d91d82f/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story
+story SIMULATED runs/20261220T212630764-0db910d9
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=f77719428d0f4b21b753bae7042e0264
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=e48b48f709ea4c03895dfd2063fda07b
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=b4bdcad78e014339bdabe87cb8a4c1f1
+PASS independent ending head exposes missing final transfer
+resume CURRENT_THROUGH(19) cursor=19 late=1
+ELIGIBLE A=51 applied=19 head=19 evaluation=1d824c869e754093aa23463dc5347a26
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261220T212630764-0db910d9/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll report
+report FILE runs/20261220T212634388-b7ad4f7d
+PASS five static pages and local evidence links
+PASS runs/20261220T212634388-b7ad4f7d/manifest.json
+Open site/index.html for the case studies. Fresh run directories are listed above.

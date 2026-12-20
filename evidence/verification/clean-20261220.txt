@@ -1,0 +1,335 @@
+<fresh-checkout>
+bash tools/doctor.sh
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+model name	: AMD Ryzen 5 7530U with Radeon Graphics
+12
+MemTotal:        7810252 kB
+cpu.max unavailable · see guest totals
+memory.max unavailable · see guest totals
+git version 2.43.0
+GNU Make 4.3
+10.0.116
+cmake version 3.28.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+3.45.1 2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257ccalt1 (64-bit)
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.7
+Ubuntu clang-format version 18.1.3 (1ubuntu1)
+Terraform v1.12.2
+frr	8.4.4-1.1ubuntu6.8
+ROUTED_FIXTURE needs root in an isolated Linux guest with network namespaces. QBFT NOT_RUN · optional extension omitted.
+dotnet restore --locked-mode
+  Determining projects to restore...
+  Restored <fresh-checkout>/Portfolio.csproj (in 853 ms).
+make cs feed
+make[1]: Entering directory '<fresh-checkout>'
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-checkout>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:11.45
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.13", minimum required is "3")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (13.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-checkout>/.build
+cmake --build .build -j 3
+gmake[2]: Entering directory '<fresh-checkout>/.build'
+gmake[3]: Entering directory '<fresh-checkout>/.build'
+gmake[4]: Entering directory '<fresh-checkout>/.build'
+gmake[4]: Leaving directory '<fresh-checkout>/.build'
+gmake[4]: Entering directory '<fresh-checkout>/.build'
+[ 33%] Building CXX object CMakeFiles/feed.dir/main.cpp.o
+[ 66%] Building CXX object CMakeFiles/feed.dir/bench.cpp.o
+[100%] Linking CXX executable feed
+gmake[4]: Leaving directory '<fresh-checkout>/.build'
+[100%] Built target feed
+gmake[3]: Leaving directory '<fresh-checkout>/.build'
+gmake[2]: Leaving directory '<fresh-checkout>/.build'
+make[1]: Leaving directory '<fresh-checkout>'
+dotnet format whitespace --no-restore --verify-no-changes
+clang-format --dry-run -Werror feed-recovery/*.cpp feed-recovery/*.hpp
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-checkout>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.57
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- Configuring done (1.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-checkout>/.build
+cmake --build .build -j 3
+gmake[1]: Entering directory '<fresh-checkout>/.build'
+gmake[2]: Entering directory '<fresh-checkout>/.build'
+gmake[3]: Entering directory '<fresh-checkout>/.build'
+gmake[3]: Leaving directory '<fresh-checkout>/.build'
+[100%] Built target feed
+gmake[2]: Leaving directory '<fresh-checkout>/.build'
+gmake[1]: Leaving directory '<fresh-checkout>/.build'
+dotnet bin/Release/net10.0/Portfolio.dll test
+test FILE runs/20261220T201600494-15bb2dbb
+100,100,CLEAR
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R01 complete totals and exception count
+PASS R06 contiguous recovery
+PASS R02 incomplete FUND totals never become partial sums
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+Internal ctest changing into directory: <fresh-checkout>/.build
+UpdateCTestConfiguration  from :<fresh-checkout>/.build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :<fresh-checkout>/.build/DartConfiguration.tcl
+Test project <fresh-checkout>/.build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: feed_contracts
+
+1: Test command: <fresh-checkout>/.build/feed "tests"
+1: Working Directory: <fresh-checkout>/feed-recovery/..
+1: Test timeout computed to be: 60
+1: PASS F01
+1: PASS F02
+1: PASS F03
+1: PASS F04
+1: PASS F05 broken highest-only=CLEAR
+1: PASS F06
+1: PASS F07
+1: PASS F08
+1: PASS F09
+1: PASS F10
+1: PASS F11
+1: PASS F12 stalled B, replay races A
+1: PASS deadline and ranks
+1: PASS seeds 1901..2000 recoverable and incomplete
+1/1 Test #1: feed_contracts ...................   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.04 sec
+PASS F01-F12 and 100 paired seeds
+restart CURRENT_THROUGH(19) cursor=19 late=0
+PASS F10 process exit mid-replay, fresh process rebuilt from durable log
+PASS runs/20261220T201600494-15bb2dbb/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll register-demo
+register-demo FILE runs/20261220T201607055-db3d2b90
+100,100,CLEAR
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R01 complete totals and exception count
+PASS R06 contiguous recovery
+PASS R02 incomplete FUND totals never become partial sums
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+PASS runs/20261220T201607055-db3d2b90/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll change-demo
+change-demo SIMULATED runs/20261220T201613261-0262cfbe
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PASS N03 DEFER without standby
+PASS N04 listener versus no route and isolated collector
+PASS N05 HTTP-only control missed stalled commits
+PASS N07 all 16 four-member masks
+PASS N07 pairs stall, three connected voters progress
+PASS N08 rollback, zero backlog, fresh commit · simulation only
+PASS runs/20261220T201613261-0262cfbe/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll feed-demo
+feed-demo FILE runs/20261220T201623672-c9be8994
+file CURRENT_THROUGH(19) cursor=19 late=1
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261220T201623672-c9be8994/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll feed-udp
+feed-udp UDP_LOOPBACK runs/20261220T201624732-755befa1
+udp CURRENT_THROUGH(19) cursor=19 late=1
+PASS ordered journal, independent oracle, replay and late copy
+PASS runs/20261220T201624732-755befa1/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story
+story SIMULATED runs/20261220T201625799-3ba17ff6
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=9b58a191517b4f0bafcc023d7e8fe60f
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=eb4ddd8df73d426ab2609ce02fcda67f
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=175108d21ffb4536be1f4aa7c67ba6a7
+PASS independent ending head exposes missing final transfer
+resume CURRENT_THROUGH(19) cursor=19 late=1
+ELIGIBLE A=51 applied=19 head=19 evaluation=177c56df272b4814a7166d434bed9af9
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261220T201625799-3ba17ff6/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-unavailable
+story-unavailable SIMULATED runs/20261220T201630350-13e95355
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=b1c702358a984b7087db809927ef8ca0
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=a18ed2cefb4a4ac2b882f377fb5887ef
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=a94836d7d63849c79be508c2f5378885
+PASS independent ending head exposes missing final transfer
+unavailable INCOMPLETE cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=d5a7276012534c2683d908208c01dfdf
+PASS N03 DEFER without standby
+PASS four evaluations · unavailable
+PASS last trusted mirror frozen
+PASS runs/20261220T201630350-13e95355/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-conflict
+story-conflict SIMULATED runs/20261220T201634610-38b588b3
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=71fd2dc31d034efaaf3d458c363a88c6
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=8245ebd5a8be4a20b99615ab2a6cdb5c
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=bb1168bfceef4fa1bfde9797d4931410
+PASS independent ending head exposes missing final transfer
+conflict CONFLICT cursor=19 late=0
+HOLD_CONFLICT A=51 applied=18 head=19 evaluation=de02d80dc9014ad6bac6466ec594923b
+PASS N03 DEFER without standby
+PASS four evaluations · conflict
+PASS last trusted mirror frozen
+PASS runs/20261220T201634610-38b588b3/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-no-head
+story-no-head SIMULATED runs/20261220T201638997-55e9c062
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=f0d8b793b6da4b3c9e4ca7dd2420f6ab
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=3ea47907385c4f44bbce28f75c557e4c
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause SYNCING cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head= evaluation=046396068bfb4bde8bc76b5456de9583
+PASS unknown head cannot establish a trailing gap
+no-head INCOMPLETE cursor=19 late=0
+PENDING_SYNC A=51 applied=19 head= evaluation=d996b9406395465fa23860422e554f70
+PASS N03 DEFER without standby
+PASS four evaluations · no-head
+PASS aligned books without a trusted head remain pending
+PASS runs/20261220T201638997-55e9c062/manifest.json
+bash tools/pause-test.sh
+story SIMULATED runs/20261220T201643357-4005fcca
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=b03d7b71ddf149418d873daed8f735f1
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=1b3bc2eceb814b388149c98bac7002a1
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=13ee6150249a425cbe439a1f7b8a5d6b
+PASS independent ending head exposes missing final transfer
+Inspect runs/20261220T201643357-4005fcca/paused.json. Resume with touch runs/20261220T201643357-4005fcca/resume.ready within 120 seconds.
+resume CURRENT_THROUGH(19) cursor=19 late=1
+ELIGIBLE A=51 applied=19 head=19 evaluation=1aa7bd8d47d947589e21839a99e2b792
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261220T201643357-4005fcca/manifest.json
+PASS manual pause marker and receiver output coexist
+dotnet bin/Release/net10.0/Portfolio.dll report
+report FILE runs/20261220T201647852-7aace56a
+PASS five static pages and local evidence links
+PASS runs/20261220T201647852-7aace56a/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll verify
+verify FILE runs/20261220T201649412-df709410
+PASS register-demo verified runs/20261220T201607055-db3d2b90
+PASS test verified runs/20261220T201600494-15bb2dbb
+PASS change-demo verified runs/20261220T201613261-0262cfbe
+PASS feed-demo verified runs/20261220T201623672-c9be8994
+PASS feed-udp verified runs/20261220T201624732-755befa1
+PASS story verified runs/20261220T201643357-4005fcca
+PASS story-unavailable verified runs/20261220T201630350-13e95355
+PASS story-conflict verified runs/20261220T201634610-38b588b3
+PASS story-no-head verified runs/20261220T201638997-55e9c062
+PASS release checksums and local links
+PASS runs/20261220T201649412-df709410/manifest.json
+cmake -S feed-recovery -B .build/instrumented -DINSTRUMENT=ON -DCMAKE_BUILD_TYPE=Debug
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.13", minimum required is "3")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (13.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-checkout>/.build/instrumented
+cmake --build .build/instrumented -j 2
+gmake[1]: Entering directory '<fresh-checkout>/.build/instrumented'
+gmake[2]: Entering directory '<fresh-checkout>/.build/instrumented'
+gmake[3]: Entering directory '<fresh-checkout>/.build/instrumented'
+gmake[3]: Leaving directory '<fresh-checkout>/.build/instrumented'
+gmake[3]: Entering directory '<fresh-checkout>/.build/instrumented'
+[ 66%] Building CXX object CMakeFiles/feed.dir/bench.cpp.o
+[ 33%] Building CXX object CMakeFiles/feed.dir/main.cpp.o
+[100%] Linking CXX executable feed
+gmake[3]: Leaving directory '<fresh-checkout>/.build/instrumented'
+[100%] Built target feed
+gmake[2]: Leaving directory '<fresh-checkout>/.build/instrumented'
+gmake[1]: Leaving directory '<fresh-checkout>/.build/instrumented'
+ctest --test-dir .build/instrumented --output-on-failure
+Internal ctest changing into directory: <fresh-checkout>/.build/instrumented
+Test project <fresh-checkout>/.build/instrumented
+    Start 1: feed_contracts
+1/1 Test #1: feed_contracts ...................   Passed    1.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   1.00 sec
+dotnet bin/Release/net10.0/Portfolio.dll recompute ""
+recompute UDP_LOOPBACK runs/20261220T201718937-6f365632
+PASS 108 trials reconciled
+PASS raw recomputation byte-identical
+PASS 108 trials · 36 groups of three
+PASS runs/20261220T201718937-6f365632/manifest.json

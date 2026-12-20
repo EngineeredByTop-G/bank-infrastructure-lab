@@ -1,0 +1,109 @@
+bash tools/doctor.sh
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+model name	: AMD Ryzen 5 7530U with Radeon Graphics
+12
+MemTotal:        7810256 kB
+cpu.max unavailable · see guest totals
+memory.max unavailable · see guest totals
+git version 2.43.0
+GNU Make 4.3
+10.0.116
+cmake version 3.28.3
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+3.45.1 2024-01-30 16:01:20 e876e51a0ed5c5b3126f52e532044363a014bc594cfefa87ffb5b82257ccalt1 (64-bit)
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.7
+Ubuntu clang-format version 18.1.3 (1ubuntu1)
+Terraform v1.12.2
+frr	8.4.4-1.1ubuntu6.8
+ROUTED_FIXTURE needs root in an isolated Linux guest with network namespaces. QBFT NOT_RUN · optional extension omitted.
+dotnet restore --locked-mode
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+make cs feed register-build change-build
+make[1]: Entering directory '<fresh-source>'
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-source>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:31.53
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- Configuring done (2.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-source>/.build
+cmake --build .build -j 3
+gmake[2]: Entering directory '<fresh-source>/.build'
+gmake[3]: Entering directory '<fresh-source>/.build'
+gmake[4]: Entering directory '<fresh-source>/.build'
+gmake[4]: Leaving directory '<fresh-source>/.build'
+[100%] Built target feed
+gmake[3]: Leaving directory '<fresh-source>/.build'
+gmake[2]: Leaving directory '<fresh-source>/.build'
+dotnet restore register/Register.csproj --locked-mode
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+dotnet build register/Register.csproj -c Release --no-restore --nologo
+  Register -> <fresh-source>/register/bin/Release/net10.0/Register.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:03.85
+dotnet restore change-lab/ChangeLab.csproj --locked-mode
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+dotnet build change-lab/ChangeLab.csproj -c Release --no-restore --nologo
+  ChangeLab -> <fresh-source>/change-lab/bin/Release/net10.0/ChangeLab.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.72
+make[1]: Leaving directory '<fresh-source>'
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-source>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:05.13
+dotnet restore change-lab/ChangeLab.csproj --locked-mode
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+dotnet build change-lab/ChangeLab.csproj -c Release --no-restore --nologo
+  ChangeLab -> <fresh-source>/change-lab/bin/Release/net10.0/ChangeLab.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:06.23
+dotnet bin/Release/net10.0/Portfolio.dll change-check
+change-check SIMULATED runs/20261220T210325122-6e7df455
+PASS N09 each failed precondition stops the change
+PASS N10 rollback thresholds and inconsistent receipt
+PASS N11 HTTP limited to local simulations with valid host and token
+PASS N12 eight scenario views and complete checksummed evidence download
+PASS N13 prediction precedes withdrawal, timed stall and one TX19 event
+PASS N14 seven experiments have independent runs and history
+PASS N15 altered copy refused and raw database excluded
+PASS N16 separate CLI reopens verified simulation after server exit
+PASS runs/20261220T210325122-6e7df455/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll change-demo
+change-demo SIMULATED runs/20261220T210415766-5943747e
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PASS N03 DEFER without standby
+PASS N04 listener versus no route and isolated collector
+PASS N05 HTTP-only control missed stalled commits
+PASS N07 all 16 four-member masks
+PASS N07 pairs stall, three connected voters progress
+PASS N08 rollback, zero backlog, fresh commit · simulation only
+PASS runs/20261220T210415766-5943747e/manifest.json

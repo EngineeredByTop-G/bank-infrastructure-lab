@@ -1,0 +1,48 @@
+{
+  "http_only": "APPROVE",
+  "correct": "ROLLBACK",
+  "samples": [
+    {
+      "sample": 1,
+      "observed": {
+        "height": 19,
+        "health": 21,
+        "pending": 1,
+        "age_ms": 1127.7288,
+        "observed": "2026-12-20T21:26:26.7563769Z",
+        "last_commit": "2026-12-20T21:26:25.6286481Z"
+      },
+      "oldest_pending_ms": 1004.1955999999998,
+      "stalled": true
+    },
+    {
+      "sample": 2,
+      "observed": {
+        "height": 19,
+        "health": 21,
+        "pending": 1,
+        "age_ms": 2127.8098,
+        "observed": "2026-12-20T21:26:27.7564579Z",
+        "last_commit": "2026-12-20T21:26:25.6286481Z"
+      },
+      "oldest_pending_ms": 2004.477,
+      "stalled": true
+    },
+    {
+      "sample": 3,
+      "observed": {
+        "height": 19,
+        "health": 21,
+        "pending": 1,
+        "age_ms": 3128.6069,
+        "observed": "2026-12-20T21:26:28.757255Z",
+        "last_commit": "2026-12-20T21:26:25.6286481Z"
+      },
+      "oldest_pending_ms": 3004.7136999999993,
+      "stalled": true
+    }
+  ],
+  "responses": 3,
+  "misses": 3,
+  "oldest": 3004.7136999999993
+}

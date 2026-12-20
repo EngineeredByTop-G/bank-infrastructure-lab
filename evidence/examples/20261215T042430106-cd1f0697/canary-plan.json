@@ -1,0 +1,1 @@
+{"scenario":"controlled isolation","hypothesis":"R3 must carry both directions","rollback":"restore R2 before approval","profile":"ROUTED_FIXTURE"}

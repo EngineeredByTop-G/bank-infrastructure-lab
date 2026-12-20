@@ -1,0 +1,17 @@
+{
+  "profile": "SIMULATED",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "reads": 28,
+  "answers": 26,
+  "writes": 13,
+  "acknowledgements": 12,
+  "rejected": 0,
+  "unknown_replies": 1,
+  "unique_verified": 10,
+  "outstanding": 0,
+  "oldest_pending_ms": 3025.2643,
+  "max_observed_intercommit_ms": 4458.342199999999,
+  "verified_route_ms": 524.8647000000001,
+  "first_verified_commit_ms": 651.7661000000003,
+  "elapsed_ms": 9731.2134
+}

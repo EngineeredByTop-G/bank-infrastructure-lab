@@ -1,0 +1,12 @@
+ordinal,leg,seq,action,cursor,state
+1,feed_a,16,received,16,SYNCING
+2,feed_b,16,received,16,SYNCING
+3,feed_a,17,received,17,SYNCING
+4,feed_b,17,received,17,SYNCING
+5,feed_a,18,received,18,SYNCING
+6,feed_b,18,received,18,SYNCING
+7,feed_a,19,publisher_omission,18,SYNCING
+8,feed_b,19,publisher_omission,18,SYNCING
+9,control,19,manifest,18,GAPPED
+10,replay,19,repaired,19,CURRENT_THROUGH(19)
+11,feed_b,19,competing_copy,19,CONFLICT

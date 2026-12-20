@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can R2 leave service? · Gowtham Gowda Nagaraju</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Gowtham Gowda Nagaraju</a><nav aria-label="Projects"><a href="register.html">Register</a><a href="change.html">Change Lab</a><a href="feed.html">Feed Recovery</a><a href="incident.html">Incident ↗</a></nav></header>
+<main id="main"><div class="kicker">London &nbsp; / &nbsp; 02 / Network engineering</div><h1>Can R2 leave service?</h1><p class="lead">Defer when R3 cannot carry a return packet. A route entry alone leaves the desk exposed.</p>
+<figure><pre>              R2  cost 10 per link
+            ╱    ╲
+Client ── R1        R4 ── Service
+            ╲    ╱
+      R3  cost 30 per link</pre><figcaption>R1 and R4 are shared. The isolated collector has no service route.</figcaption></figure>
+<h2>Rehearse the change</h2><pre>make change-demo
+# provisioned Linux guest
+make lab-test</pre>
+<p class='meta'>ROUTED_FIXTURE · FOUR_MEMBER_FIXTURE · <a href='../evidence/examples/20261220T212553921-73b7d47e/manifest.json'>PASS ↗</a></p><p>The observer confirmed both directions by 586.4 ms and a fresh commit by 664.5 ms. 0 accepted instructions remained outstanding.</p><p><a href='../evidence/examples/20261220T212553921-73b7d47e/prediction.json'>Prediction</a> · <a href='../evidence/examples/20261220T212553921-73b7d47e/timeline.csv'>Timeline</a> · <a href='../evidence/examples/20261220T212553921-73b7d47e/defer.json'>Defer</a> · <a href='../evidence/examples/20261220T212553921-73b7d47e/canary.txt'>Canary</a> · <a href='../evidence/examples/20261220T212553921-73b7d47e/routes.txt'>Routes</a> · <a href='../change-lab/infra/main.tf'>Topology</a> · <a href='../change-lab/route.sh'>Path checks</a></p>
+<h2>Limit</h2><p>All nodes share one machine. The ledger uses a voting fixture. Rehearse independent failures before extrapolating. <a href='../docs/change-review.md'>Change review</a></p></main>
+<footer>Personal engineering lab · Synthetic holdings · Local evidence
+<p>Codex implemented and ran these experiments from Gowtham’s brief. Owner demonstration and independent review remain open. <a href="../docs/engineering-log.md">Engineering log</a></p></footer></body></html>

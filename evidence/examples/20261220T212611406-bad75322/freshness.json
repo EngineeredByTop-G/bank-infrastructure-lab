@@ -1,0 +1,18 @@
+{
+  "baseline": {
+    "height": 18,
+    "health": 15,
+    "pending": 0,
+    "age_ms": 818.1384,
+    "observed": "2026-12-20T21:26:12.4479858Z",
+    "last_commit": "2026-12-20T21:26:11.6298474Z"
+  },
+  "observed": {
+    "height": 18,
+    "health": 19,
+    "pending": 0,
+    "age_ms": 1291.4981,
+    "observed": "2026-12-20T21:26:12.9213455Z",
+    "last_commit": "2026-12-20T21:26:11.6298474Z"
+  }
+}

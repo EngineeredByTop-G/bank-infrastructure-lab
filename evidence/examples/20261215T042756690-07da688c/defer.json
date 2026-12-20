@@ -1,0 +1,6 @@
+{
+  "decision": "DEFER",
+  "reason": "R3 unavailable",
+  "profile": "SIMULATED",
+  "action": "leave R2 in service"
+}

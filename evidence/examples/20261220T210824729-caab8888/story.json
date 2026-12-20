@@ -1,0 +1,312 @@
+{
+  "run_id": "20261220T210824729-caab8888",
+  "profile": "SIMULATED",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "route": "timeline.csv",
+  "prediction": "prediction.json",
+  "defer": "defer.json",
+  "instruction": {
+    "request": {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 19,
+      "event_id": "EV19",
+      "instruction_id": "TX19",
+      "asset": "FUND",
+      "from": "B",
+      "to": "A",
+      "units": 3
+    },
+    "lost": null,
+    "lookup": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+      "event_id": "EV19",
+      "seq": 19
+    },
+    "retry": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+      "event_id": "EV19",
+      "seq": 19
+    },
+    "actual": {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 19,
+      "event_id": "EV19",
+      "instruction_id": "TX19",
+      "asset": "FUND",
+      "from": "B",
+      "to": "A",
+      "units": 3
+    }
+  },
+  "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+  "gap": {
+    "state": "GAPPED",
+    "cursor": 18,
+    "head": 19,
+    "ranges": [
+      [
+        19,
+        19
+      ]
+    ],
+    "original": "",
+    "competing": "",
+    "reason": "",
+    "late": 0,
+    "copies": 6,
+    "duplicates": 3,
+    "socket_missing": 0,
+    "sequence_sha256": "5970c6ae75c4d83aa7486750dee714204103c788beee9d1723f2de7326922df0",
+    "positions": [
+      48,
+      32,
+      20
+    ]
+  },
+  "head": 19,
+  "cursor": 19,
+  "omissions": "Both publishers withheld EV19. The independent ending manifest exposed gap [19,19]",
+  "replay": [
+    "attempt,from,to,returned",
+    "1,19,19,1"
+  ],
+  "final": {
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "head": 19,
+    "ranges": [],
+    "original": "",
+    "competing": "",
+    "reason": "",
+    "late": 1,
+    "copies": 8,
+    "duplicates": 4,
+    "socket_missing": 0,
+    "sequence_sha256": "d42d48eff5408c7eb8b9b052062c1aec3a277c3ab1d9b41f1a927f7a38de2996",
+    "positions": [
+      51,
+      29,
+      20
+    ]
+  },
+  "decisions": [
+    {
+      "id": "9c01f76bbb374e71b70de4e29fb5dbc3",
+      "outcome": "HOLD_RECONCILIATION",
+      "account": "A",
+      "asset": "FUND",
+      "requested": 51,
+      "held": 48,
+      "shortfall": 3,
+      "cut": 18,
+      "applied": 18,
+      "head": 18,
+      "flags": [
+        "ALLOCATION",
+        "INSUFFICIENT"
+      ],
+      "rows": [
+        {
+          "asset": "FUND",
+          "account": "A",
+          "official": 48,
+          "mirror": 54,
+          "delta": 6,
+          "status": "MISMATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "B",
+          "official": 32,
+          "mirror": 29,
+          "delta": -3,
+          "status": "MISMATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "C",
+          "official": 20,
+          "mirror": 17,
+          "delta": -3,
+          "status": "MISMATCH"
+        }
+      ],
+      "at": "2026-12-20T21:08:25.94191Z",
+      "official_snapshot": "d334ef27b5354da78e8e80fd33b3a520",
+      "mirror_snapshot": "85d48706273d4c7db36a6e619b053fa5",
+      "conflict": null,
+      "comparison": {
+        "asset": "FUND",
+        "keys": 3,
+        "exceptions": 3,
+        "official": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        },
+        "mirror": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        }
+      }
+    },
+    {
+      "id": "ec8f12cc3d994b34b9a0ddc9c5bd052a",
+      "outcome": "HOLD_INSUFFICIENT",
+      "account": "A",
+      "asset": "FUND",
+      "requested": 51,
+      "held": 48,
+      "shortfall": 3,
+      "cut": 18,
+      "applied": 18,
+      "head": 18,
+      "flags": [
+        "INSUFFICIENT"
+      ],
+      "rows": [
+        {
+          "asset": "FUND",
+          "account": "A",
+          "official": 48,
+          "mirror": 48,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "B",
+          "official": 32,
+          "mirror": 32,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "C",
+          "official": 20,
+          "mirror": 20,
+          "delta": 0,
+          "status": "MATCH"
+        }
+      ],
+      "at": "2026-12-20T21:08:26.0985797Z",
+      "official_snapshot": "224c8018c2d944e69d26164939c29f69",
+      "mirror_snapshot": "f01f7e7a57734af2a689cb7f60afc145",
+      "conflict": null,
+      "comparison": {
+        "asset": "FUND",
+        "keys": 3,
+        "exceptions": 0,
+        "official": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        },
+        "mirror": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        }
+      }
+    },
+    {
+      "id": "6138de960fa34a62b2e2a08ca471afe7",
+      "outcome": "PENDING_SYNC",
+      "account": "A",
+      "asset": "FUND",
+      "requested": 51,
+      "held": 51,
+      "shortfall": 0,
+      "cut": 19,
+      "applied": 18,
+      "head": 19,
+      "flags": [
+        "GAP_19_19"
+      ],
+      "rows": [],
+      "at": "2026-12-20T21:08:31.2075961Z",
+      "official_snapshot": "80ac28e8b23646e0a8bd4710e85d47ef",
+      "mirror_snapshot": "12905121c9454487914b28a433c16953",
+      "conflict": null,
+      "comparison": null
+    },
+    {
+      "id": "2a51c95b7ea84b0795cf40d4d7ef5e29",
+      "outcome": "ELIGIBLE",
+      "account": "A",
+      "asset": "FUND",
+      "requested": 51,
+      "held": 51,
+      "shortfall": 0,
+      "cut": 19,
+      "applied": 19,
+      "head": 19,
+      "flags": [],
+      "rows": [
+        {
+          "asset": "FUND",
+          "account": "A",
+          "official": 51,
+          "mirror": 51,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "B",
+          "official": 29,
+          "mirror": 29,
+          "delta": 0,
+          "status": "MATCH"
+        },
+        {
+          "asset": "FUND",
+          "account": "C",
+          "official": 20,
+          "mirror": 20,
+          "delta": 0,
+          "status": "MATCH"
+        }
+      ],
+      "at": "2026-12-20T21:08:31.449989Z",
+      "official_snapshot": "46c23132ec174555a798082da68107f5",
+      "mirror_snapshot": "70abb5d6f6724b41813c0c437be72f2a",
+      "conflict": null,
+      "comparison": {
+        "asset": "FUND",
+        "keys": 3,
+        "exceptions": 0,
+        "official": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        },
+        "mirror": {
+          "known": 3,
+          "missing": 0,
+          "unknown": 0,
+          "units": 100,
+          "overflow": false
+        }
+      }
+    }
+  ]
+}

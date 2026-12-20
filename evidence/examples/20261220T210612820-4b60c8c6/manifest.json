@@ -1,0 +1,48 @@
+{
+  "run_id": "20261220T210612820-4b60c8c6",
+  "command": "make register-check",
+  "start_utc": "2026-12-20T21:06:12.889467Z",
+  "monotonic_origin": 1949925060964,
+  "ticks_per_second": 1000000000,
+  "elapsed_ms": 14420.4811,
+  "profile": "FILE",
+  "ledger": "N/A",
+  "outcome": "PASS",
+  "assertions": [
+    "R11 imported snapshot preserved and server bound to loopback",
+    "R12 stale form rejected, original evaluation retained and linked",
+    "R13 official post, identical retry, replay and independent eligibility",
+    "R14 missing head, invalid quantity, rejected debit and changed retry",
+    "R15 downloadable evidence matches checksums, SQL and golden journal",
+    "R16 new case has independent state",
+    "R17 separate CLI process reopens original case after server exit"
+  ],
+  "error": null,
+  "source": "67e194ae5a4b6020ff232f020600ea6577c39ed74d3b6a58570c6c49fec917da",
+  "end_source": "67e194ae5a4b6020ff232f020600ea6577c39ed74d3b6a58570c6c49fec917da",
+  "tree": "export",
+  "versions": "10.0.116\n3.45.1\ng\u002B\u002B (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\ncmake version 3.28.3\nTerraform v1.12.2\nfrr\t8.4.4-1.1ubuntu6.8",
+  "host": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64\n12\nMemTotal:        7810256 kB\nmodel name\t: AMD Ryzen 5 7530U with Radeon Graphics",
+  "seed": 1901,
+  "inputs": {
+    "contracts/v1/EV19.sha256": "5a5e8ff7fd0c25ed83309acbc09ff6aa5dd1ffbb00cf8657b83c0430c78ed1cb",
+    "contracts/v1/README.md": "d4f7be3c5c7e6d9bbfc7001682177620bb9891294ab427501460b9de740d6c45",
+    "fixtures/v1/bad-mirror-18.csv": "7d407fbfa347610e2f7870816f77f61b073b03394073ce49fb0312935df6ddc6",
+    "fixtures/v1/committed.csv": "69deeb4818a162141e4b8bbcdb7ee8e50ee87d9788a6d398404159488d3f5cfe",
+    "fixtures/v1/decisions.txt": "7061e5beb04ae78e0ac9c87b97016101f9c5d527d6d0045591b407ff6a57f0cc",
+    "fixtures/v1/edge.csv": "6ac9968c17630ee4c233b02ba876b4f1b5a8db4aa9f9c51954ad9fd9d24c114c",
+    "fixtures/v1/expected-18.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "fixtures/v1/expected-positions.csv": "6a657c6ec1ae4cca1c62c7ad1ce12e0ba7961208cebd722bd39d45ec9c98652a",
+    "fixtures/v1/head.txt": "fa91070621b41f183ac0ee56bcc0671cdc0bcfca57d31fbb0b6f40c82d2811ce",
+    "fixtures/v1/health.csv": "76d4ba3b20afd9dc7147ece6bd3e094458b3a29ee933e208c5e7d254772ed262",
+    "fixtures/v1/opening.csv": "178e3de4b27653dabc72e8e83b206eedb609162ca51b76d08fb27887c1b553af",
+    "fixtures/v1/seed.csv": "86a4d3b7cb8982a7c29650502d974596cebea787763ce8e90c860bd697e2a43c"
+  },
+  "files": {
+    "desk-attempts.json": "970df22108e58328cbd8900cf71edd116a167101b7fc7721ce0d6ce96e258f91",
+    "desk-history.json": "097510cbb2e23c1b42b159b244d8602aefcb54cb95db7c101ea402ebef38d31a",
+    "desk-reconciliation.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "result.json": "7bcd9c81f7b304c12d915cceceb63b5a25db6428145b8ee347990781f6a41b25",
+    "summary.md": "746bc49caa2a5b39c7045889801de26c2077eafc69e72fb4d0e2ceea5431e435"
+  }
+}

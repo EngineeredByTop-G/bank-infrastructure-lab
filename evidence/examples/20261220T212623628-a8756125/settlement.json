@@ -1,0 +1,73 @@
+{
+  "end": {
+    "height": 19,
+    "health": 24,
+    "pending": 0,
+    "age_ms": 3255.6418,
+    "observed": "2026-12-20T21:26:28.8842899Z",
+    "last_commit": "2026-12-20T21:26:25.6286481Z"
+  },
+  "journal": [
+    {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 16,
+      "event_id": "EV16",
+      "instruction_id": "TX16",
+      "asset": "FUND",
+      "from": "A",
+      "to": "B",
+      "units": 5
+    },
+    {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 17,
+      "event_id": "EV17",
+      "instruction_id": "TX17",
+      "asset": "FUND",
+      "from": "B",
+      "to": "C",
+      "units": 3
+    },
+    {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 18,
+      "event_id": "EV18",
+      "instruction_id": "TX18",
+      "asset": "FUND",
+      "from": "C",
+      "to": "A",
+      "units": 3
+    },
+    {
+      "stream": "S1",
+      "epoch": "E1",
+      "seq": 19,
+      "event_id": "EV19",
+      "instruction_id": "TX19",
+      "asset": "FUND",
+      "from": "B",
+      "to": "A",
+      "units": 3
+    }
+  ],
+  "positions": [
+    {
+      "asset": "FUND",
+      "account": "A",
+      "units": 51
+    },
+    {
+      "asset": "FUND",
+      "account": "B",
+      "units": 29
+    },
+    {
+      "asset": "FUND",
+      "account": "C",
+      "units": 20
+    }
+  ]
+}

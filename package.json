@@ -1,0 +1,1 @@
+{"name":"bank-infrastructure-lab","private":true,"type":"module","scripts":{"test":"node --test web-checks.mjs"}}

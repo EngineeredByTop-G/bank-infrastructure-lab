@@ -1,0 +1,47 @@
+{
+  "gap": {
+    "state": "GAPPED",
+    "cursor": 18,
+    "head": 19,
+    "ranges": [
+      [
+        19,
+        19
+      ]
+    ],
+    "original": "",
+    "competing": "",
+    "reason": "",
+    "late": 0,
+    "copies": 6,
+    "duplicates": 3,
+    "socket_missing": 0,
+    "sequence_sha256": "5970c6ae75c4d83aa7486750dee714204103c788beee9d1723f2de7326922df0",
+    "positions": [
+      48,
+      32,
+      20
+    ]
+  },
+  "decision": {
+    "id": "633f93b3e3244ac49d54dcce2dd241c9",
+    "outcome": "PENDING_SYNC",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 51,
+    "shortfall": 0,
+    "cut": 19,
+    "applied": 18,
+    "head": 19,
+    "flags": [
+      "GAP_19_19"
+    ],
+    "rows": [],
+    "at": "2026-12-20T20:12:10.5655492Z",
+    "official_snapshot": "fcb89a7341b54ec88c9f89cf01ee3a4d",
+    "mirror_snapshot": "bf9bb14435bb4846a2c07d7a92b9a0d5",
+    "conflict": null,
+    "comparison": null
+  }
+}

@@ -1,0 +1,43 @@
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-source>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:01.12
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-source>/.build
+cmake --build .build -j 3
+gmake[1]: Entering directory '<fresh-source>/.build'
+gmake[2]: Entering directory '<fresh-source>/.build'
+gmake[3]: Entering directory '<fresh-source>/.build'
+gmake[3]: Leaving directory '<fresh-source>/.build'
+[100%] Built target feed
+gmake[2]: Leaving directory '<fresh-source>/.build'
+gmake[1]: Leaving directory '<fresh-source>/.build'
+dotnet bin/Release/net10.0/Portfolio.dll bench
+bench UDP_LOOPBACK runs/20261220T212345902-ea236cf9
+completed 9
+completed 18
+completed 27
+completed 36
+completed 45
+completed 54
+completed 63
+completed 72
+completed 81
+completed 90
+completed 99
+completed 108
+PASS 108 trials reconciled
+PASS 108 trials · 36 groups of three
+PASS runs/20261220T212345902-ea236cf9/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll recompute ""
+recompute UDP_LOOPBACK runs/20261220T212537957-d6cbcfe2
+PASS 108 trials reconciled
+PASS raw recomputation byte-identical
+PASS 108 trials · 36 groups of three
+PASS runs/20261220T212537957-d6cbcfe2/manifest.json

@@ -1,0 +1,27 @@
+{
+  "scenario": "N01 controlled isolation",
+  "config": "d2601bb4331a3d23fd7a6f6fec490606e49366e9c403612a2ae4e0c50991cb45",
+  "octet": "80",
+  "sources": {
+    "change-lab/infra/adapter.sh": "630283df011ef33f0fb98b15af8421fe9e4638a47152833c61547adee5e0e47e",
+    "change-lab/infra/main.tf": "25aad186c2e56628298ecbd24882ae4f0f809566b4fd0912171813ad52604d36",
+    "change-lab/infra/modules/endpoint/main.tf": "5a4d4fcaa72ca8b19ec2a12be4284d24ca75080cb2be4e026646d1f9ff04eafe",
+    "change-lab/infra/modules/router/main.tf": "9c8a384afd4e67b9be4a761c6aeac273f6bd9958de175c7f69129bf0082df147",
+    "change-lab/infra/modules/segment/main.tf": "a68ec0cc7c7d3b5e83426588e2f5e1bb305e729ac080219dbbe97b2403886add",
+    "change-lab/infra/ospf.tftpl": "d1074507266de8a12e4f86ae47921bde3839a9cbc55bf71855fa89d411c6c1ad",
+    "change-lab/route.sh": "cb1e63b89d2b1f6bba20589c59b717a65b90e27e1a01caed72f2f5c255c46c40"
+  },
+  "baseline": {
+    "height": 18,
+    "health": 15,
+    "pending": 0,
+    "age_ms": 699.3169,
+    "observed": "2026-12-20T21:26:54.826046Z",
+    "last_commit": "2026-12-20T21:26:54.1267291Z"
+  },
+  "hypothesis": "R3 must carry both directions",
+  "decision": "PREFLIGHT_ONLY",
+  "trigger": "restore primary on any failed reachability or fresh commit check",
+  "rollback": "restore R2 before approval",
+  "profile": "SIMULATED"
+}

@@ -1,0 +1,17 @@
+{
+  "profile": "ROUTED_FIXTURE",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "reads": 13,
+  "answers": 12,
+  "writes": 7,
+  "acknowledgements": 6,
+  "rejected": 0,
+  "unknown_replies": 1,
+  "unique_verified": 6,
+  "outstanding": 0,
+  "oldest_pending_ms": 0,
+  "max_observed_intercommit_ms": 10323.6353,
+  "verified_route_ms": 593.0114999999987,
+  "first_verified_commit_ms": 734.1762999999992,
+  "elapsed_ms": 24360.1233
+}

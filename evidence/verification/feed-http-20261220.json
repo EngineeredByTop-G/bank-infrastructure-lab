@@ -1,0 +1,60 @@
+{
+  "parent": "20261220T212800381-5dea24fa",
+  "child": "20261220T212827961-d5a830d2",
+  "transport": "file",
+  "before": {
+    "state": "GAPPED",
+    "cursor": 18,
+    "head": 19,
+    "ranges": [
+      [
+        19,
+        19
+      ]
+    ],
+    "original": "",
+    "competing": "",
+    "reason": "",
+    "late": 0,
+    "copies": 6,
+    "duplicates": 3,
+    "omitted": 2,
+    "pending": 0,
+    "pending_bytes": 0,
+    "requests": 0,
+    "transport": "file",
+    "socket_missing": 0,
+    "sequence_sha256": "5970c6ae75c4d83aa7486750dee714204103c788beee9d1723f2de7326922df0",
+    "positions": [
+      48,
+      32,
+      20
+    ]
+  },
+  "after": {
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "head": 19,
+    "ranges": [],
+    "original": "",
+    "competing": "",
+    "reason": "",
+    "late": 1,
+    "copies": 8,
+    "duplicates": 4,
+    "omitted": 2,
+    "pending": 0,
+    "pending_bytes": 0,
+    "requests": 1,
+    "transport": "file",
+    "socket_missing": 0,
+    "sequence_sha256": "d42d48eff5408c7eb8b9b052062c1aec3a277c3ab1d9b41f1a927f7a38de2996",
+    "positions": [
+      51,
+      29,
+      20
+    ]
+  },
+  "download_bytes": 3309,
+  "recordings_status": 200
+}

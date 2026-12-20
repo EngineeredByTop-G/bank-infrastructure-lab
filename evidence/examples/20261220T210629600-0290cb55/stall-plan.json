@@ -1,0 +1,9 @@
+{
+  "scenario": "N05",
+  "profile": "SIMULATED",
+  "hypothesis": "a two-member group can acknowledge work but cannot commit it",
+  "decision": "ROLLBACK on lost progress",
+  "interval_ms": 1000,
+  "trigger": "three consecutive stalls, pending age over 5000 ms or inconsistent receipt",
+  "rollback": "reconcile pending ID after restarting the service and healing the partition"
+}

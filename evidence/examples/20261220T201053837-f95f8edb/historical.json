@@ -1,0 +1,51 @@
+{
+  "at": 16,
+  "historic": [
+    {
+      "asset": "FUND",
+      "account": "A",
+      "official": 45,
+      "mirror": 45,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "B",
+      "official": 35,
+      "mirror": 35,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "C",
+      "official": 20,
+      "mirror": 20,
+      "delta": 0,
+      "status": "MATCH"
+    }
+  ],
+  "pending": {
+    "id": "54976354b30348f983d04a557ae18fd2",
+    "outcome": "PENDING_SYNC",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 48,
+    "shortfall": 3,
+    "cut": 18,
+    "applied": 16,
+    "head": 18,
+    "flags": [
+      "GAP_17_18",
+      "INSUFFICIENT"
+    ],
+    "rows": [],
+    "at": "2026-12-20T20:10:54.6478029Z",
+    "official_snapshot": "c11157d0dfc54d0d96e2429ad893f567",
+    "mirror_snapshot": "df173b4ee5124ee497bcad8025db2310",
+    "conflict": null,
+    "comparison": null
+  }
+}

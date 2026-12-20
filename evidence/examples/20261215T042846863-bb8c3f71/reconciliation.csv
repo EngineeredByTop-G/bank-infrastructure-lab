@@ -1,0 +1,4 @@
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH

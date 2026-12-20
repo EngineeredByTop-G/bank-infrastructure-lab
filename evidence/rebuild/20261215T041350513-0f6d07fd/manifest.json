@@ -1,0 +1,38 @@
+{
+  "run_id": "20261215T041350513-0f6d07fd",
+  "command": "make lab-down",
+  "start_utc": "2026-12-15T04:13:50.518173Z",
+  "monotonic_origin": 395679605253,
+  "ticks_per_second": 1000000000,
+  "elapsed_ms": 3024.0443,
+  "profile": "ROUTED_FIXTURE",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "outcome": "PASS",
+  "assertions": [
+    "lab-down"
+  ],
+  "error": null,
+  "source": "2ee063bb9d913a814dcf8c817561a04d44b39a30225a6dc8aa2e67b43a78158a",
+  "tree": "export",
+  "versions": "10.0.116\n3.45.1\ng\u002B\u002B (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\ncmake version 3.28.3\nTerraform v1.12.2\nfrr\t8.4.4-1.1ubuntu6.8",
+  "host": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64\n12\nMemTotal:        7810260 kB\nmodel name\t: AMD Ryzen 5 7530U with Radeon Graphics",
+  "seed": 1901,
+  "inputs": {
+    "contracts/v1/EV19.sha256": "5a5e8ff7fd0c25ed83309acbc09ff6aa5dd1ffbb00cf8657b83c0430c78ed1cb",
+    "contracts/v1/README.md": "d4f7be3c5c7e6d9bbfc7001682177620bb9891294ab427501460b9de740d6c45",
+    "fixtures/v1/bad-mirror-18.csv": "7d407fbfa347610e2f7870816f77f61b073b03394073ce49fb0312935df6ddc6",
+    "fixtures/v1/committed.csv": "69deeb4818a162141e4b8bbcdb7ee8e50ee87d9788a6d398404159488d3f5cfe",
+    "fixtures/v1/edge.csv": "6ac9968c17630ee4c233b02ba876b4f1b5a8db4aa9f9c51954ad9fd9d24c114c",
+    "fixtures/v1/expected-18.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "fixtures/v1/expected-positions.csv": "6a657c6ec1ae4cca1c62c7ad1ce12e0ba7961208cebd722bd39d45ec9c98652a",
+    "fixtures/v1/health.csv": "76d4ba3b20afd9dc7147ece6bd3e094458b3a29ee933e208c5e7d254772ed262",
+    "fixtures/v1/opening.csv": "178e3de4b27653dabc72e8e83b206eedb609162ca51b76d08fb27887c1b553af"
+  },
+  "files": {
+    "destroy.txt": "f2e44401c8457bce95a5d27bd515c02eaab546c7d3726c6002b57191ef92d08f",
+    "init.txt": "0a3574ed67bc7a7c52309890cf7970b8981186aa26066faf4542cc53b592fe1a",
+    "result.json": "58611862b4caa4ff5e705c28e538a690532db1891634c6fab38c0c43a39a835a",
+    "summary.md": "080151c17646559d1ffaa8f61ec99787e56343533c123a61f7f51bd54b7e232a",
+    "validate.txt": "f7997225125835fdd14060ac776d273f394b874f9a481b9e2122c83dc8adc5c1"
+  }
+}

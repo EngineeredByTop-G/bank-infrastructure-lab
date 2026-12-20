@@ -1,0 +1,118 @@
+{
+  "rows": [
+    {
+      "asset": "BOND",
+      "account": "A",
+      "official": 7,
+      "mirror": 2,
+      "delta": -5,
+      "status": "MISMATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "A",
+      "official": 48,
+      "mirror": 48,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "B",
+      "official": 32,
+      "mirror": 32,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "C",
+      "official": 20,
+      "mirror": null,
+      "delta": null,
+      "status": "MISSING_MIRROR"
+    },
+    {
+      "asset": "FUND",
+      "account": "D",
+      "official": 0,
+      "mirror": 0,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "E",
+      "official": 4,
+      "mirror": null,
+      "delta": null,
+      "status": "UNKNOWN"
+    },
+    {
+      "asset": "FUND",
+      "account": "F",
+      "official": null,
+      "mirror": null,
+      "delta": null,
+      "status": "MISSING_BOTH"
+    }
+  ],
+  "one": [
+    {
+      "asset": "BOND",
+      "account": "A",
+      "official": 7,
+      "mirror": 2,
+      "delta": -5,
+      "status": "MISMATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "A",
+      "official": 48,
+      "mirror": 48,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "B",
+      "official": 32,
+      "mirror": 32,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "C",
+      "official": 20,
+      "mirror": null,
+      "delta": null,
+      "status": "MISSING_MIRROR"
+    },
+    {
+      "asset": "FUND",
+      "account": "D",
+      "official": 0,
+      "mirror": 0,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "asset": "FUND",
+      "account": "E",
+      "official": null,
+      "mirror": null,
+      "delta": null,
+      "status": "MISSING_OFFICIAL"
+    },
+    {
+      "asset": "FUND",
+      "account": "F",
+      "official": null,
+      "mirror": null,
+      "delta": null,
+      "status": "MISSING_BOTH"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+PASS site, data and WebGL initialization
+PASS drag, reset camera and motion
+PASS Register, 4 stages, amount and reset
+PASS Change Lab, 4 deferrals, failover, stall threshold and restoration
+PASS Feed Recovery, 7 scenarios, replay, duplicates and out-of-order buffering
+PASS 12 benchmark configurations and burst-loss comparison
+PASS investigate mode, 7 wrong and 7 correct choices, all 4 recorded outcomes
+PASS widths 320, 390, 768, 1024 and 1440, mobile menu, player, accessible fallback, deep link
+PASS no HTTP or page errors · https://gowtham-banking-lab.quirkypeace32.chatgpt.site/

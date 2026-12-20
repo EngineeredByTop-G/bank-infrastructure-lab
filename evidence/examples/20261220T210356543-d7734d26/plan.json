@@ -1,0 +1,12 @@
+{
+  "scenario": "lab-test",
+  "network": "ROUTED_FIXTURE",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "forward": "C R1 R2 R4 S",
+  "alternate": "C R1 R3 R4 S",
+  "approval": "Verify both directions, plan, three commits, backlog and rollback",
+  "stall_limit": 3,
+  "pending_age_limit_ms": 5000,
+  "interval_ms": 1000,
+  "rollback": "restore R2, reconcile accepted IDs, verify fresh commit"
+}

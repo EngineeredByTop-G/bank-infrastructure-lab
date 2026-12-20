@@ -1,0 +1,56 @@
+lab-plan ROUTED_FIXTURE runs/20261220T212539206-03b70826
+Plan: 19 to add, 0 to change, 0 to destroy.
+PASS lab-plan
+PASS runs/20261220T212539206-03b70826/manifest.json
+Routed build 1
+lab-up ROUTED_FIXTURE runs/20261220T212540337-4d19bc06
+PASS lab-up
+PASS runs/20261220T212540337-4d19bc06/manifest.json
+lab-test ROUTED_FIXTURE runs/20261220T212553921-73b7d47e
+No changes. Your infrastructure matches the configuration.
+ping: connect: Network is unreachable
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 1/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+PASS N03 DEFER without standby
+ping: connect: Network is unreachable
+PASS N04 listener versus no route and isolated collector
+PASS N05 HTTP-only control missed stalled commits
+PASS N07 all 16 four-member masks
+PASS N07 pairs stall, three connected voters progress
+No changes. Your infrastructure matches the configuration.
+PASS N08 rollback, zero backlog, fresh commit, steady plan
+PASS runs/20261220T212553921-73b7d47e/manifest.json
+story-routed ROUTED_FIXTURE runs/20261220T212646605-51a1db1f
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=c0c09ad613724ae8bf091421f982c30f
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=f1a187f6aec94cef93e2e29975b8adb9
+No changes. Your infrastructure matches the configuration.
+ping: connect: Network is unreachable
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 1/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=9499a057ac814fe097a6eb6840f22e30
+PASS independent ending head exposes missing final transfer
+resume CURRENT_THROUGH(19) cursor=19 late=1
+ELIGIBLE A=51 applied=19 head=19 evaluation=0b97ffbb3c3542efbb87b8cb9d16c602
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261220T212646605-51a1db1f/manifest.json
+lab-down ROUTED_FIXTURE runs/20261220T212714381-62a57bd5
+Destroy complete! Resources: 19 destroyed.
+PASS lab-down
+PASS runs/20261220T212714381-62a57bd5/manifest.json
+Routed build 2
+lab-up ROUTED_FIXTURE runs/20261220T212716993-73620f76
+PASS lab-up
+PASS runs/20261220T212716993-73620f76/manifest.json
+lab-down ROUTED_FIXTURE runs/20261220T212731734-52db34b1
+Destroy complete! Resources: 19 destroyed.
+PASS lab-down
+PASS runs/20261220T212731734-52db34b1/manifest.json
+PASS routed change, integrated incident, cold rebuild and both teardowns
+PASS no remaining Terraform resources, namespaces, FRR lab directories or ownership markers. Host FRR remains inactive.

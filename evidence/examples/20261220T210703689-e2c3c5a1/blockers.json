@@ -1,0 +1,127 @@
+[
+  {
+    "gate": {
+      "forward": false,
+      "return": true,
+      "config_matches": true,
+      "recent": [
+        true,
+        true,
+        true
+      ],
+      "pending": 0,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "R3 forward path unavailable"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": false,
+      "config_matches": true,
+      "recent": [
+        true,
+        true,
+        true
+      ],
+      "pending": 0,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "R3 return path unavailable"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": true,
+      "config_matches": false,
+      "recent": [
+        true,
+        true,
+        true
+      ],
+      "pending": 0,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "Configuration changed"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": true,
+      "config_matches": true,
+      "recent": [
+        true,
+        true
+      ],
+      "pending": 0,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "Three consecutive commits required"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": true,
+      "config_matches": true,
+      "recent": [
+        true,
+        false,
+        true
+      ],
+      "pending": 0,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "Three consecutive commits required"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": true,
+      "config_matches": true,
+      "recent": [
+        true,
+        true,
+        true
+      ],
+      "pending": 1,
+      "rollback": true,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "Unresolved instructions"
+    ]
+  },
+  {
+    "gate": {
+      "forward": true,
+      "return": true,
+      "config_matches": true,
+      "recent": [
+        true,
+        true,
+        true
+      ],
+      "pending": 0,
+      "rollback": false,
+      "decision": "DEFER"
+    },
+    "reasons": [
+      "Rollback unavailable"
+    ]
+  }
+]

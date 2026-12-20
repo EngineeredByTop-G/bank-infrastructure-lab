@@ -1,0 +1,12 @@
+runs/
+**/bin/
+**/obj/
+.build/
+.terraform/
+*.tfstate*
+*.tfplan
+*.db*
+*.user
+Gowtham_Bank_Engineering_Portfolio-*.md
+node_modules/
+movie-mobile.png

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What if the last packet vanishes? · Gowtham Gowda Nagaraju</title><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html">Gowtham Gowda Nagaraju</a><nav aria-label="Projects"><a href="register.html">Register</a><a href="change.html">Change Lab</a><a href="feed.html">Feed Recovery</a><a href="incident.html">Incident ↗</a></nav></header>
+<main id="main"><div class="kicker">London &nbsp; / &nbsp; 03 / Markets connectivity</div><h1>What if the last packet vanishes?</h1><p class="lead">An ordered prefix can leave a desk trading on stale holdings. The publisher supplies an independent ending sequence.</p>
+<figure>16 → 17 → 18 → <strong>gap [19,19]</strong> → replay → 19<p>Both legs omit the same credit. A later duplicate changes no position.</p></figure>
+<pre>make feed-demo feed-udp
+make bench</pre><p class='meta'>UDP_LOOPBACK · N/A · <a href='../evidence/examples/20261220T212638691-95ffc570/manifest.json'>PASS ↗</a></p>
+<p><a href='../evidence/examples/20261220T212638691-95ffc570/trace.csv'>UDP trace</a> · <a href='../evidence/examples/20261220T212638691-95ffc570/gaps.json'>Positions</a> · <a href='../fixtures/v1/expected-positions.csv'>Oracle</a> · <a href='../feed-recovery/tests.hpp'>Tests</a></p>
+<h2>Useful delay and completion</h2><p class='meta'>UDP_LOOPBACK · N/A · <a href='../evidence/examples/20261220T212345902-ea236cf9/manifest.json'>PASS ↗</a></p><a href='../evidence/examples/20261220T212345902-ea236cf9/delay.svg'><img src='../evidence/examples/20261220T212345902-ea236cf9/delay.svg' alt='Useful p99 and released count by trial'></a><a href='../evidence/examples/20261220T212345902-ea236cf9/burst.svg'><img src='../evidence/examples/20261220T212345902-ea236cf9/burst.svg' alt='Gap detection, replay and release on the publication clock'></a>
+<p>Check completion before comparing the delays. Waiting for replay can increase p99 while releasing more of the journal.</p><p><a href='../evidence/examples/20261220T212345902-ea236cf9/benchmark.md'>All repeats</a> · <a href='../evidence/examples/20261220T212345902-ea236cf9/results.csv'>Trial statistics</a> · <a href='../evidence/examples/20261220T212345902-ea236cf9/trace.csv.gz'>Raw timestamps</a> · <a href='../evidence/examples/20261220T212345902-ea236cf9/replay-requests.csv'>Requests</a></p>
+<h2>Limit</h2><p>Loopback shares a kernel and a clock. Longer gaps or greater loads could exhaust the pending buffer. <a href='../docs/benchmark.md'>Benchmark note</a></p></main>
+<footer>Personal engineering lab · Synthetic holdings · Local evidence
+<p>Codex implemented and ran these experiments from Gowtham’s brief. Owner demonstration and independent review remain open. <a href="../docs/engineering-log.md">Engineering log</a></p></footer></body></html>

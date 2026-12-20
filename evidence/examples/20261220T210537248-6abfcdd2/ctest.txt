@@ -1,0 +1,16 @@
+1: PASS F01
+1: PASS F02
+1: PASS F03
+1: PASS F04
+1: PASS F05 broken highest-only=CLEAR
+1: PASS F06
+1: PASS F07
+1: PASS F08
+1: PASS F09
+1: PASS F10
+1: PASS F11
+1: PASS F12 stalled B, replay races A
+1: PASS deadline and ranks
+1: PASS seeds 1901..2000 recoverable and incomplete
+100% tests passed, 0 tests failed out of 1
+Total Test time (real) =   0.07 sec

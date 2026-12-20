@@ -1,0 +1,6 @@
+{
+  "decision": "DEFER",
+  "reason": "R3 unavailable",
+  "profile": "ROUTED_FIXTURE",
+  "action": "leave R2 in service"
+}

@@ -1,0 +1,134 @@
+{
+  "initial": {
+    "id": "27a1c11fbb4e490b8286cbf8a5034ea1",
+    "outcome": "HOLD_RECONCILIATION",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 48,
+    "shortfall": 3,
+    "cut": 18,
+    "applied": 18,
+    "head": 18,
+    "flags": [
+      "ALLOCATION",
+      "INSUFFICIENT"
+    ],
+    "rows": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "official": 48,
+        "mirror": 54,
+        "delta": 6,
+        "status": "MISMATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "official": 32,
+        "mirror": 29,
+        "delta": -3,
+        "status": "MISMATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "official": 20,
+        "mirror": 17,
+        "delta": -3,
+        "status": "MISMATCH"
+      }
+    ],
+    "at": "2026-12-20T21:26:04.3923077Z",
+    "official_snapshot": "356eb107da644a98b11b4d2b6fc01acc",
+    "mirror_snapshot": "5c08f9e4d52f41218ad4c28c72a93146",
+    "conflict": null,
+    "comparison": {
+      "asset": "FUND",
+      "keys": 3,
+      "exceptions": 3,
+      "official": {
+        "known": 3,
+        "missing": 0,
+        "unknown": 0,
+        "units": 100,
+        "overflow": false
+      },
+      "mirror": {
+        "known": 3,
+        "missing": 0,
+        "unknown": 0,
+        "units": 100,
+        "overflow": false
+      }
+    }
+  },
+  "repaired": {
+    "id": "4971df9b91b64b13b0e86c8588a4b88d",
+    "outcome": "HOLD_INSUFFICIENT",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 48,
+    "shortfall": 3,
+    "cut": 18,
+    "applied": 18,
+    "head": 18,
+    "flags": [
+      "INSUFFICIENT"
+    ],
+    "rows": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "official": 48,
+        "mirror": 48,
+        "delta": 0,
+        "status": "MATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "official": 32,
+        "mirror": 32,
+        "delta": 0,
+        "status": "MATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "official": 20,
+        "mirror": 20,
+        "delta": 0,
+        "status": "MATCH"
+      }
+    ],
+    "at": "2026-12-20T21:26:04.4901456Z",
+    "official_snapshot": "fd14789a71b74e9784e1998b691b28aa",
+    "mirror_snapshot": "e0bc688bb57b40478a92551010c2cb1c",
+    "conflict": null,
+    "comparison": {
+      "asset": "FUND",
+      "keys": 3,
+      "exceptions": 0,
+      "official": {
+        "known": 3,
+        "missing": 0,
+        "unknown": 0,
+        "units": 100,
+        "overflow": false
+      },
+      "mirror": {
+        "known": 3,
+        "missing": 0,
+        "unknown": 0,
+        "units": 100,
+        "overflow": false
+      }
+    }
+  },
+  "rows": 3,
+  "comparison_ms": 1.134,
+  "misallocated": 6
+}

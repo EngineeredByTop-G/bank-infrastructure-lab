@@ -1,0 +1,96 @@
+{
+  "initial": {
+    "id": "844ec2053c3748db8622724656d317a1",
+    "outcome": "HOLD_RECONCILIATION",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 48,
+    "shortfall": 3,
+    "cut": 18,
+    "applied": 18,
+    "head": 18,
+    "flags": [
+      "ALLOCATION",
+      "INSUFFICIENT"
+    ],
+    "rows": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "official": 48,
+        "mirror": 54,
+        "delta": 6,
+        "status": "MISMATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "official": 32,
+        "mirror": 29,
+        "delta": -3,
+        "status": "MISMATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "official": 20,
+        "mirror": 17,
+        "delta": -3,
+        "status": "MISMATCH"
+      }
+    ],
+    "at": "2026-12-15T04:27:38.2566783Z",
+    "official_snapshot": "0bc8f4dba6cc41dbacb7634c849b8ef8",
+    "mirror_snapshot": "a2f2b8e854e6407282af6a5d183f5a1c",
+    "conflict": null
+  },
+  "repaired": {
+    "id": "643c8d9051734887afcddf0ab2f37aee",
+    "outcome": "HOLD_INSUFFICIENT",
+    "account": "A",
+    "asset": "FUND",
+    "requested": 51,
+    "held": 48,
+    "shortfall": 3,
+    "cut": 18,
+    "applied": 18,
+    "head": 18,
+    "flags": [
+      "INSUFFICIENT"
+    ],
+    "rows": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "official": 48,
+        "mirror": 48,
+        "delta": 0,
+        "status": "MATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "official": 32,
+        "mirror": 32,
+        "delta": 0,
+        "status": "MATCH"
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "official": 20,
+        "mirror": 20,
+        "delta": 0,
+        "status": "MATCH"
+      }
+    ],
+    "at": "2026-12-15T04:27:38.4627162Z",
+    "official_snapshot": "24646f64f5b1451f879d89bbfa12fc53",
+    "mirror_snapshot": "096211429b3243f888b26bba06eec7a5",
+    "conflict": null
+  },
+  "rows": 3,
+  "comparison_ms": 1.1807,
+  "misallocated": 6
+}

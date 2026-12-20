@@ -1,0 +1,5 @@
+ordinal,leg,seq,action,cursor,state,A,B,C,pending,bytes,duplicates,late,head,missing,elapsed_us
+1,control,19,manifest,15,GAPPED,50,30,20,0,0,0,0,19,16-19 ,0
+2,replay,16,request,15,GAPPED,50,30,20,0,0,0,0,19,16-19 ,5
+3,replay,16,repaired,19,CURRENT_THROUGH(19),51,29,20,0,0,0,0,19,,899
+4,control,19,finish,19,CURRENT_THROUGH(19),51,29,20,0,0,0,0,19,,900

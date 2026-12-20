@@ -1,0 +1,24 @@
+module.endpoint["mon"].terraform_data.node: Refreshing state... [id=76a7b38a-ce1a-9cf2-cddc-5b9f5148e622]
+module.endpoint["s"].terraform_data.node: Refreshing state... [id=deddd1b6-1ef4-f2f9-3388-53791d303094]
+module.endpoint["r3"].terraform_data.node: Refreshing state... [id=220ec918-6655-993b-a626-586d4d3f70ba]
+module.endpoint["r1"].terraform_data.node: Refreshing state... [id=2a956238-bc8c-a6a4-2e4d-42e1f78067d9]
+module.endpoint["c"].terraform_data.node: Refreshing state... [id=7b4f3b2a-d8d2-c847-a5fc-46d77acfb224]
+module.endpoint["log"].terraform_data.node: Refreshing state... [id=57e47d6b-47e9-47a2-d485-5db6e39ab593]
+module.endpoint["r4"].terraform_data.node: Refreshing state... [id=80f32c38-7ab7-1b90-67a1-76a6b2e92be5]
+module.endpoint["r2"].terraform_data.node: Refreshing state... [id=dfb8dde4-d3d2-56df-82bb-e26388f360d4]
+module.segment["a24"].terraform_data.node: Refreshing state... [id=e9bb9eb3-e228-20a6-97ee-27d5100bb2f7]
+module.segment["east"].terraform_data.node: Refreshing state... [id=851bc61c-4092-c493-b0a7-9325db3cec89]
+module.segment["a12"].terraform_data.node: Refreshing state... [id=fd1d3728-8bc8-d4a8-f35f-9d71045914aa]
+module.segment["mgmt"].terraform_data.node: Refreshing state... [id=f603f13a-041b-7a0f-8d06-25cf4800b174]
+module.segment["b34"].terraform_data.node: Refreshing state... [id=da04d35c-c320-759d-b4ea-8093b7445629]
+module.segment["b13"].terraform_data.node: Refreshing state... [id=5f2beb06-545d-5422-8bbf-0e91afdb223a]
+module.segment["west"].terraform_data.node: Refreshing state... [id=3b2a6b23-a8a5-2b63-a08a-d8bf91bb82a8]
+module.router["r1"].terraform_data.node: Refreshing state... [id=b67fd19a-b6b0-1365-a2a2-d5256802472e]
+module.router["r3"].terraform_data.node: Refreshing state... [id=2bf48f79-4a93-f5f3-b16e-08519bea3206]
+module.router["r4"].terraform_data.node: Refreshing state... [id=1547ce78-2c8f-2b29-912a-e6754bb9fef1]
+module.router["r2"].terraform_data.node: Refreshing state... [id=230f4cbc-5a09-ae2d-f1f6-83d92c720074]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

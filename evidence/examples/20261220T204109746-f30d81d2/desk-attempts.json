@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TX19",
+    "from": "B",
+    "to": "A",
+    "units": 3,
+    "receipt": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+      "event_id": "EV19",
+      "seq": 19
+    },
+    "at": "2026-12-20T20:41:12.315474Z"
+  },
+  {
+    "id": "TX19",
+    "from": "B",
+    "to": "A",
+    "units": 3,
+    "receipt": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "b1fede0a94fad3ed1c3be4a501ebe25d2a810cee480abb0ba598ae82df92818b",
+      "event_id": "EV19",
+      "seq": 19
+    },
+    "at": "2026-12-20T20:41:12.3675256Z"
+  },
+  {
+    "id": "TX20",
+    "from": "B",
+    "to": "A",
+    "units": 500,
+    "receipt": {
+      "state": "REJECTED",
+      "reason": "INSUFFICIENT",
+      "digest": "80a89d302855adcca7a9501ae8564417ce151323a2cc8649f0b107cfaf5025f3",
+      "event_id": null,
+      "seq": null
+    },
+    "at": "2026-12-20T20:41:12.5066172Z"
+  },
+  {
+    "id": "TX19",
+    "from": "B",
+    "to": "A",
+    "units": 4,
+    "receipt": {
+      "state": "CONFLICT",
+      "reason": "ID_REUSE",
+      "digest": "d588750a97196a20123f13d949e3628bd6bbab3c9dd380b5f8bc4d5c0acce14a",
+      "event_id": null,
+      "seq": null
+    },
+    "at": "2026-12-20T20:41:12.5296607Z"
+  }
+]

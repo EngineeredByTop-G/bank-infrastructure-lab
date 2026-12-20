@@ -1,0 +1,49 @@
+{
+  "run_id": "20261215T043938755-29ddeb0f",
+  "command": "make recompute",
+  "start_utc": "2026-12-15T04:39:38.814882Z",
+  "monotonic_origin": 762720832309,
+  "ticks_per_second": 1000000000,
+  "elapsed_ms": 749.2528,
+  "profile": "UDP_LOOPBACK",
+  "ledger": "N/A",
+  "outcome": "PASS",
+  "assertions": [
+    "raw recomputation byte-identical",
+    "108 trials \u00B7 36 groups of three"
+  ],
+  "error": null,
+  "source": "7e54c02ae51c3e2d8f2723ff168f6a9095cdf805981a3dc145d7ef711287e099",
+  "end_source": "7e54c02ae51c3e2d8f2723ff168f6a9095cdf805981a3dc145d7ef711287e099",
+  "tree": "export",
+  "versions": "10.0.116\n3.45.1\ng\u002B\u002B (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\ncmake version 3.28.3\nTerraform v1.12.2\nfrr\t8.4.4-1.1ubuntu6.8",
+  "host": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64\n12\nMemTotal:        7810256 kB\nmodel name\t: AMD Ryzen 5 7530U with Radeon Graphics",
+  "seed": 1901,
+  "inputs": {
+    "contracts/v1/EV19.sha256": "5a5e8ff7fd0c25ed83309acbc09ff6aa5dd1ffbb00cf8657b83c0430c78ed1cb",
+    "contracts/v1/README.md": "d4f7be3c5c7e6d9bbfc7001682177620bb9891294ab427501460b9de740d6c45",
+    "fixtures/v1/bad-mirror-18.csv": "7d407fbfa347610e2f7870816f77f61b073b03394073ce49fb0312935df6ddc6",
+    "fixtures/v1/committed.csv": "69deeb4818a162141e4b8bbcdb7ee8e50ee87d9788a6d398404159488d3f5cfe",
+    "fixtures/v1/decisions.txt": "7061e5beb04ae78e0ac9c87b97016101f9c5d527d6d0045591b407ff6a57f0cc",
+    "fixtures/v1/edge.csv": "6ac9968c17630ee4c233b02ba876b4f1b5a8db4aa9f9c51954ad9fd9d24c114c",
+    "fixtures/v1/expected-18.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "fixtures/v1/expected-positions.csv": "6a657c6ec1ae4cca1c62c7ad1ce12e0ba7961208cebd722bd39d45ec9c98652a",
+    "fixtures/v1/head.txt": "fa91070621b41f183ac0ee56bcc0671cdc0bcfca57d31fbb0b6f40c82d2811ce",
+    "fixtures/v1/health.csv": "76d4ba3b20afd9dc7147ece6bd3e094458b3a29ee933e208c5e7d254772ed262",
+    "fixtures/v1/opening.csv": "178e3de4b27653dabc72e8e83b206eedb609162ca51b76d08fb27887c1b553af",
+    "fixtures/v1/seed.csv": "86a4d3b7cb8982a7c29650502d974596cebea787763ce8e90c860bd697e2a43c"
+  },
+  "files": {
+    "benchmark.md": "dc197a6a452be02d88180ed20d384637f684c341e21a73dc10e33d2c10f4d586",
+    "burst.svg": "b945aebb3a404b5254e2e4cd9155a04c1eae4f85ecce6eff2a59f48526af8ab1",
+    "delay.svg": "f7133f7342df0a188e8b1c3a084727ebd11f46c5b1530ede479a6fe1aa31a7a9",
+    "gaps.json": "b3513ba6661bca4b62ad433f182cda647f28222a715f99d63c3113c074f96a9e",
+    "replay-requests.csv": "90a96c21d7438f97dc040fe4a28ca8bc75cc506a4c117a89274ac8792a17cfaa",
+    "result.json": "79dda677c92f3a7255715e0f22f098458e1b35b50638e074fb0676607abc2c18",
+    "results.csv": "97a9411635bed48c8e41d7130f21788d97d4a31ae3565d3ef72209a2816a5140",
+    "source-run.txt": "1af3d48bdba8d7e4b3796678fb17c2fd47e4125fbf67d275e1a6ef0d7b3fccc2",
+    "summary.md": "ab80ba0995b3c0965372f6e5131509c5668747b46c3875307832a541a522c3c5",
+    "trace.csv": "2506ae4614ff65f36f51d2db96a17b823a845b330a44eb4abf1763bbfedd3bef",
+    "trials.csv": "384fcd495da7ebaed8ffc4c216310838ee199aff79602c28f16c9821b1521d44"
+  }
+}

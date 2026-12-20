@@ -1,0 +1,3 @@
+ordinal,leg,seq,action,cursor,state
+1,control,19,manifest,15,GAPPED
+2,replay,19,repaired,19,CURRENT_THROUGH(19)

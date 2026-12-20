@@ -1,0 +1,72 @@
+{
+  "package_sha256": "2EF6CC0D8DED9AD7A72D22048CC0D7F9B7C1A0BEBF91F73371D2BF0839C66C6E",
+  "package_files": 56,
+  "reference": "20261220T210356543-d7734d26",
+  "download_hashes": 30,
+  "history": 7,
+  "trials": [
+    {
+      "mode": "all",
+      "id": "20261220T210518962-7a55478d",
+      "outcome": "PASS",
+      "verified": 10,
+      "head": 19,
+      "unknown": 1,
+      "outstanding": 0
+    },
+    {
+      "mode": "preflight",
+      "id": "20261220T210528541-c50f4d12",
+      "outcome": "PASS",
+      "verified": 4,
+      "head": 18,
+      "unknown": 0,
+      "outstanding": 0
+    },
+    {
+      "mode": "switch",
+      "id": "20261220T210531169-8da26184",
+      "outcome": "PASS",
+      "verified": 6,
+      "head": 18,
+      "unknown": 0,
+      "outstanding": 0
+    },
+    {
+      "mode": "defer",
+      "id": "20261220T210534808-01e6e364",
+      "outcome": "PASS",
+      "verified": 0,
+      "head": 18,
+      "unknown": 0,
+      "outstanding": 0
+    },
+    {
+      "mode": "outage",
+      "id": "20261220T210537197-98be9c9a",
+      "outcome": "PASS",
+      "verified": 2,
+      "head": 18,
+      "unknown": 0,
+      "outstanding": 0
+    },
+    {
+      "mode": "stall",
+      "id": "20261220T210542216-3bb6e0b6",
+      "outcome": "PASS",
+      "verified": 3,
+      "head": 18,
+      "unknown": 1,
+      "outstanding": 0
+    },
+    {
+      "mode": "retry",
+      "id": "20261220T210548182-1c91f987",
+      "outcome": "PASS",
+      "verified": 1,
+      "head": 19,
+      "unknown": 1,
+      "outstanding": 0
+    }
+  ]
+}

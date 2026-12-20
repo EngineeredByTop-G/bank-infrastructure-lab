@@ -1,0 +1,28 @@
+{
+  "scenario": "N02",
+  "profile": "SIMULATED",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "config": "d2601bb4331a3d23fd7a6f6fec490606e49366e9c403612a2ae4e0c50991cb45",
+  "unchanged": true,
+  "observations": "9ec6ecf9aeffca7fcd5237db42c064c21f583190757e15932dceb77418edd5fd",
+  "canary": true,
+  "recent": [
+    true,
+    true,
+    true
+  ],
+  "committed": [
+    "HT16",
+    "HT17",
+    "HT18",
+    "HT19"
+  ],
+  "decision": "APPROVE",
+  "blockers": [],
+  "pending": 0,
+  "rollback_available": true,
+  "written_utc": "2026-12-20T21:26:57.6551779Z",
+  "hypothesis": "R3 carries both directions after R2 withdrawal",
+  "trigger": "three stalled probes, age over 5 s or inconsistent receipt",
+  "rollback": "restore R2, verify both directions, reconcile IDs and send fresh write"
+}

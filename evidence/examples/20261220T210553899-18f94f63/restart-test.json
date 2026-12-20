@@ -1,0 +1,158 @@
+[
+  {
+    "fault": "debit",
+    "exit": 71,
+    "old": {
+      "state": "PENDING",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": null,
+      "seq": null
+    },
+    "retry": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": "EV16",
+      "seq": 16
+    },
+    "positions": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ],
+    "mirror": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ]
+  },
+  {
+    "fault": "reply",
+    "exit": 72,
+    "old": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": "EV16",
+      "seq": 16
+    },
+    "retry": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": "EV16",
+      "seq": 16
+    },
+    "positions": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ],
+    "mirror": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ]
+  },
+  {
+    "fault": "mirror",
+    "exit": 73,
+    "old": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": "EV16",
+      "seq": 16
+    },
+    "retry": {
+      "state": "COMMITTED",
+      "reason": null,
+      "digest": "e8d66522bc36d7c9f8fb9b48e0668d372c021c6e2410829d29bb90cb40324429",
+      "event_id": "EV16",
+      "seq": 16
+    },
+    "positions": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ],
+    "mirror": [
+      {
+        "asset": "FUND",
+        "account": "A",
+        "units": 45
+      },
+      {
+        "asset": "FUND",
+        "account": "B",
+        "units": 35
+      },
+      {
+        "asset": "FUND",
+        "account": "C",
+        "units": 20
+      }
+    ]
+  }
+]

@@ -1,0 +1,164 @@
+100,100,CLEAR
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH
+EXPECTED FAIL: totals-only missed all three breaks
+  Determining projects to restore...
+  Restored <fresh-source>/Portfolio.csproj (in 3.08 sec).
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-source>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:22.22
+dotnet bin/Release/net10.0/Portfolio.dll register-demo
+register-demo FILE runs/20261220T204050154-3a59257d
+100,100,CLEAR
+asset,account,official_units,mirror_units,signed_delta,status
+FUND,A,48,54,6,MISMATCH
+FUND,B,32,29,-3,MISMATCH
+FUND,C,20,17,-3,MISMATCH
+EXPECTED FAIL: totals-only missed all three breaks
+PASS canonical EV19
+PASS R01 equal totals hide six misplaced units
+PASS R01 complete totals and exception count
+PASS R06 contiguous recovery
+PASS R02 incomplete FUND totals never become partial sums
+PASS R02 missing, zero, unknown and inventory
+PASS R03 asset key
+PASS R04 duplicate before order and conflict
+PASS R05 debit
+PASS R05 reply
+PASS R07 mirror
+PASS R08 competing debits and bounded busy
+PASS R04 reused event identity quarantined even when funds are insufficient
+PASS R09 validation, boundaries and overflow
+PASS R10 empty, repeated and rebuilt
+PASS runs/20261220T204050154-3a59257d/manifest.json
+dotnet restore register/Register.csproj --locked-mode
+  Determining projects to restore...
+  Restored <fresh-source>/register/Register.csproj (in 901 ms).
+dotnet build register/Register.csproj -c Release --no-restore --nologo
+  Register -> <fresh-source>/register/bin/Release/net10.0/Register.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:04.30
+dotnet bin/Release/net10.0/Portfolio.dll register-check
+register-check FILE runs/20261220T204109746-f30d81d2
+PASS R11 imported snapshot preserved and server bound to loopback
+PASS R12 stale form rejected, original evaluation retained and linked
+PASS R13 official post, identical retry, replay and independent eligibility
+PASS R14 missing head, invalid quantity, rejected debit and changed retry
+PASS R15 downloadable evidence matches checksums, SQL and golden journal
+PASS R16 new case has independent state
+PASS R17 separate CLI process reopens original case after server exit
+PASS runs/20261220T204109746-f30d81d2/manifest.json
+dotnet build -c Release --no-restore --nologo
+  Portfolio -> <fresh-source>/bin/Release/net10.0/Portfolio.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.51
+cmake -S feed-recovery -B .build -DCMAKE_BUILD_TYPE=Release
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found suitable version "3.0.13", minimum required is "3")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Configuring done (12.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: <fresh-source>/.build
+cmake --build .build -j 3
+gmake[1]: Entering directory '<fresh-source>/.build'
+gmake[2]: Entering directory '<fresh-source>/.build'
+gmake[3]: Entering directory '<fresh-source>/.build'
+gmake[3]: Leaving directory '<fresh-source>/.build'
+gmake[3]: Entering directory '<fresh-source>/.build'
+[ 33%] Building CXX object CMakeFiles/feed.dir/main.cpp.o
+[ 66%] Building CXX object CMakeFiles/feed.dir/bench.cpp.o
+[100%] Linking CXX executable feed
+gmake[3]: Leaving directory '<fresh-source>/.build'
+[100%] Built target feed
+gmake[2]: Leaving directory '<fresh-source>/.build'
+gmake[1]: Leaving directory '<fresh-source>/.build'
+dotnet bin/Release/net10.0/Portfolio.dll story
+story SIMULATED runs/20261220T204223404-62451209
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=81d53fb5a6614b169ad6696739c9c2af
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=5ef3b55977fb4e818f9404091990dedf
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=665951cf5d1f42b6872cbcf1083b1981
+PASS independent ending head exposes missing final transfer
+resume CURRENT_THROUGH(19) cursor=19 late=1
+ELIGIBLE A=51 applied=19 head=19 evaluation=f48d3d55c4f6408280ffec51a6cfaab9
+PASS N03 DEFER without standby
+PASS four evaluations · resume
+PASS one mirror application, duplicate suppressed
+PASS runs/20261220T204223404-62451209/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-unavailable
+story-unavailable SIMULATED runs/20261220T204229546-a4d86ad1
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=fc3fc8132d7849728ce44b71c65cf3f9
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=530d502350e740579a63dda53f47e355
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=4cf4d5eff2344ec0929a470d92251166
+PASS independent ending head exposes missing final transfer
+unavailable INCOMPLETE cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=b59efc40d046400eb66f79361885b7dd
+PASS N03 DEFER without standby
+PASS four evaluations · unavailable
+PASS last trusted mirror frozen
+PASS runs/20261220T204229546-a4d86ad1/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-conflict
+story-conflict SIMULATED runs/20261220T204234696-50fcbaa1
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=f00abb092b4b4f91a0546296da374d54
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=06aa0a8e923944ce9a566f30671ed62f
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause GAPPED cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head=19 evaluation=072cf2ed087a4fa4884f9f94af4e4a6c
+PASS independent ending head exposes missing final transfer
+conflict CONFLICT cursor=19 late=0
+HOLD_CONFLICT A=51 applied=18 head=19 evaluation=3e800e9abd38434dbde34d571d0f16a6
+PASS N03 DEFER without standby
+PASS four evaluations · conflict
+PASS last trusted mirror frozen
+PASS runs/20261220T204234696-50fcbaa1/manifest.json
+dotnet bin/Release/net10.0/Portfolio.dll story-no-head
+story-no-head SIMULATED runs/20261220T204240408-7af794bb
+HOLD_RECONCILIATION A=48 applied=18 head=18 evaluation=66524aa10a6c4e1980eb8529d27e002c
+HOLD_INSUFFICIENT A=48 applied=18 head=18 evaluation=d247298fdb5c4a4a94d2b787d80b9838
+PASS N01 health writes cannot refresh the ownership head
+PASS N01 primary, bidirectional standby canary and three commits
+PASS N02 alternate path, 0/3 probes missed, verified commit
+PASS N06 lost reply, one TX19 effect
+pause SYNCING cursor=18 late=0
+PENDING_SYNC A=51 applied=18 head= evaluation=131a09bf69a74b00a2a9d3bfc79a0ca7
+PASS unknown head cannot establish a trailing gap
+no-head INCOMPLETE cursor=19 late=0
+PENDING_SYNC A=51 applied=19 head= evaluation=cd121350a05d4157b3296ed53adaf839
+PASS N03 DEFER without standby
+PASS four evaluations · no-head
+PASS aligned books without a trusted head remain pending
+PASS runs/20261220T204240408-7af794bb/manifest.json

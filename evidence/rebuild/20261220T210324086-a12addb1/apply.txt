@@ -1,0 +1,277 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # module.endpoint["c"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 c"
+    }
+
+  # module.endpoint["log"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 log"
+    }
+
+  # module.endpoint["mon"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 mon"
+    }
+
+  # module.endpoint["r1"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r1"
+    }
+
+  # module.endpoint["r2"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r2"
+    }
+
+  # module.endpoint["r3"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r3"
+    }
+
+  # module.endpoint["r4"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r4"
+    }
+
+  # module.endpoint["s"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 s"
+    }
+
+  # module.router["r1"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r1 aG9zdG5hbWUgcjEKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIHdlc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjEKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSB3ZXN0CiEK"
+    }
+
+  # module.router["r2"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r2 aG9zdG5hbWUgcjIKaW50ZXJmYWNlIGExMgogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjIKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK"
+    }
+
+  # module.router["r3"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r3 aG9zdG5hbWUgcjMKaW50ZXJmYWNlIGIxMwogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjMKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiEK"
+    }
+
+  # module.router["r4"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 r4 aG9zdG5hbWUgcjQKaW50ZXJmYWNlIGEyNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDEwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGIzNAogaXAgb3NwZiBhcmVhIDAuMC4wLjAKIGlwIG9zcGYgbmV0d29yayBwb2ludC10by1wb2ludAogaXAgb3NwZiBjb3N0IDMwCiBpcCBvc3BmIGhlbGxvLWludGVydmFsIDEKIGlwIG9zcGYgZGVhZC1pbnRlcnZhbCA0CiEKaW50ZXJmYWNlIGVhc3QKIGlwIG9zcGYgYXJlYSAwLjAuMC4wCiEKcm91dGVyIG9zcGYKIG9zcGYgcm91dGVyLWlkIDEwLjI1NS4wLjQKIHRpbWVycyB0aHJvdHRsZSBzcGYgMjAgNTAgNTAwCiBwYXNzaXZlLWludGVyZmFjZSBlYXN0CiEK"
+    }
+
+  # module.segment["a12"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 a12 r1 r2 10.1/30 10.2/30"
+    }
+
+  # module.segment["a24"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 a24 r2 r4 10.5/30 10.6/30"
+    }
+
+  # module.segment["b13"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 b13 r1 r3 10.9/30 10.10/30"
+    }
+
+  # module.segment["b34"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 b34 r3 r4 10.13/30 10.14/30"
+    }
+
+  # module.segment["east"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 east r4 s 20.1/24 20.10/24"
+    }
+
+  # module.segment["mgmt"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 mgmt mon log 99.1/24 99.2/24"
+    }
+
+  # module.segment["west"].terraform_data.node will be created
+  + resource "terraform_data" "node" {
+      + id               = (known after apply)
+      + triggers_replace = "bp80 west c r1 0.10/24 0.1/24"
+    }
+
+Plan: 19 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  + topology = {
+      + costs   = {
+          + r1 = {
+              + a12  = 10
+              + b13  = 30
+              + west = 0
+            }
+          + r2 = {
+              + a12 = 10
+              + a24 = 10
+            }
+          + r3 = {
+              + b13 = 30
+              + b34 = 30
+            }
+          + r4 = {
+              + a24  = 10
+              + b34  = 30
+              + east = 0
+            }
+        }
+      + links   = {
+          + a12  = "r1 r2 10.1/30 10.2/30"
+          + a24  = "r2 r4 10.5/30 10.6/30"
+          + b13  = "r1 r3 10.9/30 10.10/30"
+          + b34  = "r3 r4 10.13/30 10.14/30"
+          + east = "r4 s 20.1/24 20.10/24"
+          + mgmt = "mon log 99.1/24 99.2/24"
+          + west = "c r1 0.10/24 0.1/24"
+        }
+      + network = "10.80"
+    }
+module.endpoint["c"].terraform_data.node: Creating...
+module.endpoint["c"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["c"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["c"].terraform_data.node: Creation complete after 0s [id=44e19d7b-f35c-9436-7845-1bcdf1a19847]
+module.endpoint["r2"].terraform_data.node: Creating...
+module.endpoint["r2"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r2"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["r2"].terraform_data.node: Creation complete after 0s [id=2b3c645b-76cb-f9a6-ef40-cf5b22df0332]
+module.endpoint["r1"].terraform_data.node: Creating...
+module.endpoint["r1"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r1"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["r1"].terraform_data.node: Creation complete after 0s [id=0b0b757a-7c3a-7104-4410-b6d8578c8325]
+module.endpoint["r4"].terraform_data.node: Creating...
+module.endpoint["r4"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r4"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["r4"].terraform_data.node: Creation complete after 0s [id=2532934d-ee28-45b4-39c8-7b8378308960]
+module.endpoint["log"].terraform_data.node: Creating...
+module.endpoint["log"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["log"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["log"].terraform_data.node: Creation complete after 0s [id=cf393810-b8ec-e9dd-ea9c-31fbbf120ae2]
+module.endpoint["s"].terraform_data.node: Creating...
+module.endpoint["s"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["s"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["s"].terraform_data.node: Creation complete after 1s [id=26017b1d-0aac-54f2-d62b-50de68e8d94c]
+module.endpoint["r3"].terraform_data.node: Creating...
+module.endpoint["r3"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["r3"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["r3"].terraform_data.node: Creation complete after 0s [id=6e53f652-1df7-bbde-6e11-8f5565a6156c]
+module.endpoint["mon"].terraform_data.node: Creating...
+module.endpoint["mon"].terraform_data.node: Provisioning with 'local-exec'...
+module.endpoint["mon"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh endpoint up"]
+module.endpoint["mon"].terraform_data.node: Creation complete after 0s [id=ecf354ef-c589-47d6-1df7-e9cc780378e0]
+module.segment["b34"].terraform_data.node: Creating...
+module.segment["b34"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["b34"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["b34"].terraform_data.node: Creation complete after 0s [id=39a991d9-e61e-bd46-fd3c-f119e416ebf4]
+module.segment["a12"].terraform_data.node: Creating...
+module.segment["a12"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["a12"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["a12"].terraform_data.node: Creation complete after 0s [id=92f3980f-d02c-584c-3c6a-f53732f550e3]
+module.segment["east"].terraform_data.node: Creating...
+module.segment["east"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["east"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["east"].terraform_data.node: Creation complete after 0s [id=d1ddf31f-6910-e692-c5e8-5f6bc4a8c6c5]
+module.segment["a24"].terraform_data.node: Creating...
+module.segment["a24"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["a24"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["a24"].terraform_data.node: Creation complete after 1s [id=2623ddd6-e18b-90cd-72ca-31818bf675fa]
+module.segment["b13"].terraform_data.node: Creating...
+module.segment["b13"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["b13"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["b13"].terraform_data.node: Creation complete after 0s [id=ee7b5edd-db8f-f0f4-07ae-a5012f8a159c]
+module.segment["mgmt"].terraform_data.node: Creating...
+module.segment["mgmt"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["mgmt"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["mgmt"].terraform_data.node: Creation complete after 1s [id=3265b365-17d1-489e-6f79-95683cdec1bb]
+module.segment["west"].terraform_data.node: Creating...
+module.segment["west"].terraform_data.node: Provisioning with 'local-exec'...
+module.segment["west"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh segment up"]
+module.segment["west"].terraform_data.node: Creation complete after 0s [id=4b825d2f-0b2d-046e-19c8-4eefe1fa58a7]
+module.router["r3"].terraform_data.node: Creating...
+module.router["r3"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r3"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router up"]
+module.router["r3"].terraform_data.node (local-exec): 2026/12/20 21:03:31 ZEBRA: [NNACN-54BDA][EC 4043309110] Disabling MPLS support (no kernel support)
+module.router["r3"].terraform_data.node (local-exec): your 131072x1 screen size is bogus. expect trouble
+module.router["r3"].terraform_data.node: Creation complete after 1s [id=98c4e1a3-5f3a-1393-8753-09fee974de13]
+module.router["r2"].terraform_data.node: Creating...
+module.router["r2"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r2"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router up"]
+module.router["r2"].terraform_data.node (local-exec): 2026/12/20 21:03:33 ZEBRA: [NNACN-54BDA][EC 4043309110] Disabling MPLS support (no kernel support)
+module.router["r2"].terraform_data.node (local-exec): your 131072x1 screen size is bogus. expect trouble
+module.router["r2"].terraform_data.node: Creation complete after 1s [id=de31d369-3ef7-1a3e-7812-1f4a0b4609a3]
+module.router["r4"].terraform_data.node: Creating...
+module.router["r4"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r4"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router up"]
+module.router["r4"].terraform_data.node (local-exec): 2026/12/20 21:03:33 ZEBRA: [NNACN-54BDA][EC 4043309110] Disabling MPLS support (no kernel support)
+module.router["r4"].terraform_data.node (local-exec): your 131072x1 screen size is bogus. expect trouble
+module.router["r4"].terraform_data.node: Creation complete after 1s [id=0a0ba660-9fff-a3b3-7ed0-348cd1eb90f6]
+module.router["r1"].terraform_data.node: Creating...
+module.router["r1"].terraform_data.node: Provisioning with 'local-exec'...
+module.router["r1"].terraform_data.node (local-exec): Executing: ["/bin/sh" "-c" "bash adapter.sh router up"]
+module.router["r1"].terraform_data.node (local-exec): 2026/12/20 21:03:34 ZEBRA: [NNACN-54BDA][EC 4043309110] Disabling MPLS support (no kernel support)
+module.router["r1"].terraform_data.node (local-exec): your 131072x1 screen size is bogus. expect trouble
+module.router["r1"].terraform_data.node: Creation complete after 1s [id=63a1719d-5edc-b834-b32d-bf1dcdd838a3]
+
+Apply complete! Resources: 19 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+topology = {
+  "costs" = {
+    "r1" = {
+      "a12" = 10
+      "b13" = 30
+      "west" = 0
+    }
+    "r2" = {
+      "a12" = 10
+      "a24" = 10
+    }
+    "r3" = {
+      "b13" = 30
+      "b34" = 30
+    }
+    "r4" = {
+      "a24" = 10
+      "b34" = 30
+      "east" = 0
+    }
+  }
+  "links" = {
+    "a12" = "r1 r2 10.1/30 10.2/30"
+    "a24" = "r2 r4 10.5/30 10.6/30"
+    "b13" = "r1 r3 10.9/30 10.10/30"
+    "b34" = "r3 r4 10.13/30 10.14/30"
+    "east" = "r4 s 20.1/24 20.10/24"
+    "mgmt" = "mon log 99.1/24 99.2/24"
+    "west" = "c r1 0.10/24 0.1/24"
+  }
+  "network" = "10.80"
+}

@@ -1,0 +1,19 @@
+{
+  "receiver": "CURRENT_THROUGH(19)",
+  "state": "REFERENCE_MISMATCH",
+  "cursor": 19,
+  "actual": [
+    48,
+    29,
+    23
+  ],
+  "expected": [
+    51,
+    29,
+    20
+  ],
+  "same_accounts": false,
+  "same_journal": false,
+  "conserved": true,
+  "observed_utc": "2026-12-20T21:26:44.913029Z"
+}

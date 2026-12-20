@@ -1,0 +1,42 @@
+{
+  "run_id": "20261215T041337130-9ef13658",
+  "command": "make lab-up",
+  "start_utc": "2026-12-15T04:13:37.1357139Z",
+  "monotonic_origin": 382297145347,
+  "ticks_per_second": 1000000000,
+  "elapsed_ms": 13009.4145,
+  "profile": "ROUTED_FIXTURE",
+  "ledger": "FOUR_MEMBER_FIXTURE",
+  "outcome": "PASS",
+  "assertions": [
+    "lab-up"
+  ],
+  "error": null,
+  "source": "2ee063bb9d913a814dcf8c817561a04d44b39a30225a6dc8aa2e67b43a78158a",
+  "tree": "export",
+  "versions": "10.0.116\n3.45.1\ng\u002B\u002B (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0\ncmake version 3.28.3\nTerraform v1.12.2\nfrr\t8.4.4-1.1ubuntu6.8",
+  "host": "Linux 6.6.87.2-microsoft-standard-WSL2 x86_64\n12\nMemTotal:        7810260 kB\nmodel name\t: AMD Ryzen 5 7530U with Radeon Graphics",
+  "seed": 1901,
+  "inputs": {
+    "contracts/v1/EV19.sha256": "5a5e8ff7fd0c25ed83309acbc09ff6aa5dd1ffbb00cf8657b83c0430c78ed1cb",
+    "contracts/v1/README.md": "d4f7be3c5c7e6d9bbfc7001682177620bb9891294ab427501460b9de740d6c45",
+    "fixtures/v1/bad-mirror-18.csv": "7d407fbfa347610e2f7870816f77f61b073b03394073ce49fb0312935df6ddc6",
+    "fixtures/v1/committed.csv": "69deeb4818a162141e4b8bbcdb7ee8e50ee87d9788a6d398404159488d3f5cfe",
+    "fixtures/v1/edge.csv": "6ac9968c17630ee4c233b02ba876b4f1b5a8db4aa9f9c51954ad9fd9d24c114c",
+    "fixtures/v1/expected-18.csv": "9061b601a09774166b1a74eee23941e9d483345e53b9e48149bfb92d43d0b629",
+    "fixtures/v1/expected-positions.csv": "6a657c6ec1ae4cca1c62c7ad1ce12e0ba7961208cebd722bd39d45ec9c98652a",
+    "fixtures/v1/health.csv": "76d4ba3b20afd9dc7147ece6bd3e094458b3a29ee933e208c5e7d254772ed262",
+    "fixtures/v1/opening.csv": "178e3de4b27653dabc72e8e83b206eedb609162ca51b76d08fb27887c1b553af"
+  },
+  "files": {
+    "apply.txt": "d6cf8ca3ae3dc21465bdf9c4c3b60563fc2e7f343019b53862026ed28b4d920e",
+    "init.txt": "0a3574ed67bc7a7c52309890cf7970b8981186aa26066faf4542cc53b592fe1a",
+    "matrix.txt": "d3234d6257013cabeef4bdf3439b922fea853eb795af74933f1d5bc2ac926fdf",
+    "primary.txt": "20ece94fd90f568f47adedb545f533e40670573d184fb943ea6756faeed7c577",
+    "result.json": "9a9200a3888e9d8c8f550f62829603a83ab06dc3690afdd60dd53cfb3cae9b95",
+    "steady.txt": "ee434a6a34edec07743a98daf009d52242d5deb09b54f34cc168f365cf29a39d",
+    "summary.md": "3502f0b114aeacc01976728a482fc220c7f794aff526cc2fba4f107ba560de3b",
+    "topology.txt": "639ced665f1df0d39b63a48f7bc785d4e2410447656dbc45056504e8ab406305",
+    "validate.txt": "f7997225125835fdd14060ac776d273f394b874f9a481b9e2122c83dc8adc5c1"
+  }
+}

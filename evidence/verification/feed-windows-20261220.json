@@ -1,0 +1,459 @@
+{
+  "package_sha256": "D6F59F329F79527764929985333CA6D1F0052FDA8EA4B9E078D260F0D2EC363D",
+  "package_files": 24,
+  "engine_sha256": "A5C9079B4802A7718C673F16C1C2F656361CC6341A9B68C2E20C56904BEBF08C",
+  "download_hashes": 10,
+  "history": 29,
+  "parent": "20261220T212739240-8be4a7bc",
+  "resumed": "20261220T212746731-c4121c17",
+  "trials": [
+    {
+      "id": "20261220T212728576-da34751f",
+      "mode": "pause",
+      "transport": "file",
+      "state": "GAPPED",
+      "cursor": 18,
+      "positions": [
+        48,
+        32,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212729985-343a8e53",
+      "mode": "resume",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 1,
+      "duplicates": 4,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212731714-7282e810",
+      "mode": "healthy",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212732707-1068ea52",
+      "mode": "reorder",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212733249-9a4a0c9a",
+      "mode": "single",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212733805-4acb5c4f",
+      "mode": "middle",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 2,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212734378-e2dbce3e",
+      "mode": "unavailable",
+      "transport": "file",
+      "state": "INCOMPLETE",
+      "cursor": 18,
+      "positions": [
+        48,
+        32,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 2,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212734968-ce71509c",
+      "mode": "no-head",
+      "transport": "file",
+      "state": "INCOMPLETE",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212735637-e62619f5",
+      "mode": "conflict",
+      "transport": "file",
+      "state": "CONFLICT",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212736201-6a713db2",
+      "mode": "overflow",
+      "transport": "file",
+      "state": "INCOMPLETE",
+      "cursor": 15,
+      "positions": [
+        50,
+        30,
+        20
+      ],
+      "late": 0,
+      "duplicates": 1,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212736752-46ae4351",
+      "mode": "epoch",
+      "transport": "file",
+      "state": "INCOMPLETE",
+      "cursor": 15,
+      "positions": [
+        50,
+        30,
+        20
+      ],
+      "late": 0,
+      "duplicates": 0,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212737280-fb033f12",
+      "mode": "swap",
+      "transport": "file",
+      "state": "REFERENCE_MISMATCH",
+      "cursor": 19,
+      "positions": [
+        48,
+        29,
+        23
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212737812-cfa4de57",
+      "mode": "race",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 1,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212738391-b0f1f463",
+      "mode": "restart",
+      "transport": "file",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 0,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212739240-8be4a7bc",
+      "mode": "pause",
+      "transport": "udp",
+      "state": "GAPPED",
+      "cursor": 18,
+      "positions": [
+        48,
+        32,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212739810-5490ea0b",
+      "mode": "resume",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 1,
+      "duplicates": 4,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212740300-4fa999da",
+      "mode": "healthy",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212740717-6b2c3029",
+      "mode": "reorder",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212741147-1a2f1f05",
+      "mode": "single",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212741578-bb9b6afb",
+      "mode": "middle",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 2,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212742030-918dc9dd",
+      "mode": "unavailable",
+      "transport": "udp",
+      "state": "INCOMPLETE",
+      "cursor": 18,
+      "positions": [
+        48,
+        32,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 2,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212742437-db0d0a07",
+      "mode": "no-head",
+      "transport": "udp",
+      "state": "INCOMPLETE",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212742869-883c6830",
+      "mode": "conflict",
+      "transport": "udp",
+      "state": "CONFLICT",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 3,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212743312-e9027246",
+      "mode": "overflow",
+      "transport": "udp",
+      "state": "INCOMPLETE",
+      "cursor": 15,
+      "positions": [
+        50,
+        30,
+        20
+      ],
+      "late": 0,
+      "duplicates": 1,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212743878-554f057a",
+      "mode": "epoch",
+      "transport": "udp",
+      "state": "INCOMPLETE",
+      "cursor": 15,
+      "positions": [
+        50,
+        30,
+        20
+      ],
+      "late": 0,
+      "duplicates": 0,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212744442-0d2b9d1d",
+      "mode": "swap",
+      "transport": "udp",
+      "state": "REFERENCE_MISMATCH",
+      "cursor": 19,
+      "positions": [
+        48,
+        29,
+        23
+      ],
+      "late": 0,
+      "duplicates": 4,
+      "requests": 0,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212745033-cc01f09a",
+      "mode": "race",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 1,
+      "requests": 1,
+      "socket_missing": 0
+    },
+    {
+      "id": "20261220T212745589-ac9508f3",
+      "mode": "restart",
+      "transport": "udp",
+      "state": "CURRENT_THROUGH(19)",
+      "cursor": 19,
+      "positions": [
+        51,
+        29,
+        20
+      ],
+      "late": 0,
+      "duplicates": 0,
+      "requests": 1,
+      "socket_missing": 0
+    }
+  ]
+}

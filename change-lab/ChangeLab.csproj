@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <UseAppHost>false</UseAppHost>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <CheckForOverflowUnderflow>true</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Compile Include="*.cs;app/*.cs;../register/*.cs;../integration/Run.cs" />
+    <PackageReference Include="Microsoft.Data.Sqlite.Core" Version="10.0.16" />
+    <PackageReference Include="SQLitePCLRaw.provider.sqlite3" Version="2.1.11" />
+    <Content Include="../register/sql/schema.sql" Link="register/sql/schema.sql" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../fixtures/v1/opening.csv;../fixtures/v1/seed.csv;../fixtures/v1/health.csv" Link="fixtures/v1/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../docs/change-review.md" Link="docs/change-review.md" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="route.sh;infra/**/*.tf;infra/**/*.tftpl;infra/**/*.sh" Exclude="infra/.terraform/**/*" Link="change-lab/%(Identity)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="app/lab.css;app/Start Change Lab.cmd;app/README.txt" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

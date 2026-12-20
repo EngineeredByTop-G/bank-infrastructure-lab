@@ -1,0 +1,5 @@
+stream_id,epoch,seq,event_id,instruction_id,asset,from_account,to_account,units
+S1,E1,16,EV16,TX16,FUND,A,B,5
+S1,E1,17,EV17,TX17,FUND,B,C,3
+S1,E1,18,EV18,TX18,FUND,C,A,3
+S1,E1,19,EV19,TX19,FUND,B,A,3

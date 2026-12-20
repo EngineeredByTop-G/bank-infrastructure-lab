@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "error": null,
+  "assertions": [
+    "ordered journal, independent oracle, replay and late copy"
+  ]
+}

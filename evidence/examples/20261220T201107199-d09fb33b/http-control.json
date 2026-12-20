@@ -1,0 +1,7 @@
+{
+  "http_only": "APPROVE",
+  "correct": "ROLLBACK",
+  "responses": 3,
+  "misses": 3,
+  "oldest": 3025.2643
+}

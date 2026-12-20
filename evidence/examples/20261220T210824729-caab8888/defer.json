@@ -1,0 +1,11 @@
+{
+  "decision": "DEFER",
+  "reason": "R3 unavailable",
+  "blockers": [
+    "R3 forward path unavailable",
+    "R3 return path unavailable",
+    "Three consecutive commits required"
+  ],
+  "profile": "SIMULATED",
+  "action": "leave R2 in service"
+}

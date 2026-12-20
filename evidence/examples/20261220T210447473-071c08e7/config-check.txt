@@ -1,0 +1,88 @@
+a12 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.1/30, Broadcast 10.80.10.3, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.1, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.245s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b13 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.9/30, Broadcast 10.80.10.11, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.1, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.116s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+a12 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.2/30, Broadcast 10.80.10.3, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.2, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.961s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+a24 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.5/30, Broadcast 10.80.10.7, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.2, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.857s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b13 is up
+  ifindex 3, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.10/30, Broadcast 10.80.10.11, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.3, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.732s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b34 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.13/30, Broadcast 10.80.10.15, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.3, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.618s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+a24 is up
+  ifindex 4, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.6/30, Broadcast 10.80.10.7, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.4, Network Type POINTOPOINT, Cost: 10
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.484s
+  Neighbor Count is 1, Adjacent neighbor count is 1
+b34 is up
+  ifindex 2, MTU 1500 bytes, BW 10000 Mbit <UP,BROADCAST,RUNNING,MULTICAST>
+  Internet Address 10.80.10.14/30, Broadcast 10.80.10.15, Area 0.0.0.0
+  MTU mismatch detection: enabled
+  Router ID 10.255.0.4, Network Type POINTOPOINT, Cost: 30
+  Transmit Delay is 1 sec, State Point-To-Point, Priority 1
+  No backup designated router on this network
+  Multicast group memberships: OSPFAllRouters
+  Timer intervals configured, Hello 1s, Dead 4s, Wait 4s, Retransmit 5
+    Hello due in 0.359s
+  Neighbor Count is 1, Adjacent neighbor count is 1

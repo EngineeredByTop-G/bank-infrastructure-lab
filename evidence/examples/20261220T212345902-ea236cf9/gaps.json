@@ -1,0 +1,254 @@
+[
+  {
+    "trial": "10",
+    "unresolved": 901,
+    "buffered": 256,
+    "never_seen": 10,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "11",
+    "unresolved": 901,
+    "buffered": 256,
+    "never_seen": 10,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "12",
+    "unresolved": 901,
+    "buffered": 256,
+    "never_seen": 10,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "19",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "20",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "21",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "22",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "23",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "24",
+    "unresolved": 751,
+    "buffered": 256,
+    "never_seen": 20,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "37",
+    "unresolved": 901,
+    "buffered": 891,
+    "never_seen": 10,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "38",
+    "unresolved": 901,
+    "buffered": 891,
+    "never_seen": 10,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "39",
+    "unresolved": 901,
+    "buffered": 891,
+    "never_seen": 10,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "46",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "47",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "48",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "49",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "50",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "51",
+    "unresolved": 751,
+    "buffered": 731,
+    "never_seen": 20,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "64",
+    "unresolved": 4901,
+    "buffered": 256,
+    "never_seen": 50,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "65",
+    "unresolved": 4901,
+    "buffered": 256,
+    "never_seen": 50,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "66",
+    "unresolved": 4901,
+    "buffered": 256,
+    "never_seen": 50,
+    "reason": "feed_a record 356 RECORD_LIMIT"
+  },
+  {
+    "trial": "73",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "74",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "75",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 506 RECORD_LIMIT"
+  },
+  {
+    "trial": "76",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "77",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "78",
+    "unresolved": 4751,
+    "buffered": 256,
+    "never_seen": 100,
+    "reason": "feed_a record 1011 RECORD_LIMIT"
+  },
+  {
+    "trial": "91",
+    "unresolved": 4901,
+    "buffered": 4851,
+    "never_seen": 50,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "92",
+    "unresolved": 4901,
+    "buffered": 4851,
+    "never_seen": 50,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "93",
+    "unresolved": 4901,
+    "buffered": 4851,
+    "never_seen": 50,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "100",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "101",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "102",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "103",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "104",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  },
+  {
+    "trial": "105",
+    "unresolved": 4751,
+    "buffered": 4651,
+    "never_seen": 100,
+    "reason": "DRAIN_TIMEOUT"
+  }
+]

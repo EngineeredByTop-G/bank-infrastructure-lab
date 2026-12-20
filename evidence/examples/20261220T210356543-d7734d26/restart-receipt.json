@@ -1,0 +1,16 @@
+{
+  "accepted": {
+    "state": "PENDING",
+    "reason": null,
+    "digest": "ce3eb846eed07eff90ed605b5908a0c00b306b2a46de0a0185be9609f14fad72",
+    "event_id": null,
+    "seq": null
+  },
+  "recovered": {
+    "state": "PENDING",
+    "reason": null,
+    "digest": "ce3eb846eed07eff90ed605b5908a0c00b306b2a46de0a0185be9609f14fad72",
+    "event_id": null,
+    "seq": null
+  }
+}

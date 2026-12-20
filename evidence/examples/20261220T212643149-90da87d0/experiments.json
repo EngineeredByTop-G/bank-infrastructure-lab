@@ -1,0 +1,226 @@
+[
+  {
+    "mode": "healthy",
+    "transport": "file",
+    "id": "20261220T212644282-98b8b385",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "reorder",
+    "transport": "file",
+    "id": "20261220T212644309-db455853",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "single",
+    "transport": "file",
+    "id": "20261220T212644328-027c8a7a",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "6e6fcc07297467a200d70d7f40a5a65b84605a7d975cbe207d5651918b652da2"
+  },
+  {
+    "mode": "middle",
+    "transport": "file",
+    "id": "20261220T212644343-875cc090",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "729196574cd9f98881c9fa79b20831acc8b8a386c1385cf586198a96c6c85aed"
+  },
+  {
+    "mode": "pause",
+    "transport": "file",
+    "id": "20261220T212644363-4c69a9fd",
+    "state": "GAPPED",
+    "cursor": 18,
+    "fingerprint": "c821d7a696d48b0b526f23968b7708af941a89e8122ab7a75cf13eb26bbe284d"
+  },
+  {
+    "mode": "resume",
+    "transport": "file",
+    "id": "20261220T212644380-35ba7092",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "0f2875686968ee9b43ae7f528d08978cf420618b7eb1d962c539497b400334f6"
+  },
+  {
+    "mode": "unavailable",
+    "transport": "file",
+    "id": "20261220T212644399-67ae4273",
+    "state": "INCOMPLETE",
+    "cursor": 18,
+    "fingerprint": "0dec32e02efd25e605a033a22cb365cd25787a023e52534f70e1c7d7234d7998"
+  },
+  {
+    "mode": "no-head",
+    "transport": "file",
+    "id": "20261220T212644419-68130d99",
+    "state": "INCOMPLETE",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "conflict",
+    "transport": "file",
+    "id": "20261220T212644444-2f03fa4f",
+    "state": "CONFLICT",
+    "cursor": 19,
+    "fingerprint": "0f2875686968ee9b43ae7f528d08978cf420618b7eb1d962c539497b400334f6"
+  },
+  {
+    "mode": "overflow",
+    "transport": "file",
+    "id": "20261220T212644476-e1668837",
+    "state": "INCOMPLETE",
+    "cursor": 15,
+    "fingerprint": "fac69bd6f07f76dda971718184d192a9937a31c13e0ea03e26e2d8e4faf4c348"
+  },
+  {
+    "mode": "epoch",
+    "transport": "file",
+    "id": "20261220T212644500-f765742a",
+    "state": "INCOMPLETE",
+    "cursor": 15,
+    "fingerprint": "fac69bd6f07f76dda971718184d192a9937a31c13e0ea03e26e2d8e4faf4c348"
+  },
+  {
+    "mode": "swap",
+    "transport": "file",
+    "id": "20261220T212644519-29f6cbff",
+    "state": "REFERENCE_MISMATCH",
+    "cursor": 19,
+    "fingerprint": "f37c91d3744f08c5ed6cacf82e56dd5dc8fe4427ff1b5cfba9f8f1eaf7354292"
+  },
+  {
+    "mode": "race",
+    "transport": "file",
+    "id": "20261220T212644544-54de291e",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "bd5e84aaf298396a67911134176b71ba091ceacdac2d1360e407a4f7577c63a2"
+  },
+  {
+    "mode": "restart",
+    "transport": "file",
+    "id": "20261220T212644564-1dd37cb1",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "67d811eeea1f54d7e085919f887a96ad99d055df8ffe3edb9d7242b2f4f5e65d"
+  },
+  {
+    "mode": "healthy",
+    "transport": "udp",
+    "id": "20261220T212644605-ca4d65e2",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "reorder",
+    "transport": "udp",
+    "id": "20261220T212644628-9ff3fd83",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "single",
+    "transport": "udp",
+    "id": "20261220T212644655-156e5f7e",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "6e6fcc07297467a200d70d7f40a5a65b84605a7d975cbe207d5651918b652da2"
+  },
+  {
+    "mode": "middle",
+    "transport": "udp",
+    "id": "20261220T212644680-1c307bea",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "729196574cd9f98881c9fa79b20831acc8b8a386c1385cf586198a96c6c85aed"
+  },
+  {
+    "mode": "pause",
+    "transport": "udp",
+    "id": "20261220T212644710-6be4cf10",
+    "state": "GAPPED",
+    "cursor": 18,
+    "fingerprint": "c821d7a696d48b0b526f23968b7708af941a89e8122ab7a75cf13eb26bbe284d"
+  },
+  {
+    "mode": "resume",
+    "transport": "udp",
+    "id": "20261220T212644734-298696d6",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "0f2875686968ee9b43ae7f528d08978cf420618b7eb1d962c539497b400334f6"
+  },
+  {
+    "mode": "unavailable",
+    "transport": "udp",
+    "id": "20261220T212644763-2c6e93f3",
+    "state": "INCOMPLETE",
+    "cursor": 18,
+    "fingerprint": "0dec32e02efd25e605a033a22cb365cd25787a023e52534f70e1c7d7234d7998"
+  },
+  {
+    "mode": "no-head",
+    "transport": "udp",
+    "id": "20261220T212644798-7f2cef5c",
+    "state": "INCOMPLETE",
+    "cursor": 19,
+    "fingerprint": "699cefcfe4fa7c34c5a375473be30eb9b41e075d1320db59586b68cc309b2c9e"
+  },
+  {
+    "mode": "conflict",
+    "transport": "udp",
+    "id": "20261220T212644821-4c278d05",
+    "state": "CONFLICT",
+    "cursor": 19,
+    "fingerprint": "0f2875686968ee9b43ae7f528d08978cf420618b7eb1d962c539497b400334f6"
+  },
+  {
+    "mode": "overflow",
+    "transport": "udp",
+    "id": "20261220T212644854-7276d18c",
+    "state": "INCOMPLETE",
+    "cursor": 15,
+    "fingerprint": "fac69bd6f07f76dda971718184d192a9937a31c13e0ea03e26e2d8e4faf4c348"
+  },
+  {
+    "mode": "epoch",
+    "transport": "udp",
+    "id": "20261220T212644880-8eac3816",
+    "state": "INCOMPLETE",
+    "cursor": 15,
+    "fingerprint": "fac69bd6f07f76dda971718184d192a9937a31c13e0ea03e26e2d8e4faf4c348"
+  },
+  {
+    "mode": "swap",
+    "transport": "udp",
+    "id": "20261220T212644903-829dc25c",
+    "state": "REFERENCE_MISMATCH",
+    "cursor": 19,
+    "fingerprint": "f37c91d3744f08c5ed6cacf82e56dd5dc8fe4427ff1b5cfba9f8f1eaf7354292"
+  },
+  {
+    "mode": "race",
+    "transport": "udp",
+    "id": "20261220T212644931-d1d640ef",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "bd5e84aaf298396a67911134176b71ba091ceacdac2d1360e407a4f7577c63a2"
+  },
+  {
+    "mode": "restart",
+    "transport": "udp",
+    "id": "20261220T212644957-d9fdb468",
+    "state": "CURRENT_THROUGH(19)",
+    "cursor": 19,
+    "fingerprint": "67d811eeea1f54d7e085919f887a96ad99d055df8ffe3edb9d7242b2f4f5e65d"
+  }
+]
