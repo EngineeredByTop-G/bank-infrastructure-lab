@@ -1,3 +1,4 @@
+import {createFlow,pageUniforms,pageVertex} from './flow.js'
 import * as T from './three.js'
 import {person} from './person.js'
 
@@ -7,7 +8,7 @@ const TAU=Math.PI*2
 
 // GPU choreography. One field takes the shape of a torus, a ledger,
 // a routing lattice and a sequence of orbits, retaining each point's identity.
-function field(scene,uniforms,n,mode){
+function field(scene,uniforms,n,mode,page=false){
  const coordinates=new Float32Array(n*3)
  let seed=91441+mode
  const rnd=()=>((seed=seed*16807%2147483647)/2147483647)
@@ -22,6 +23,7 @@ function field(scene,uniforms,n,mode){
  const m=new T.ShaderMaterial({uniforms,transparent:true,depthWrite:false,blending:T.AdditiveBlending,
  defines:{KIND:mode},vertexShader:`
    uniform float time,density,release,drift,azimuth,entrance,scroll;
+   ${page?pageUniforms:''}
    uniform vec3 morph;
    uniform vec2 cursor;
    uniform float pull;
@@ -98,6 +100,7 @@ function field(scene,uniforms,n,mode){
     shine*=1.+wave*1.4;
     gl_Position=projectionMatrix*modelViewMatrix*vec4(a,1.);
     gl_PointSize=clamp(size*density,1.,8.);
+    ${page?pageVertex:''}
    }`,
    fragmentShader:`
     varying vec3 lightColor; varying float shine;
@@ -164,6 +167,7 @@ export async function drawLab(select){
  const motion=document.querySelector('#motion'),home=document.querySelector('#home')
  const pref=matchMedia('(prefers-reduced-motion: reduce)'),reduce=pref.matches
  const life=new AbortController(),signal=life.signal
+ let flow=null
  const aim=new T.Vector2()
  let active=false,lastMove=0,vertical=0
  let moving=!reduce,visible=true,dirty=true,raf=0,last=0,t=0,entry=reduce?2:0
@@ -179,6 +183,10 @@ export async function drawLab(select){
   active=false;pointer=pointerY=0
  }
  function button(){
+  if(!flow&&moving){
+   try{flow=createFlow(field,U,signal)}catch{document.querySelector('#current')?.remove()}
+  }
+  flow?.enable(moving)
   document.body.classList.toggle('interactive',moving)
   document.body.classList.toggle('paused',!moving)
   motion.innerHTML=window.icon(moving?'pause':'play')
@@ -255,9 +263,9 @@ export async function drawLab(select){
  },{signal,passive:true})
  function paint(now){
    raf=0
-   if(!tour&&!visible)return
+   if(!tour&&!visible&&!flow?.live)return
    if(moving)raf=requestAnimationFrame(paint)
-   if(!dirty&&now-last<(active||drag?15:30))return
+   if(!dirty&&now-last<(active||drag||flow?.live?15:30))return
    const dt=last?clamp((now-last)/1000,0,.29):.016;last=now;dirty=false
    if(moving){t+=dt;entry+=dt;travel+=dt;response+=dt}
    const w=canvas.clientWidth,h=canvas.clientHeight
@@ -274,6 +282,9 @@ export async function drawLab(select){
    U.scroll.value=tour?0:progress
    U.azimuth.value=(tour?0:yaw)+hover*.27
    U.drift.value=vertical*.63
+   if(!tour)flow?.render(now,dt)
+   clouds[0].visible=!!tour||!flow?.live
+   if(!tour&&!visible)return
    const walking=tour?1-smooth((travel-1.14)/.65):0
    const zoom=tour?smooth((travel-1.44)/1.5):0
    const height=tour?5200-zoom*Math.min(2660,Math.max(0,5030-1600*h/w)):Math.max(mobile?1770:1950,1490*h/w)

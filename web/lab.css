@@ -337,3 +337,74 @@ dialog::backdrop{background:#030305de;}
 @keyframes arrive{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:none}}
 .interactive :is(.story,.exhibit,.finale){animation:arrive .34s ease-out}
 .paused *{animation-play-state:paused!important}
+
+/* One continuous backdrop behind the page. The three anchors reserve empty
+   space for each sculpture, including when a heading wraps on a phone. */
+.orbit{display:none}
+body.currents{isolation:isolate;background:#040409}
+#current{position:fixed;inset:0;display:block;width:100%;height:100%;z-index:-1;pointer-events:none;user-select:none}
+.currents #hero{background:linear-gradient(180deg,#0303071f,transparent 82%)}
+.currents #model:before{opacity:.66}
+.currents .section-title,.currents .results-title{
+ display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;
+ column-gap:4%;row-gap:18px;align-items:center;margin-bottom:clamp(22px,4vh,48px)
+}
+.currents .section-title h2,.currents .results-title .eyebrow{grid-column:1;align-self:end}
+.currents .section-title p,.currents .results-title h2{grid-column:1;align-self:start;margin:0}
+.currents .results-title{grid-template-rows:auto auto}
+.currents .results-title .eyebrow{align-self:end}
+.currents .results-title h2{max-width:11ch}
+.currents .orbit{display:block;pointer-events:none;grid-column:2;grid-row:1 / span 2;height:clamp(255px,23vw,365px)}
+.currents .results-title .orbit{height:clamp(235px,21vw,345px)}
+.currents .case{background:linear-gradient(100deg,#111122ee,rgba(12,11,26,.87) 37%,#110f2208 64%,#30296b0a);border:1px solid #b7bcff23}
+.currents .case .orbit{position:absolute;inset:5% 0 5% 49%;height:auto}
+.currents .case>svg{display:none}
+.currents .systems{background:linear-gradient(110deg,#0d0c19ed,#0d0c19bd)}
+.currents .proof{background:linear-gradient(90deg,#040409b3,#04040982 75%,transparent)}
+.currents .proof p,.currents .section-title p{color:#c6c6d6}
+.currents :is(#projects,#incident,#evidence,footer) :is(h2,h3,p,.eyebrow,.textlink,.modes){text-shadow:0 1px 9px #030309,0 0 24px #030309}
+.currents #lab,.currents .bench{box-shadow:0 14px 70px #0303097d}
+.currents footer{margin-top:clamp(120px,18svh,208px);background:linear-gradient(180deg,#0505083b,#040409be)}
+@media (min-width:761px) and (max-width:980px){
+ .currents .case{padding-inline:4%}
+ .currents .case p{max-width:47%}
+ .currents .case .actions{max-width:48%}
+ .currents .case .orbit{left:54%}
+}
+@media(max-width:760px){
+ .currents .section-title,.currents .results-title{display:flex;align-items:flex-start;gap:14px;flex-direction:column;margin-bottom:16px}
+ .currents .orbit,.currents .results-title .orbit,.currents .case .orbit{position:static;order:3;width:100%;height:clamp(175px,48vw,254px);margin:4px 0}
+ .currents .case .orbit{height:clamp(215px,60vw,300px);margin-top:36px}
+ .currents .case{margin-bottom:clamp(84px,13svh,132px);padding-bottom:12px;background:linear-gradient(180deg,#171529ef,rgba(9,8,22,.89) 43%,#1c163909 72%)}
+ .currents .results-title h2{max-width:none}
+ .currents .section-title h2,.currents .results-title .eyebrow{align-self:flex-start}
+ .currents .proof{background:linear-gradient(110deg,#040409ae,#040409b0 83%,transparent)}
+}
+@keyframes enter-view{from{opacity:.38;translate:0 22px}to{opacity:1;translate:0 0}}
+@supports (animation-timeline:view()){
+ @media(prefers-reduced-motion:no-preference){
+  .currents.interactive :is(.section-title h2,.section-title p,.labhead h2,.case h2,.case p,.results-title h2,.proof>div){
+   animation:enter-view linear both;animation-timeline:view();animation-range:entry 0% cover 16%
+  }
+ }
+}
+#current{background:
+ radial-gradient(ellipse 33% 35% at var(--cx,73%) var(--cy,40%),rgb(96 88 231 / var(--strength,.13)),transparent),
+ radial-gradient(ellipse at 93% 1%,#14473e59,transparent 38%),
+ radial-gradient(ellipse at 95% 96%,#3d318f5e,transparent 38%),
+ radial-gradient(ellipse at 3% 12%,#1813378c,transparent 34%),#030307}
+#current[hidden]{display:none!important}
+@media(prefers-reduced-motion:no-preference){
+ html:has(.currents.interactive){scroll-behavior:smooth}
+}
+.currents #lab,.currents .bench{background:rgba(16,16,24,.944)}
+.currents #lab .visual{background:linear-gradient(125deg,#1c1b30ed,#10111cef)}
+/* Keep fine text legible as the stream crosses the left side. */
+.currents :is(.section-title,.results-title){position:relative;isolation:isolate}
+.currents :is(.section-title,.results-title)::before{
+ content:"";position:absolute;z-index:-1;inset:0 40% 0 -7%;pointer-events:none;
+ background:radial-gradient(ellipse 64% 52% at 37% 51%,#040409cc,#0404096b 55%,transparent 92%)
+}
+@media(max-width:760px){
+ .currents :is(.section-title,.results-title)::before{inset:-9% -4% 46%}
+}

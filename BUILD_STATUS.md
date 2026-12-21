@@ -1,8 +1,18 @@
-# Build status · 20 December 2026 UTC
+# Build status · 21 December 2026 UTC
 
 **The 51-unit request at event 18 was held.** The authoritative holdings were 48/32/20. The mirror said 54/29/17. Both totals were 100. Correcting the mirror removed three discrepancies while leaving A three short. After a single TX19 credit, the decision stayed pending until replay restored event 19. Only a fresh check was eligible.
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
+
+## Continuous particle transitions · 21 December 2026 UTC
+
+[Public version 6](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) keeps the presenter in the opening portrait and the guided tour. A separate, non-interactive background carries the particles across the rest of the page. The three projects use stacked rings, a rotating cube and braided streams. The incident and results use a knot and an orbital disk. Visitors can pause motion from the opening screen. Reduced motion starts with the background disabled.
+
+To reproduce the visual check, scroll gradually from the portrait to Projects. Choose each project, continue to the incident, measurements and footer, then reverse direction. The stream should reform at each heading. The lab inputs must remain clickable throughout. Repeat with motion paused and with a touch viewport.
+
+- **PASS** in Chrome locally and on the [public site](browser-checks.txt). No console, page or HTTP errors were reported. The [browser suite](browser-checks.cjs) checked the forward and reverse transitions, all project choices, changing pixels while the page was stationary, the backdrop’s pointer isolation, pause, keyboard focus and 390 × 844 emulated touch navigation. The suite also checked all three labs, seven decisions, four endings and twelve chart configurations.
+- **PASS** on public file verification. All 30 files matched the local build after removing the hosting provider’s script from the comparison.
+- **PASS** for eight Node tests and Python verification of 1,489 files across 77 manifests and 87 native inputs. The update changed the browser presentation. The original native runs and their dates remain below.
 
 ## Portrait and reading experience · 20 December 2026 UTC
 

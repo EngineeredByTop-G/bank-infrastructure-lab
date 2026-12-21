@@ -35,7 +35,7 @@
 </div>
 </section>
 <section id="projects" class="wrap">
-<div class="section-title"><h2>The <em>projects</em></h2><p>Try the same 51-unit request from three different angles. Each experiment runs here in your browser with synthetic data.</p></div>
+<div class="section-title"><h2>The <em>projects</em></h2><p>Try the same 51-unit request from three different angles. Each experiment runs here in your browser with synthetic data.</p><div class="orbit" aria-hidden="true"></div></div>
 <div class="systems" aria-label="Choose a project">
 <button data-lab="0"><i data-icon="db"></i><span><strong>Register</strong><small>Ledger reconciliation</small></span><b>01</b></button>
 <button data-lab="1"><i data-icon="net"></i><span><strong>Change Lab</strong><small>Network failover</small></span><b>02</b></button>
@@ -45,13 +45,13 @@
 <div id="lab"></div>
 <p class="note">Interactive browser model · Synthetic FUND units · No real accounts or network changes</p>
 </section>
-<section id="incident" class="wrap"><div class="case">
+<section id="incident" class="wrap"><div class="case"><div class="orbit" aria-hidden="true"></div>
 <div class="eyebrow">The missing 19th event</div>
 <h2>Would you release<br><em>51 units?</em></h2>
 <p>One book says 48, the other says 54. Work through seven decisions with me and compare the four ways this incident can end.</p>
 <div class="actions"><button class="primary" data-investigate>Make the decisions</button><button data-film><i data-icon="play"></i>Watch the tour</button></div></div></section>
 <section id="evidence" class="wrap">
-<div class="eyebrow">Recorded on 20 December 2026</div><h2>Inside the <em>test runs</em></h2>
+<div class="results-title"><div class="eyebrow">Recorded on 20 December 2026</div><h2>Inside the <em>test runs</em></h2><div class="orbit" aria-hidden="true"></div></div>
 <div class="proof">
 <div><h3><b>53</b> release checks passed</h3><p>I ran 17 checks for Register, 16 for Change Lab and 20 for Feed Recovery on one Ubuntu host in WSL2. Four simulated members voted on each commit.</p><a class="textlink" href="https://github.com/EngineeredByTop-G/bank-infrastructure-lab/blob/main/BUILD_STATUS.md">Read the build report</a></div>
 <div><h3><b>571.6 ms</b> to verify the route</h3><p>After I took R2 offline, R3 carried traffic both ways. One of three early reads failed. The first verified commit came at 642.7 ms. I could account for every write.</p><a href="metrics.json" class="textlink">Inspect run metrics</a></div>
