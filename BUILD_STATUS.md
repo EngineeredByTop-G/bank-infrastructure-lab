@@ -4,6 +4,18 @@
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
 
+## Responsive profile and portfolio · 21 December 2026 UTC
+
+[GitHub profile](https://github.com/EngineeredByTop-G) · [Live portfolio](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Browser checks](responsive-checks.cjs)
+
+The profile uses linked, looping WebP renders of the portfolio’s 3D character and particle formations. At widths up to 940 CSS pixels the images use a compact composition. Reduced-motion visitors get still images. The live portfolio handles pointer interaction and scroll-driven animation. Version 7 places the opening portrait above the introduction on tall tablets and gives the presenter and tour controls separate layout areas.
+
+- **PASS** on the [public profile and portfolio](responsive-checks.txt) at 17 viewport sizes from 320 × 568 to 1920 × 1080 in Chrome 159, Edge 159, Firefox 162 and WebKit 27.2 on Windows. The profile checks verified all four image links, animated portrait frames, compact and wide images, reduced-motion sources and text links. The portfolio layout checks used reduced motion and covered all three labs, the evidence chart and tour controls. The [full Chrome suite](browser-checks.txt) also verified active motion, scrolling in both directions and fallback behavior. These checks used browser viewports and touch emulation. They do not establish behavior on every physical device or in native apps.
+- **PASS** for signed-out navigation in Chrome with touch emulation at 390 × 844. Tapping the portrait opened the live site. From the profile, tapping Register and repairing the mirror produced `HOLD_INSUFFICIENT`. Change Lab verified the alternate route. Feed Recovery reached `CURRENT_THROUGH(19)` after replay.
+- **PASS** for the public files. All 30 matched the tested build after excluding the host’s injected script. Eight Node tests passed, and Python verified 1,489 recorded files against 77 manifests and all 87 native inputs. Native experiments retain their previous run dates.
+
+To repeat the layout checks from a fresh checkout, install `playwright-core@1.66.1` with `npm install --no-save --ignore-scripts playwright-core@1.66.1` and run `node responsive-checks.cjs chrome` with Chrome installed. With all four browsers available, run `node responsive-checks.cjs chrome edge firefox webkit`. The Firefox and WebKit checks require Playwright browser builds. The executable paths can be supplied through `FIREFOX_PATH` and `WEBKIT_PATH`.
+
 ## Continuous particle transitions · 21 December 2026 UTC
 
 [Public version 6](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) keeps the presenter in the opening portrait and the guided tour. A separate, non-interactive background carries the particles across the rest of the page. The three projects use stacked rings, a rotating cube and braided streams. The incident and results use a knot and an orbital disk. Visitors can pause motion from the opening screen. Reduced motion starts with the background disabled.

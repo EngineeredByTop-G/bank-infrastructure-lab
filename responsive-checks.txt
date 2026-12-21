@@ -1,0 +1,20 @@
+chrome small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+chrome wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS chrome 159.0.8154.107 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+chrome 159.0.8154.107 WebGL
+PASS chrome 17 sizes, hero, all three labs, tour and results
+edge small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+edge wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS edge 159.0.4402.72 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+edge 159.0.4402.72 WebGL
+PASS edge 17 sizes, hero, all three labs, tour and results
+firefox small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+firefox wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS firefox 162.0 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+firefox 162.0 WebGL
+PASS firefox 17 sizes, hero, all three labs, tour and results
+webkit small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+webkit wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS webkit 27.2 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+webkit 27.2 WebGL
+PASS webkit 17 sizes, hero, all three labs, tour and results
