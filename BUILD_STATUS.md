@@ -4,7 +4,19 @@
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
 
-## Public portfolio on GitHub Pages · 21 December 2026 UTC
+## Current engineering portfolio · 21 December 2026 UTC
+
+The [portfolio](https://engineeredbytop-g.github.io/) now features five projects. [Banking Lab](https://engineeredbytop-g.github.io/banking/) keeps the guided tour, the investigation and all three independent experiments. The [GitHub profile](https://github.com/EngineeredByTop-G) has one introduction and five project illustrations. The [LinkedIn profile](https://www.linkedin.com/in/gowtham-gowdan22/) features the collection, Network HQ, CipherAudit and Banking Lab. The lead card and all four destinations were checked after reloading.
+
+- **PASS** on Chrome 159, Edge 159, Firefox 162 and WebKit 27.2 on Windows at 17 viewport sizes each. Tests covered layout, motion controls, responsive illustrations, reduced motion and project links. The collection test covers the homepage and four non-banking studies. A separate suite covers the banking tour and its three labs. These results use emulated viewports.
+- **PASS** in Chrome for nine banking entry points, the complete interactive story, four recorded outcomes, all 12 benchmark settings, keyboard navigation, emulated touch and scroll returns. Eight Node tests passed. The evidence verifier confirmed 77 manifests, 1,489 recorded files and 87 native inputs. The native experiments retain their original dates.
+- An early Edge check sampled mobile artwork before the desktop image loaded. The test now waits for the requested image dimensions and motion mode. An initial WebKit session ended early. The final sequential runs passed on all four engines.
+
+See the [current results](collection-results.txt) and [website checks](https://github.com/EngineeredByTop-G/engineeredbytop-g.github.io#check-the-published-pages). To repeat in the banking repository, use Node 22 or newer with `node --test web-checks.mjs` and Python 3.13 with `python -B verify-release.py`. Use Playwright Core 1.66.1 for `node responsive-checks.cjs chrome edge firefox webkit`. The full Chrome run used Playwright Core 1.57.0 with `node browser-checks.cjs https://engineeredbytop-g.github.io/banking/`.
+
+## Earlier banking homepage release · 21 December 2026 UTC
+
+This section preserves earlier checks and profile wording. The current release above supersedes the original homepage and card selection.
 
 [Walk with Gowtham](https://engineeredbytop-g.github.io/) · [Register](https://engineeredbytop-g.github.io/register/) · [Change Lab](https://engineeredbytop-g.github.io/change-lab/) · [Feed Recovery](https://engineeredbytop-g.github.io/feed-recovery/) · [LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/)
 
@@ -68,7 +80,7 @@ Follow the browser and data reproduction commands below. Repeat the network gate
 
 ## Earlier public 3D portfolio · 20 December 2026 UTC
 
-[Open the lab](https://engineeredbytop-g.github.io/) · [Play the incident](https://engineeredbytop-g.github.io/#watch) · [Investigate](https://engineeredbytop-g.github.io/#investigate) · [Public source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
+[Open the lab](https://engineeredbytop-g.github.io/banking/) · [Play the incident](https://engineeredbytop-g.github.io/banking/#watch) · [Investigate](https://engineeredbytop-g.github.io/banking/#investigate) · [Public source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
 
 **PASS** on the second published version, with no sign-in. The site models the decision rules locally in JavaScript. Its recorded success used the Linux routing fixture. The three failure recordings used simulated routing. Each branch displays its own verified route and commit timings. No visitor controls the underlying host.
 

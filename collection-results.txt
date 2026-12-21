@@ -1,0 +1,101 @@
+Live collection and Banking Lab / 21 December 2026 UTC
+
+# profile-current.txt
+chrome small gowtham-small.webp=760 network-small.webp=760 banking-small.webp=760 cipheraudit-small.webp=760 darkpulse-small.webp=760 regulabot-small.webp=760
+chrome wide gowtham-wide.webp=1200 network-wide.webp=1200 banking-wide.webp=1200 cipheraudit-wide.webp=1200 darkpulse-wide.webp=1200 regulabot-wide.webp=1200
+PASS chrome 159.0.8154.107 profile 17 widths, 6 linked images, animation, reduced-motion sources and project links
+chrome 159.0.8154.107 WebGL
+PASS chrome 17 sizes, hero, all three labs, tour and results
+edge small gowtham-small.webp=760 network-small.webp=760 banking-small.webp=760 cipheraudit-small.webp=760 darkpulse-small.webp=760 regulabot-small.webp=760
+edge wide gowtham-wide.webp=1200 network-wide.webp=1200 banking-wide.webp=1200 cipheraudit-wide.webp=1200 darkpulse-wide.webp=1200 regulabot-wide.webp=1200
+PASS edge 159.0.4402.72 profile 17 widths, 6 linked images, animation, reduced-motion sources and project links
+edge 159.0.4402.72 WebGL
+PASS edge 17 sizes, hero, all three labs, tour and results
+firefox small gowtham-small.webp=760 network-small.webp=760 banking-small.webp=760 cipheraudit-small.webp=760 darkpulse-small.webp=760 regulabot-small.webp=760
+firefox wide gowtham-wide.webp=1200 network-wide.webp=1200 banking-wide.webp=1200 cipheraudit-wide.webp=1200 darkpulse-wide.webp=1200 regulabot-wide.webp=1200
+PASS firefox 162.0 profile 17 widths, 6 linked images, animation, reduced-motion sources and project links
+firefox 162.0 WebGL
+PASS firefox 17 sizes, hero, all three labs, tour and results
+webkit small gowtham-small.webp=760 network-small.webp=760 banking-small.webp=760 cipheraudit-small.webp=760 darkpulse-small.webp=760 regulabot-small.webp=760
+webkit wide gowtham-wide.webp=1200 network-wide.webp=1200 banking-wide.webp=1200 cipheraudit-wide.webp=1200 darkpulse-wide.webp=1200 regulabot-wide.webp=1200
+PASS webkit 27.2 profile 17 widths, 6 linked images, animation, reduced-motion sources and project links
+webkit 27.2 WebGL
+PASS webkit 17 sizes, hero, all three labs, tour and results
+
+# collection-current.txt
+checked chrome home
+checked chrome network/
+checked chrome cipheraudit/
+checked chrome darkpulse/
+checked chrome regulabot/
+chrome 159.0.8154.107 PASS 5 pages x 17 sizes, controls, motion and pause
+checked edge home
+checked edge network/
+checked edge cipheraudit/
+checked edge darkpulse/
+checked edge regulabot/
+edge 159.0.4402.72 PASS 5 pages x 17 sizes, controls, motion and pause
+checked firefox home
+checked firefox network/
+checked firefox cipheraudit/
+checked firefox darkpulse/
+checked firefox regulabot/
+firefox 162.0 PASS 5 pages x 17 sizes, controls, motion and pause
+checked webkit home
+checked webkit network/
+checked webkit cipheraudit/
+checked webkit darkpulse/
+checked webkit regulabot/
+webkit 27.2 PASS 5 pages x 17 sizes, controls, motion and pause
+
+# links-live.txt
+PASS banking/ /banking/  register https://engineeredbytop-g.github.io/
+PASS register/ /banking/ #register register https://engineeredbytop-g.github.io/
+PASS change-lab/ /banking/ #change-lab change-lab https://engineeredbytop-g.github.io/
+PASS feed-recovery/ /banking/ #feed-recovery feed-recovery https://engineeredbytop-g.github.io/
+PASS #investigate /banking/ #investigate register https://engineeredbytop-g.github.io/
+PASS #watch /banking/ #watch register https://engineeredbytop-g.github.io/
+PASS #projects /banking/ #projects register https://engineeredbytop-g.github.io/
+PASS #feed-recovery /banking/ #feed-recovery feed-recovery https://engineeredbytop-g.github.io/
+PASS ?flat=1#register /banking/ #register register https://engineeredbytop-g.github.io/
+errors []
+
+# lab-interactions.txt
+PASS site, data and WebGL initialization
+PASS drag, reset camera and motion
+PASS guided tour, independent entry, jump to a lab and restored portrait
+PASS Register, 4 stages, amount and reset
+PASS Change Lab, 4 deferrals, failover, stall threshold and restoration
+PASS Feed Recovery, 7 scenarios, replay, duplicates and out-of-order buffering
+PASS 12 benchmark configurations and burst-loss comparison
+PASS results scene, outcome-specific review and evidence navigation
+PASS investigate mode, 7 wrong and 7 correct choices, all 4 recorded outcomes
+PASS widths 320, 390, 768, 1024 and 1440, mobile menu, player, accessible fallback, deep link
+PASS fallback captions, direct tour link, animated walk, presentation and return
+PASS left and right gaze, idle settling, pause and keyboard focus
+PASS animated backdrop, scroll transitions both ways, three interactive formations, incident, results, footer and input isolation
+PASS fixed portrait framing, unobstructed labs, incident and results, return to top and exit from tour
+PASS emulated touch navigation, lab action, active and paused scroll returns
+PASS no HTTP or page errors · https://engineeredbytop-g.github.io/banking/
+
+# lab-models.txt
+✔ Recorded case 0 ends with ELIGIBLE (7.5959ms)
+✔ Recorded case 1 ends with PENDING_SYNC (3.8025ms)
+✔ Recorded case 2 ends with HOLD_CONFLICT (3.4162ms)
+✔ Recorded case 3 ends with PENDING_SYNC (3.1509ms)
+✔ Register decisions match all four snapshots in the routed fixture (2.7144ms)
+✔ Change Lab defers unsafe changes and rolls back on the third stall (0.2879ms)
+✔ Feed Recovery handles seven delivery conditions (0.48ms)
+✔ All UDP trial rows and the burst-loss comparison are reproducible (4.0913ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 127.6456
+
+# lab-verification.txt
+PASS 77 manifests, 1489 recorded files
+PASS 87 native inputs, 6d3708fbb6563a4c03773d8f7f6e07f20570284921d0c1ee75aa9169e3ac2188

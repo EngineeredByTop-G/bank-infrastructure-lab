@@ -84,26 +84,29 @@ async function checkProfile(engine){
  const article=p.locator('article.markdown-body').first()
  await article.waitFor()
  const imgs=article.locator('picture img')
- if(await imgs.count()!==7)console.log('article', (await article.innerHTML()).slice(0,900))
- assert.equal(await imgs.count(),7)
+ if(await imgs.count()!==6)console.log('article', (await article.innerHTML()).slice(0,900))
+ assert.equal(await imgs.count(),6)
  const urls=await article.locator('a').evaluateAll(links=>links.map(a=>a.href))
- for(const part of ['','network/','banking/','cipheraudit/','darkpulse/','regulabot/','interface/','banking/#watch','register/','change-lab/','feed-recovery/'])assert.ok(urls.includes(live+part),part)
- for(const project of ['bank-infrastructure-lab','Enterprise-network-Financial-HQ','CipherAudit','DarkPulse','RegulaBot','redteam'])assert.ok(urls.includes(github+'/'+project),project)
- const loaded=async()=>{await imgs.evaluateAll(els=>{for(const e of els)e.loading='eager'})
- await p.waitForFunction(()=>[...document.querySelectorAll('article picture img')].every(i=>i.complete))
+ for(const part of ['','network/','banking/','cipheraudit/','darkpulse/','regulabot/','banking/#watch','register/','change-lab/','feed-recovery/'])assert.ok(urls.includes(live+part),part)
+ for(const project of ['bank-infrastructure-lab','Enterprise-network-Financial-HQ','CipherAudit','DarkPulse','RegulaBot'])assert.ok(urls.includes(github+'/'+project),project)
+ assert.ok(!urls.includes(live+'interface/'))
+ const loaded=async(width,still=false)=>{await imgs.evaluateAll(els=>{for(const e of els)e.loading='eager'})
+ await p.waitForFunction(({pixels,still})=>{
+  const images=[...document.querySelectorAll('article picture img')]
+  return images.length===6 && images.every(i=>i.complete && i.naturalWidth===pixels && i.currentSrc.includes('-still.webp')===still)
+ },{pixels:width<=940?760:1200,still},{timeout:35000})
  return imgs.evaluateAll(els=>els.map(e=>[e.currentSrc.split('/').pop(),e.naturalWidth,e.naturalHeight,e.closest('a')?.getAttribute('href')]))}
  let mode=''
  for(const [width,height] of sizes){
   await p.setViewportSize({width,height})
   const group=width<=940?'small':'wide'
   if(mode!==group){
-   await p.waitForTimeout(270)
-   const arr=await loaded()
+   const arr=await loaded(width)
    console.log(engine,group,arr.map(a=>a[0]+'='+a[1]).join(' '))
    for(const [i,[name,w,h,link]] of arr.entries()){
     assert.equal(w,width<=940?760:1200)
     assert.ok(h>0)
-    assert.equal(link,live+['','network/','banking/','cipheraudit/','darkpulse/','regulabot/','interface/'][i])
+    assert.equal(link,live+['','network/','banking/','cipheraudit/','darkpulse/','regulabot/'][i])
    }
    mode=group
   }
@@ -129,11 +132,10 @@ async function checkProfile(engine){
  for(const w of [1240,390]){
   await p.setViewportSize({width:w,height:840})
   await p.emulateMedia({reducedMotion:'reduce'})
-  await p.waitForTimeout(380)
-  const items=await loaded()
+  const items=await loaded(w,true)
   assert.ok(items.every(([src,n])=>n===(w===390?760:1200)&&src.includes('-still.webp')),JSON.stringify(items))
  }
- console.log('PASS',engine,b.version(),'profile',sizes.length,'widths, 7 linked images, animation, reduced-motion sources and project links')
+ console.log('PASS',engine,b.version(),'profile',sizes.length,'widths, 6 linked images, animation, reduced-motion sources and project links')
  }finally{await b.close()}
 }
 
