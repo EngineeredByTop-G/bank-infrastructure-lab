@@ -2,7 +2,7 @@
 // Use installed Chrome or Edge, or Playwright's matching Firefox or WebKit binaries.
 // Run one or more with node responsive-checks.cjs chrome edge firefox webkit
 const pw=require('playwright-core'),assert=require('node:assert/strict')
-const github='https://github.com/EngineeredByTop-G', live='https://gowtham-banking-lab.quirkypeace32.chatgpt.site/'
+const github='https://github.com/EngineeredByTop-G', live='https://engineeredbytop-g.github.io/'
 const launch=engine=>{
  const chromium=['chrome','edge','chromium'].includes(engine)
  const executablePath=process.env[engine.toUpperCase()+'_PATH']

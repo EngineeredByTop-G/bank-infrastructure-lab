@@ -1,17 +1,17 @@
 # Walk With Gowtham · The missing 19th event
 
-[![Explore the banking infrastructure lab in 3D](web/preview.jpg)](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/)
+[![Explore the banking infrastructure lab in 3D](web/preview.jpg)](https://engineeredbytop-g.github.io/)
 
-**[Open the 3D lab](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Start guided tour](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Investigate](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [Explore the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)**
+**[Open the 3D lab](https://engineeredbytop-g.github.io/) · [Start guided tour](https://engineeredbytop-g.github.io/#watch) · [Investigate](https://engineeredbytop-g.github.io/#investigate) · [Explore the measurements](https://engineeredbytop-g.github.io/#evidence)**
 
-A synthetic banking infrastructure portfolio by [Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G). Choose the animated tour with optional device narration or try the three [independent browser experiments](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects). The character is a 3D interpretation built from a generated reference texture. The web experience uses synthetic data. The native programs, fixtures and recorded results are included here.
+A synthetic banking infrastructure portfolio by [Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G). Choose the animated tour with optional device narration or try the three [independent browser experiments](https://engineeredbytop-g.github.io/#projects). The character is a 3D interpretation built from a generated reference texture. The web experience uses synthetic data. The native programs, fixtures and recorded results are included here.
 
 | System | Try it in your browser | Run it from the repository root in Ubuntu |
 |---|---|---|
-| [Register](register/README.md) | [Compare all three balances](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#register) | `make register-web` |
-| [Change Lab](change-lab/README.md) | [Test standby verification and rollback](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#change-lab) | `make change-web` |
-| [Feed Recovery](feed-recovery/README.md) | [Recover a gap in event order](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#feed-recovery) | `make feed-web` |
-| [Integrated demonstration](docs/demo.md) | [Compare four recorded endings](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) | `make demo` |
+| [Register](register/README.md) | [Compare all three balances](https://engineeredbytop-g.github.io/register/) | `make register-web` |
+| [Change Lab](change-lab/README.md) | [Test standby verification and rollback](https://engineeredbytop-g.github.io/change-lab/) | `make change-web` |
+| [Feed Recovery](feed-recovery/README.md) | [Recover a gap in event order](https://engineeredbytop-g.github.io/feed-recovery/) | `make feed-web` |
+| [Integrated demonstration](docs/demo.md) | [Compare four recorded endings](https://engineeredbytop-g.github.io/#investigate) | `make demo` |
 
 For the website alone, run `python3 -m http.server 8139 --bind 127.0.0.1 --directory web` and open [localhost](http://127.0.0.1:8139/). Run `node --test web-checks.mjs` with Node 22 or newer to compare the model and published data with the native evidence.
 
