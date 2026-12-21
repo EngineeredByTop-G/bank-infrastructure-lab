@@ -9,4 +9,7 @@ PASS results scene, outcome-specific review and evidence navigation
 PASS investigate mode, 7 wrong and 7 correct choices, all 4 recorded outcomes
 PASS widths 320, 390, 768, 1024 and 1440, mobile menu, player, accessible fallback, deep link
 PASS fallback captions, direct tour link, animated walk, presentation and return
+PASS left and right gaze, idle settling, pause and keyboard focus
+PASS fixed portrait framing, unobstructed labs, incident and results, return to top and exit from tour
+PASS emulated touch navigation, lab action, active and paused scroll returns
 PASS no HTTP or page errors · https://gowtham-banking-lab.quirkypeace32.chatgpt.site/

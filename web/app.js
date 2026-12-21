@@ -71,8 +71,8 @@ function network(){
  const [decision,why]=route(net), back=decision==='ROLLBACK'
  lab.innerHTML='<div class="visual"><div class="metarow"><span>Client to settlement</span><span>'+net.stalls+' stalled probes</span></div>'+topology(net.changed,net.standby,net.quorum)+'<p class="note">R2 costs 20. R3 costs 60. Three of four members must vote to commit.</p></div><div class="panel"><div class="settings">'+[['standby','R3 two-way canary'],['quorum','Three votes'],['clean','Queue empty'],['rollback','Rollback ready']].map(([k,title])=>'<label><input type="checkbox" id="'+k+'" '+(net[k]?'checked ':'')+(net.changed?'disabled':'')+'>'+title+'</label>').join('')+'</div>'+verdict(decision,why)+'<div class="actions">'+button('switch',net.changed?'Restore R2':'Withdraw R2',decision==='DEFER')+(net.changed?button('stall','Stall one probe',back,false):'')+'</div></div>'
  all('.settings input').forEach(el=>el.onchange=()=>{net[el.id]=el.checked;network();$('#'+el.id).focus({preventScroll:true})})
- $('#switch').onclick=()=>{net.changed=!net.changed;net.stalls=0;network()}
- if($('#stall'))$('#stall').onclick=()=>{net.stalls++;network()}
+ $('#switch').onclick=()=>{net.changed=!net.changed;net.stalls=0;network();$('#switch').focus({preventScroll:true})}
+ if($('#stall'))$('#stall').onclick=()=>{net.stalls++;network();$(net.stalls===3?'#switch':'#stall').focus({preventScroll:true})}
 }
 function packets(seen,cursor,range,conflict=false){
  return '<div class="packets">'+[16,17,18,19].map(n=>'<span class="'+(n===19&&conflict?'missing':n<=cursor?'done':seen.has(n)?'wait':'missing')+'">'+n+'<small>'+(n===19&&conflict?'Conflict':n<=cursor?'Applied':seen.has(n)?'Buffered':'Missing')+'</small></span>').join('')+'</div>'
@@ -83,7 +83,7 @@ function feed(){
  lab.innerHTML='<div class="visual"><div class="metarow"><span>Cursor '+s.cursor+'</span><span>Head '+(head||'unknown')+'</span></div>'+packets(s.seen,s.cursor,s.range,s.state==='CONFLICT')+'<div class="metarow"><span>A / B / C · '+s.held.join(' / ')+'</span><span>'+s.duplicates+' duplicates</span></div><div class="log">'+s.log.slice(-4).join('<br>')+'</div></div><div class="panel"><label>Delivery scenario<select id="scenario">'+Object.entries(patterns).map(([k,[name]])=>'<option value="'+k+'" '+(k===pattern?'selected':'')+'>'+name+'</option>').join('')+'</select></label>'+verdict(full?s.state:'RECEIVING',full?why:'Read the next copy and release only a contiguous sequence.')+'<div class="actions">'+button('nextpkt',full?'Restart stream':'Read next copy',false,!full)+button('recover','Request replay',!full||!s.range.length||replayed)+'</div></div>'
  $('#scenario').onchange=e=>{pattern=e.target.value;count=patterns[pattern][1].length;replayed=false;feed();$('#scenario').focus({preventScroll:true})}
  $('#nextpkt').onclick=()=>{count=full?0:count+1;replayed=false;feed();$('#nextpkt').focus({preventScroll:true})}
- $('#recover').onclick=()=>{replayed=true;feed()}
+ $('#recover').onclick=()=>{replayed=true;feed();$('#nextpkt').focus({preventScroll:true})}
 }
 reset()
 function follow(){

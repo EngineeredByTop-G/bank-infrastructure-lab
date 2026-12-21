@@ -4,6 +4,14 @@
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
 
+## Portrait and reading experience · 20 December 2026 UTC
+
+**PASS** for [public version 5](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/). The opening portrait responds to the pointer and keyboard focus, then settles when idle. Only the guided tour shows a full-body walk. The portrait scrolls away with the opening section. Independent visitors can read and operate the labs without a floating guide.
+
+- The [browser checks](browser-checks.cjs) passed locally and on the public URL. Chrome verified left and right gaze, settling, pause, keyboard focus and leaving the tour during a walk. The canvas stayed inside the portrait area and cleared the projects, incident and evidence sections. A 390 × 844 emulated touch screen passed lab interaction and returns to the top with motion enabled and paused. [Public transcript](browser-checks.txt)
+- All three browser labs, seven decisions, four recorded outcomes, twelve benchmark settings, five viewport widths and the fallback passed. Chrome reported no page, console or HTTP errors.
+- All 29 public files matched the local build after excluding the hosting provider’s injected script. Eight Node tests passed. Python verified 1,489 files in 77 manifests and all 87 native inputs. This change affected the browser experience. The native runs below retain their original dates.
+
 ## Walk With Gowtham · 20 December 2026 UTC
 
 [Take the guided tour](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Try the projects](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects) · [Make the decisions](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [See the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)

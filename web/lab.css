@@ -312,3 +312,28 @@ dialog::backdrop{background:#030305de;}
 .fig strong{font:italic 400 3.55rem/1 Instrument,serif;color:#ddd5ff;min-width:1.42em}
 .filmfoot .actions a{display:flex;align-items:center;gap:8px}
 @media(max-width:760px){.fig{padding:9px 0}.fig strong{font-size:2.4rem}.filmfoot .actions a{font-size:.87rem;gap:4px}.filmfoot .actions{gap:11px}}
+
+
+/* The portrait and the presenter each have a layout slot. Neither ever
+   floats over the reading area, including during a tour transition. */
+#model,#scene,.stage{contain:paint;overflow:hidden}
+#stage canvas{pointer-events:none}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ .interactive .systems button::after,.interactive .pin::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 175px 95px at var(--lx) var(--ly),#9ad9ff26,transparent);
+  opacity:0;transition:opacity .32s
+ }
+ .pin{position:relative}
+ .interactive .pin::after{border-radius:30px}
+ .interactive .systems button:hover::after,.interactive .pin:hover::after{opacity:1}
+ .interactive .systems svg,.interactive .series span,.interactive tbody tr,.interactive .packets span{transition:transform .38s ease,color .38s,background .38s,filter .38s}
+ .interactive .systems button:hover svg{transform:rotate(-7deg)}
+ .interactive .series:hover span{background:#98e2df}
+ .interactive tbody tr:hover{background:#8e9efa16}
+ .interactive .packets span:hover{filter:brightness(1.25)}
+ .interactive .topology g:hover rect{stroke:#9ef4eb;stroke-width:3}
+}
+@keyframes arrive{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:none}}
+.interactive :is(.story,.exhibit,.finale){animation:arrive .34s ease-out}
+.paused *{animation-play-state:paused!important}

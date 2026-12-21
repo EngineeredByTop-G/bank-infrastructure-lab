@@ -23,6 +23,8 @@ function field(scene,uniforms,n,mode){
  defines:{KIND:mode},vertexShader:`
    uniform float time,density,release,drift,azimuth,entrance,scroll;
    uniform vec3 morph;
+   uniform vec2 cursor;
+   uniform float pull;
    varying vec3 lightColor;varying float shine;
    const float tau=6.2831853;
    mat2 rot(float r){float c=cos(r),s=sin(r);return mat2(c,s,-s,c);}
@@ -65,9 +67,9 @@ function field(scene,uniforms,n,mode){
      float x=(u-.5)*3.9;
      float f=x*3.5-t*.4+v*1.1;
      float s=.11+.15*(1.+sin(x*3.+time*.29));
-     float wave=-.64+.106*sin(f)+.21*x+.12*cos(2.4*x+t*.46);
+     float stream=-.64+.106*sin(f)+.21*x+.12*cos(2.4*x+t*.46);
      float stray=pow(r,6.)*sin(q*785.)*.24;
-     a=vec3(x,wave+s*(v-.5)+stray, .41+v*.55+.1*cos(f));
+     a=vec3(x,stream+s*(v-.5)+stray, .41+v*.55+.1*cos(f));
      a.y+=drift*x*.04-scroll*.27;
      size=.68+1.35*k+pow(r,31.)*2.8;
      col=.51+.39*sin(x*1.97+v+t*.26);
@@ -84,6 +86,16 @@ function field(scene,uniforms,n,mode){
     float cloud=1.-entrance;
     a.xy*=rot(cloud*(1.2+r*.72));
     a*=1.+cloud*(1.+k);
+    // A moving attraction with a rotating wake. Each filament bends by a
+    // different amount, while the original particle coordinates stay intact.
+    vec2 delta=cursor-a.xy;
+    float d=length(delta);
+    float wave=exp(-1.52*d*d)*pull;
+    vec2 tangent=vec2(-delta.y,delta.x);
+    a.xy+=wave*(delta*(.56+.16*sin(t*3.+v*6.28))+tangent*.46);
+    a.z+=wave*.15;
+    lightColor=mix(lightColor,vec3(.67,.97,1.),wave*.62);
+    shine*=1.+wave*1.4;
     gl_Position=projectionMatrix*modelViewMatrix*vec4(a,1.);
     gl_PointSize=clamp(size*density,1.,8.);
    }`,
@@ -146,9 +158,14 @@ export async function drawLab(select){
  const guide=await person(scene)
  guide.pose({})
  const assembling=birth(scene,guide.root,U)
+ U.cursor={value:new T.Vector2()}
+ U.pull={value:0}
  el.append(canvas)
  const motion=document.querySelector('#motion'),home=document.querySelector('#home')
- const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+ const pref=matchMedia('(prefers-reduced-motion: reduce)'),reduce=pref.matches
+ const life=new AbortController(),signal=life.signal
+ const aim=new T.Vector2()
+ let active=false,lastMove=0,vertical=0
  let moving=!reduce,visible=true,dirty=true,raf=0,last=0,t=0,entry=reduce?2:0
  let yaw=0,pitch=0,hover=0,pointer=0,pointerY=0,drag=null,progress=0
  let tour=null,travel=0,response=2,previous=-1,direction=1
@@ -158,20 +175,62 @@ export async function drawLab(select){
    p.onmouseenter=p.onfocus=()=>{if(!tour)project(i+1)}
    p.onmouseleave=p.onblur=()=>{if(!tour)project(0)}
  })
+ function rest(){
+  active=false;pointer=pointerY=0
+ }
  function button(){
+  document.body.classList.toggle('interactive',moving)
+  document.body.classList.toggle('paused',!moving)
   motion.innerHTML=window.icon(moving?'pause':'play')
   motion.title=moving?'Pause motion':'Resume motion';motion.setAttribute('aria-label',motion.title)
  }
- motion.onclick=()=>{moving=!moving;entry=2;button();request()};button()
- home.onclick=()=>{yaw=pitch=pointer=pointerY=hover=0;project(0)}
- canvas.onpointerdown=e=>{if(tour)return;drag=[e.clientX,e.clientY,yaw,pitch];canvas.setPointerCapture(e.pointerId)}
+ function setMotion(on){
+  moving=on;entry=2;rest()
+  hover=vertical=U.pull.value=0
+  if(!moving){travel=4;response=2;progress=0}
+  button();request()
+ }
+ pref.addEventListener('change',()=>setMotion(!pref.matches),{signal})
+ motion.onclick=()=>setMotion(!moving);button()
+ home.onclick=()=>{rest();yaw=pitch=hover=vertical=U.pull.value=0;project(0)}
+ // Sample across the whole hero, including its typography and controls.
+ // Only gaze and the field respond. The camera stays locked to its slot.
+ function aimAt(x,y){
+  if(!moving||drag||(!visible&&!tour))return
+  const r=(tour?stage:el).getBoundingClientRect()
+  if(!r.width||!r.height)return
+  const u=(x-r.left)/r.width,v=(y-r.top)/r.height
+  aim.set(u,v)
+  pointer=clamp((u-.52)*1.46,-1,1)
+  pointerY=clamp((v-.37)*1.64,-1,1)
+  lastMove=performance.now();active=true
+ }
+ window.addEventListener('pointermove',e=>{
+  if(!moving||e.pointerType==='touch')return
+  const item=e.target.closest('[data-lab]')
+  if(item){
+   const r=item.getBoundingClientRect()
+   item.style.setProperty('--lx',(e.clientX-r.left)+'px')
+   item.style.setProperty('--ly',(e.clientY-r.top)+'px')
+  }
+  if(tour||e.target.closest('#hero,header'))aimAt(e.clientX,e.clientY)
+  else rest()
+ },{signal,passive:true})
+ window.addEventListener('focusin',e=>{
+  if(!moving||!e.target.matches(':focus-visible'))return
+  if(!tour&&!e.target.closest('#hero,header'))return rest()
+  const r=e.target.getBoundingClientRect()
+  aimAt(r.left+r.width*.5,r.top+r.height*.5)
+ },{signal})
+ window.addEventListener('pointerout',e=>{if(!e.relatedTarget)rest()},{signal})
+ window.addEventListener('blur',rest,{signal})
+ canvas.onpointerdown=e=>{if(tour||!e.isPrimary||e.button!==0)return;rest();drag=[e.clientX,e.clientY,yaw,pitch];canvas.setPointerCapture(e.pointerId)}
  canvas.onpointermove=e=>{
    if(tour)return
-   if(!drag){if(moving&&e.pointerType==='mouse'){const r=canvas.getBoundingClientRect();pointer=clamp((e.clientX-r.left)/r.width-.52,-.6,.6);pointerY=clamp((e.clientY-r.top)/r.height-.46,-.5,.5)}return}
+   if(!drag)return
    yaw=drag[2]+(e.clientX-drag[0])*.009;pitch=clamp(drag[3]+(e.clientY-drag[1])*.002,-.11,.13);request()
  }
- canvas.onpointerleave=()=>{pointer=pointerY=0}
- canvas.onpointercancel=()=>{drag=null}
+ canvas.onlostpointercapture=canvas.onpointercancel=()=>{drag=null}
  canvas.onpointerup=e=>{if(drag&&Math.hypot(drag[0]-e.clientX,drag[1]-e.clientY)<5)select(3);drag=null}
  function request(){dirty=true;if(!raf)raf=requestAnimationFrame(paint)}
  function resize(){
@@ -182,13 +241,23 @@ export async function drawLab(select){
    renderer.setSize(w,h,false);request()
  }
  const observer=new ResizeObserver(resize);observer.observe(el);observer.observe(stage)
- new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;if(visible)request()}).observe(el)
- window.addEventListener('scroll',()=>{if(!tour&&moving){progress=clamp(scrollY/el.clientHeight);request()}},{passive:true})
+ const visibility=new IntersectionObserver(entries=>{
+  visible=entries[0].isIntersecting
+  if(visible)request()
+  else if(!tour){rest();hover=vertical=U.pull.value=0}
+ })
+ visibility.observe(el)
+ window.addEventListener('scroll',()=>{
+  if(!tour&&moving){
+   rest();progress=clamp(scrollY/el.clientHeight)
+   if(visible)request()
+  }
+ },{signal,passive:true})
  function paint(now){
    raf=0
    if(!tour&&!visible)return
    if(moving)raf=requestAnimationFrame(paint)
-   if(!dirty&&now-last<30)return
+   if(!dirty&&now-last<(active||drag?15:30))return
    const dt=last?clamp((now-last)/1000,0,.29):.016;last=now;dirty=false
    if(moving){t+=dt;entry+=dt;travel+=dt;response+=dt}
    const w=canvas.clientWidth,h=canvas.clientHeight
@@ -197,11 +266,14 @@ export async function drawLab(select){
    U.time.value=t;U.entrance.value=entering;U.release.value=tour?1:0
    U.density.value=renderer.getPixelRatio()*clamp(Math.min(w,h)/740,.76,1.32)
    U.morph.value.lerp(shape,1-Math.exp(-dt*4.2))
-   hover+=(pointer-hover)*(1-Math.exp(-dt*3.5))
+   if(now-lastMove>2100)rest()
+   const ease=1-Math.exp(-dt*(active?8.4:3.6))
+   hover+=(pointer-hover)*ease;vertical+=(pointerY-vertical)*ease
+   U.pull.value+=((active?.74:0)-U.pull.value)*ease
    const mobile=w/h<1.14
    U.scroll.value=tour?0:progress
-   U.azimuth.value=tour?0:yaw+hover*.33
-   U.drift.value=pointerY
+   U.azimuth.value=(tour?0:yaw)+hover*.27
+   U.drift.value=vertical*.63
    const walking=tour?1-smooth((travel-1.14)/.65):0
    const zoom=tour?smooth((travel-1.44)/1.5):0
    const height=tour?5200-zoom*Math.min(2660,Math.max(0,5030-1600*h/w)):Math.max(mobile?1770:1950,1490*h/w)
@@ -211,15 +283,20 @@ export async function drawLab(select){
    cam.updateProjectionMatrix()
    const rad=tour?Math.min(width*.49,height*.42):Math.min(height*.398,width*.464)
    const px=tour?0:width*(mobile?.005:.034)
-   for(const c of clouds){c.scale.setScalar(rad);c.position.set(px,cam.top-height*(tour?.49:mobile?.477:.476),0)}
+   const offsetX=px+hover*.021*width,offsetY=height*((tour?.49:mobile?.477:.476)+vertical*.02)
+   const cursor=U.cursor.value
+   const mx=((aim.x-.5)*width-offsetX)/rad,my=(offsetY-aim.y*height)/rad
+   cursor.x+=(mx-cursor.x)*ease;cursor.y+=(my-cursor.y)*ease
+   for(const c of clouds){c.scale.setScalar(rad);c.position.set(offsetX,cam.top-offsetY,0)}
    const slide=1-smooth(travel/1.68)
    guide.root.position.x=tour?(-direction*slide*Math.min(width*.44,1280) - .075*width):px
-   guide.root.rotation.y=tour?(.08+direction*walking*.93):(-.12+.29*Math.tanh(yaw)+hover*.202)
-   guide.root.position.y=tour?0:-progress*62
+   guide.root.rotation.y=tour?(.08+direction*walking*.93+hover*.055):(-.12+.29*Math.tanh(yaw)+hover*.072)
+   guide.root.position.y=0
    guide.pose({
     t,stride:travel*1.08,walking,
-    turn:tour?.05+Math.sin(t*.63)*.1:(-.015+hover*.26+.107*Math.tanh(yaw)),
-    tilt:tour?.033:pitch+pointerY*.094,
+    lookX:hover*.84,lookY:vertical*.78,
+    turn:tour?.05+Math.sin(t*.63)*.069+hover*.071:(-.015+hover*.134+.107*Math.tanh(yaw)),
+    tilt:(tour?.033:pitch)+vertical*.077,
     gesture:tour?(1-walking)*(.68+.22*Math.sin(t*1.4)):0,
     talk:tour?.speaking?1:0,
     show:tour?1:smooth((entering-.31)/.5),
@@ -229,28 +306,35 @@ export async function drawLab(select){
    guide.root.visible=!!tour||entering>.31
    assembling.visible=!tour&&entering<1
    clouds[1].visible=!tour
+   if(canvas.dataset.look!==hover.toFixed(2))canvas.dataset.look=hover.toFixed(2)
    canvas.dataset.rotation=yaw.toFixed(3);canvas.dataset.pose=tour?(walking>.08?'walk':'present'):'portrait'
    if(entering>=1)canvas.dataset.ready='yes'
    renderer.render(scene,cam)
+   if(canvas.style.opacity)canvas.style.removeProperty("opacity")
  }
  function update(next){
+   rest();hover=vertical=U.pull.value=0
    tour=next
    if(tour){
-    if(canvas.parentElement!==stage)stage.append(canvas)
+    if(canvas.parentElement!==stage){canvas.style.opacity='0';stage.append(canvas)}
     if(tour.step!==previous){
      const chapter=i=>i<0?-1:i<2?0:i<5?1:2
      if(chapter(previous)!==chapter(tour.step))travel=moving?0:4
      direction=previous<tour.step?1:-1;previous=tour.step
      project([1,1,2,2,2,3,3,0][tour.step])
     }
-    if(tour.feedback)response=0
+    if(tour.feedback&&moving)response=0
    }else{
-    if(canvas.parentElement!==el)el.append(canvas)
+    if(canvas.parentElement!==el){canvas.style.opacity='0';el.append(canvas)}
     previous=-1;project(0);entry=2
    }
    resize();request()
  }
  resize();request()
- canvas.addEventListener('webglcontextlost',()=>window.dispatchEvent(new Event('labfallback')))
+ canvas.addEventListener('webglcontextlost',()=>{
+  life.abort();visibility.disconnect();observer.disconnect();cancelAnimationFrame(raf)
+  document.body.classList.remove('interactive','paused')
+  window.dispatchEvent(new Event('labfallback'))
+ })
  return {update}
 }

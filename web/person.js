@@ -47,12 +47,12 @@ function section(p,rows,mat,origin=0,project=null,segments=56,steps=3){
 export async function person(parent){
  const portrait=await new T.TextureLoader().loadAsync('./gowtham.png')
  portrait.anisotropy=4
- const blink={value:0},voice={value:0},reveal={value:1}
+ const gaze={value:new T.Vector2()},blink={value:0},voice={value:0},reveal={value:1}
  // Project the character atlas onto the contoured mesh. Cool backlights
  // respond to the local normals and camera as the presenter turns.
  function atlas(kind){
   return new T.ShaderMaterial({
-   uniforms:{art:{value:portrait},blink,voice,reveal,kind:{value:kind}},
+   uniforms:{art:{value:portrait},gaze,blink,voice,reveal,kind:{value:kind}},
    vertexShader:`
    uniform float kind,voice;
    varying vec3 n; varying vec2 tex; varying vec3 local;
@@ -70,7 +70,7 @@ export async function person(parent){
    }`,
    fragmentShader:`
     varying vec3 n;varying vec2 tex;varying vec3 local;
-    uniform sampler2D art;uniform float kind,blink,voice,reveal;
+    uniform sampler2D art;uniform vec2 gaze;uniform float kind,blink,voice,reveal;
     vec3 sampleAt(vec2 st){return texture2D(art,vec2(st.x/1024.,1.-st.y/1536.)).rgb;}
     void main(){
       vec2 p=tex;vec3 norm=normalize(n);
@@ -78,6 +78,8 @@ export async function person(parent){
       if(kind<.5){
        float dx=min(abs(p.x-414.),abs(p.x-582.));
        float ey=p.y-399.+.003*dx*dx;
+       float eye=(1.-smoothstep(16.,40.,dx))*(1.-smoothstep(6.,15.,abs(ey)));
+       c=sampleAt(p-gaze*vec2(5.4,2.7)*eye);
        float mask=(1.-smoothstep(0.,4.,ey+16.-36.*blink))*(1.-smoothstep(34.,51.,dx))*(1.-smoothstep(14.,23.,abs(ey)));
        if(blink>.01&&mask>0.){
         float line=abs(ey+16.-23.*blink+.005*dx*dx);
@@ -155,7 +157,8 @@ export async function person(parent){
   oval(foot,leather,0,-101,96,144,53,263)
   limbs.push({side,shoulder,elbow,wrist,thigh,knee,foot})
  }
- function pose({t=0,stride=0,walking=0,gesture=0,turn=0,tilt=0,nod=0,talk=0,show=1}){
+ function pose({t=0,stride=0,walking=0,gesture=0,lookX=0,lookY=0,turn=0,tilt=0,nod=0,talk=0,show=1}){
+  gaze.value.set(lookX,lookY)
   const phase=stride*PI*2
   const gait=sin(phase)*walking
   hips.position.y=2200-abs(gait)*56+sin(t*1.35)*3
@@ -168,9 +171,9 @@ export async function person(parent){
    thigh.rotation.x=-.382*forward-.24*lift
    knee.rotation.x=.031+.57*lift
    foot.rotation.x=-thigh.rotation.x-knee.rotation.x+.12*lift
-   const open=side>0?gesture*.73:0
-   shoulder.rotation.set(.315*forward-.04-.22*open,side*.08,side*(.109+.025*sin(t*1.7)+.6*open))
-   elbow.rotation.set(-.16-.14*walking-1.06*open,-side*.78*open,.5*open)
+   const open=max(0,side*gesture)*.85
+   shoulder.rotation.set(.315*forward-.04-.22*open,side*.08,side*(.109+.025*sin(t*1.7)+.74*open))
+   elbow.rotation.set(-.16-.14*walking-1.06*open,-side*.78*open,side*.64*open)
    wrist.rotation.set(-open*.24,side*(.18+open*.52),.16*open)
   }
   blink.value=pow(max(0,cos(t*1.47+1)),365)
