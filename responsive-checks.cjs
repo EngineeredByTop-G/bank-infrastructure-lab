@@ -11,7 +11,7 @@ const launch=engine=>{
   args:chromium?['--enable-unsafe-swiftshader','--use-angle=swiftshader','--disable-background-networking']:[]})
 }
 const sizes=[[320,568],[360,780],[390,844],[430,932],[540,720],[667,375],[740,360],[760,1024],[768,1024],[820,1180],[844,390],[940,790],[941,790],[1024,768],[1280,720],[1440,900],[1920,1080]]
-const target=process.env.TEST_SITE||live
+const target=process.env.TEST_SITE||live+'banking/'
 async function verify(engine){
  const b=await launch(engine)
  try{
@@ -84,11 +84,11 @@ async function checkProfile(engine){
  const article=p.locator('article.markdown-body').first()
  await article.waitFor()
  const imgs=article.locator('picture img')
- if(await imgs.count()!==4)console.log('article', (await article.innerHTML()).slice(0,900))
- assert.equal(await imgs.count(),4)
+ if(await imgs.count()!==7)console.log('article', (await article.innerHTML()).slice(0,900))
+ assert.equal(await imgs.count(),7)
  const urls=await article.locator('a').evaluateAll(links=>links.map(a=>a.href))
- for(const part of ['','#watch','#investigate','register/','change-lab/','feed-recovery/','#evidence'])assert.ok(urls.includes(live+part),part)
- for(const project of ['register','change-lab','feed-recovery'])assert.ok(urls.includes(github+'/bank-infrastructure-lab/tree/main/'+project),project)
+ for(const part of ['','network/','banking/','cipheraudit/','darkpulse/','regulabot/','interface/','banking/#watch','register/','change-lab/','feed-recovery/'])assert.ok(urls.includes(live+part),part)
+ for(const project of ['bank-infrastructure-lab','Enterprise-network-Financial-HQ','CipherAudit','DarkPulse','RegulaBot','redteam'])assert.ok(urls.includes(github+'/'+project),project)
  const loaded=async()=>{await imgs.evaluateAll(els=>{for(const e of els)e.loading='eager'})
  await p.waitForFunction(()=>[...document.querySelectorAll('article picture img')].every(i=>i.complete))
  return imgs.evaluateAll(els=>els.map(e=>[e.currentSrc.split('/').pop(),e.naturalWidth,e.naturalHeight,e.closest('a')?.getAttribute('href')]))}
@@ -101,9 +101,9 @@ async function checkProfile(engine){
    const arr=await loaded()
    console.log(engine,group,arr.map(a=>a[0]+'='+a[1]).join(' '))
    for(const [i,[name,w,h,link]] of arr.entries()){
-    assert.equal(w,width<=940?720:1240)
+    assert.equal(w,width<=940?760:1200)
     assert.ok(h>0)
-    assert.equal(link,live+['','register/','change-lab/','feed-recovery/'][i])
+    assert.equal(link,live+['','network/','banking/','cipheraudit/','darkpulse/','regulabot/','interface/'][i])
    }
    mode=group
   }
@@ -131,9 +131,9 @@ async function checkProfile(engine){
   await p.emulateMedia({reducedMotion:'reduce'})
   await p.waitForTimeout(380)
   const items=await loaded()
-  assert.ok(items.every(([src,n])=>n===(w===390?720:1240)&&src.includes('-still.webp')),JSON.stringify(items))
+  assert.ok(items.every(([src,n])=>n===(w===390?760:1200)&&src.includes('-still.webp')),JSON.stringify(items))
  }
- console.log('PASS',engine,b.version(),'profile',sizes.length,'widths, 4 linked images, animation, reduced-motion sources and project links')
+ console.log('PASS',engine,b.version(),'profile',sizes.length,'widths, 7 linked images, animation, reduced-motion sources and project links')
  }finally{await b.close()}
 }
 

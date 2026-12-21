@@ -1,17 +1,19 @@
 # Walk With Gowtham · The missing 19th event
 
-[![Explore the banking infrastructure lab in 3D](web/preview.jpg)](https://engineeredbytop-g.github.io/)
+[![Explore the banking infrastructure lab in 3D](web/preview.jpg)](https://engineeredbytop-g.github.io/banking/)
 
-**[Open the 3D lab](https://engineeredbytop-g.github.io/) · [Start guided tour](https://engineeredbytop-g.github.io/#watch) · [Investigate](https://engineeredbytop-g.github.io/#investigate) · [Explore the measurements](https://engineeredbytop-g.github.io/#evidence)**
+**[Open the 3D lab](https://engineeredbytop-g.github.io/banking/) · [Start guided tour](https://engineeredbytop-g.github.io/banking/#watch) · [Investigate](https://engineeredbytop-g.github.io/banking/#investigate) · [Explore the measurements](https://engineeredbytop-g.github.io/banking/#evidence)**
 
-A synthetic banking infrastructure portfolio by [Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G). Choose the animated tour with optional device narration or try the three [independent browser experiments](https://engineeredbytop-g.github.io/#projects). The character is a 3D interpretation built from a generated reference texture. The web experience uses synthetic data. The native programs, fixtures and recorded results are included here.
+[Gowtham Gowda Nagaraju](https://github.com/EngineeredByTop-G) · [All engineering projects](https://engineeredbytop-g.github.io/)
+
+I built this lab around a single missing transfer. Choose the animated tour with optional device narration or try the three [independent browser experiments](https://engineeredbytop-g.github.io/banking/#projects). The character is a 3D interpretation built from a generated reference texture. The web experience uses synthetic data. The native programs, fixtures and recorded results are included here.
 
 | System | Try it in your browser | Run it from the repository root in Ubuntu |
 |---|---|---|
 | [Register](register/README.md) | [Compare all three balances](https://engineeredbytop-g.github.io/register/) | `make register-web` |
 | [Change Lab](change-lab/README.md) | [Test standby verification and rollback](https://engineeredbytop-g.github.io/change-lab/) | `make change-web` |
 | [Feed Recovery](feed-recovery/README.md) | [Recover a gap in event order](https://engineeredbytop-g.github.io/feed-recovery/) | `make feed-web` |
-| [Integrated demonstration](docs/demo.md) | [Compare four recorded endings](https://engineeredbytop-g.github.io/#investigate) | `make demo` |
+| [Integrated demonstration](docs/demo.md) | [Compare four recorded endings](https://engineeredbytop-g.github.io/banking/#investigate) | `make demo` |
 
 For the website alone, run `python3 -m http.server 8139 --bind 127.0.0.1 --directory web` and open [localhost](http://127.0.0.1:8139/). Run `node --test web-checks.mjs` with Node 22 or newer to compare the model and published data with the native evidence.
 
