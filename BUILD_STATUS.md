@@ -4,9 +4,25 @@
 
 [Reproduction instructions](README.md) · [Milestone exercises](docs/milestones.md) · [Five-minute script](docs/demo.md) · [Local case studies](site/index.html) · [Engineering log](docs/engineering-log.md)
 
+## Public portfolio on GitHub Pages · 21 December 2026 UTC
+
+[Walk with Gowtham](https://engineeredbytop-g.github.io/) · [Register](https://engineeredbytop-g.github.io/register/) · [Change Lab](https://engineeredbytop-g.github.io/change-lab/) · [Feed Recovery](https://engineeredbytop-g.github.io/feed-recovery/) · [LinkedIn](https://www.linkedin.com/in/gowtham-gowdan22/)
+
+GitHub Pages serves [release 2f18023](https://github.com/EngineeredByTop-G/engineeredbytop-g.github.io/commit/2f18023) over HTTPS. Each project has a distinct address, title and illustration. All 37 public runtime and preview files matched the deployment checkout, allowing for text line endings. A fresh Chrome session opened the four entry points, checked the selected labs and preview images, then opened the guided tour and the investigation.
+
+After reloading LinkedIn, the profile showed the new cover, the portfolio website in Contact info, and four Featured links in the order above. All four outbound destinations were checked. LinkedIn displays static artwork. The linked portfolio supplies the interactive 3D scenes. No feed post was published.
+
+The [test results](pages-checks.txt) cover 17 viewport sizes from 320 × 568 to 1920 × 1080 for each of Chrome, Edge, Firefox and WebKit on Windows. The checks include the GitHub profile, compact and wide illustrations, animated frames, reduced motion and the live site. These are browser tests with emulated screen sizes. Physical phones and the LinkedIn mobile app were outside this run.
+
+Eight Node tests passed. The evidence verifier checked 77 manifests, 1,489 recorded files and 87 native inputs. Native experiments retain their original dates.
+
+The initial Chrome interaction run timed out at 18 seconds while waiting to click “Make the decisions”. With a 60-second action timeout, all assertions passed, including seven decision pairs, four endings, the three projects, touch navigation and the return to the top. The run reported no HTTP or page errors. A separate initial run used an incorrect Firefox executable path and an incompatible WebKit launcher. Repeating with the installed browser paths and compatible Playwright driver passed on both engines.
+
+To repeat from the public project repository, run `node --test web-checks.mjs` and `python verify-release.py`. With Chrome installed and Playwright Core 1.57.0 available, run `node browser-checks.cjs https://engineeredbytop-g.github.io/`. The four-browser layout check uses Playwright Core 1.66.1 and `node responsive-checks.cjs chrome edge firefox webkit`. Use the matching Playwright browser binaries or set the browser path variables described below.
+
 ## Responsive profile and portfolio · 21 December 2026 UTC
 
-[GitHub profile](https://github.com/EngineeredByTop-G) · [Live portfolio](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Browser checks](responsive-checks.cjs)
+[GitHub profile](https://github.com/EngineeredByTop-G) · [Live portfolio](https://engineeredbytop-g.github.io/) · [Browser checks](responsive-checks.cjs)
 
 The profile uses linked, looping WebP renders of the portfolio’s 3D character and particle formations. At widths up to 940 CSS pixels the images use a compact composition. Reduced-motion visitors get still images. The live portfolio handles pointer interaction and scroll-driven animation. Version 7 places the opening portrait above the introduction on tall tablets and gives the presenter and tour controls separate layout areas.
 
@@ -18,7 +34,7 @@ To repeat the layout checks from a fresh checkout, install `playwright-core@1.66
 
 ## Continuous particle transitions · 21 December 2026 UTC
 
-[Public version 6](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) keeps the presenter in the opening portrait and the guided tour. A separate, non-interactive background carries the particles across the rest of the page. The three projects use stacked rings, a rotating cube and braided streams. The incident and results use a knot and an orbital disk. Visitors can pause motion from the opening screen. Reduced motion starts with the background disabled.
+Public version 6 keeps the presenter in the opening portrait and the guided tour. A separate, non-interactive background carries the particles across the rest of the page. The three projects use stacked rings, a rotating cube and braided streams. The incident and results use a knot and an orbital disk. Visitors can pause motion from the opening screen. Reduced motion starts with the background disabled.
 
 To reproduce the visual check, scroll gradually from the portrait to Projects. Choose each project, continue to the incident, measurements and footer, then reverse direction. The stream should reform at each heading. The lab inputs must remain clickable throughout. Repeat with motion paused and with a touch viewport.
 
@@ -28,7 +44,7 @@ To reproduce the visual check, scroll gradually from the portrait to Projects. C
 
 ## Portrait and reading experience · 20 December 2026 UTC
 
-**PASS** for [public version 5](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/). The opening portrait responds to the pointer and keyboard focus, then settles when idle. Only the guided tour shows a full-body walk. The portrait scrolls away with the opening section. Independent visitors can read and operate the labs without a floating guide.
+**PASS** for public version 5. The opening portrait responds to the pointer and keyboard focus, then settles when idle. Only the guided tour shows a full-body walk. The portrait scrolls away with the opening section. Independent visitors can read and operate the labs without a floating guide.
 
 - The [browser checks](browser-checks.cjs) passed locally and on the public URL. Chrome verified left and right gaze, settling, pause, keyboard focus and leaving the tour during a walk. The canvas stayed inside the portrait area and cleared the projects, incident and evidence sections. A 390 × 844 emulated touch screen passed lab interaction and returns to the top with motion enabled and paused. [Public transcript](browser-checks.txt)
 - All three browser labs, seven decisions, four recorded outcomes, twelve benchmark settings, five viewport widths and the fallback passed. Chrome reported no page, console or HTTP errors.
@@ -36,7 +52,7 @@ To reproduce the visual check, scroll gradually from the portrait to Projects. C
 
 ## Walk With Gowtham · 20 December 2026 UTC
 
-[Take the guided tour](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Try the projects](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#projects) · [Make the decisions](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [See the measurements](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#evidence)
+[Take the guided tour](https://engineeredbytop-g.github.io/#watch) · [Try the projects](https://engineeredbytop-g.github.io/#projects) · [Make the decisions](https://engineeredbytop-g.github.io/#investigate) · [See the measurements](https://engineeredbytop-g.github.io/#evidence)
 
 The public browser model uses a rigged 3D presenter, a generated character texture and particle effects. The original personal photo and video references stay outside the published files. Voice is optional and uses the device’s speech synthesis. Written dialogue remains available. Reduced motion and a static fallback preserve both paths through the lab.
 
@@ -52,7 +68,7 @@ Follow the browser and data reproduction commands below. Repeat the network gate
 
 ## Earlier public 3D portfolio · 20 December 2026 UTC
 
-[Open the lab](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/) · [Play the incident](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#watch) · [Investigate](https://gowtham-banking-lab.quirkypeace32.chatgpt.site/#investigate) · [Public source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
+[Open the lab](https://engineeredbytop-g.github.io/) · [Play the incident](https://engineeredbytop-g.github.io/#watch) · [Investigate](https://engineeredbytop-g.github.io/#investigate) · [Public source](https://github.com/EngineeredByTop-G/bank-infrastructure-lab)
 
 **PASS** on the second published version, with no sign-in. The site models the decision rules locally in JavaScript. Its recorded success used the Linux routing fixture. The three failure recordings used simulated routing. Each branch displays its own verified route and commit timings. No visitor controls the underlying host.
 
@@ -63,7 +79,7 @@ Follow the browser and data reproduction commands below. Repeat the network gate
 | Layout and fallback | Tested widths of 320, 390, 768, 1024 and 1440 pixels. The mobile menu, direct project link and still-image fallback with active project controls worked. |
 | Public source export | Eight Node tests passed. The verification script checked 1,489 files against 77 run manifests and matched all 87 native source inputs to the recorded source digest. The previous native release results are below. |
 
-Reproduce from a fresh public repository checkout with Node 22.12 or later, Python 3.11 or later and Chrome. Run `node --test web-checks.mjs` and `python3 verify-release.py`. For the browser checks, install `npm install --no-save --ignore-scripts playwright-core@1.57.0`, then run `node browser-checks.cjs https://gowtham-banking-lab.quirkypeace32.chatgpt.site/`. For a local run, start `python3 -m http.server 8139 --bind 127.0.0.1 --directory web` and run `node browser-checks.cjs` from a second terminal. The public repository includes the browser transcript in `browser-checks.txt`.
+Reproduce from a fresh public repository checkout with Node 22.12 or later, Python 3.11 or later and Chrome. Run `node --test web-checks.mjs` and `python3 verify-release.py`. For the browser checks, install `npm install --no-save --ignore-scripts playwright-core@1.57.0`, then run `node browser-checks.cjs https://engineeredbytop-g.github.io/`. For a local run, start `python3 -m http.server 8139 --bind 127.0.0.1 --directory web` and run `node browser-checks.cjs` from a second terminal. The public repository includes the browser transcript in `browser-checks.txt`.
 
 ## Feed Recovery and integrated release · 20 December 2026 UTC
 

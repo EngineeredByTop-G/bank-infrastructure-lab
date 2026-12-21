@@ -1,0 +1,73 @@
+GitHub Pages deployment 2f18023 · 21 December 2026 UTC
+https://engineeredbytop-g.github.io/
+
+PASS 37 GitHub Pages assets match the deployment checkout, allowing text line endings
+PASS https://engineeredbytop-g.github.io/ Reconcile the books 3D 0
+PASS https://engineeredbytop-g.github.io/register/ Reconcile the books 3D 0
+PASS https://engineeredbytop-g.github.io/change-lab/ Test a route change 3D 0
+PASS https://engineeredbytop-g.github.io/feed-recovery/ Recover the stream 3D 0
+PASS watch Walk with Gowtham Voice off Watch Investigate Outcome Recovered
+PASS investigate Walk with Gowtham Voice off Watch Investigate Outcome Recovered
+Failures []
+
+GitHub profile and live portfolio · Playwright Core 1.66.1
+chrome small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+chrome wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS chrome 159.0.8154.107 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+chrome 159.0.8154.107 WebGL
+PASS chrome 17 sizes, hero, all three labs, tour and results
+edge small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+edge wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS edge 159.0.4402.72 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+edge 159.0.4402.72 WebGL
+PASS edge 17 sizes, hero, all three labs, tour and results
+webkit small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+webkit wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS webkit 27.2 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+webkit 27.2 WebGL
+PASS webkit 17 sizes, hero, all three labs, tour and results
+firefox small walk-small.webp=720 register-small.webp=720 change-lab-small.webp=720 feed-recovery-small.webp=720
+firefox wide walk.webp=1240 register.webp=1240 change-lab.webp=1240 feed-recovery.webp=1240
+PASS firefox 162.0 profile 17 widths, 4 linked images, animation, reduced-motion sources and project links
+firefox 162.0 WebGL
+PASS firefox 17 sizes, hero, all three labs, tour and results
+
+Chrome interactions · Playwright Core 1.57.0
+The first run timed out waiting for the investigation button at 18 seconds.
+Full rerun with 60 seconds per action
+PASS site, data and WebGL initialization
+PASS drag, reset camera and motion
+PASS guided tour, independent entry, jump to a lab and restored portrait
+PASS Register, 4 stages, amount and reset
+PASS Change Lab, 4 deferrals, failover, stall threshold and restoration
+PASS Feed Recovery, 7 scenarios, replay, duplicates and out-of-order buffering
+PASS 12 benchmark configurations and burst-loss comparison
+PASS results scene, outcome-specific review and evidence navigation
+PASS investigate mode, 7 wrong and 7 correct choices, all 4 recorded outcomes
+PASS widths 320, 390, 768, 1024 and 1440, mobile menu, player, accessible fallback, deep link
+PASS fallback captions, direct tour link, animated walk, presentation and return
+PASS left and right gaze, idle settling, pause and keyboard focus
+PASS animated backdrop, scroll transitions both ways, three interactive formations, incident, results, footer and input isolation
+PASS fixed portrait framing, unobstructed labs, incident and results, return to top and exit from tour
+PASS emulated touch navigation, lab action, active and paused scroll returns
+PASS no HTTP or page errors · https://engineeredbytop-g.github.io/
+
+Node and recorded evidence
+✔ Recorded case 0 ends with ELIGIBLE (7.3937ms)
+✔ Recorded case 1 ends with PENDING_SYNC (5.3827ms)
+✔ Recorded case 2 ends with HOLD_CONFLICT (3.1588ms)
+✔ Recorded case 3 ends with PENDING_SYNC (3.2058ms)
+✔ Register decisions match all four snapshots in the routed fixture (3.383ms)
+✔ Change Lab defers unsafe changes and rolls back on the third stall (0.3159ms)
+✔ Feed Recovery handles seven delivery conditions (0.7641ms)
+✔ All UDP trial rows and the burst-loss comparison are reproducible (6.1047ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201.934
+PASS 77 manifests, 1489 recorded files
+PASS 87 native inputs, 6d3708fbb6563a4c03773d8f7f6e07f20570284921d0c1ee75aa9169e3ac2188

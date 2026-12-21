@@ -87,7 +87,7 @@ async function checkProfile(engine){
  if(await imgs.count()!==4)console.log('article', (await article.innerHTML()).slice(0,900))
  assert.equal(await imgs.count(),4)
  const urls=await article.locator('a').evaluateAll(links=>links.map(a=>a.href))
- for(const part of ['','#watch','#investigate','#register','#change-lab','#feed-recovery','#evidence'])assert.ok(urls.includes(live+part),part)
+ for(const part of ['','#watch','#investigate','register/','change-lab/','feed-recovery/','#evidence'])assert.ok(urls.includes(live+part),part)
  for(const project of ['register','change-lab','feed-recovery'])assert.ok(urls.includes(github+'/bank-infrastructure-lab/tree/main/'+project),project)
  const loaded=async()=>{await imgs.evaluateAll(els=>{for(const e of els)e.loading='eager'})
  await p.waitForFunction(()=>[...document.querySelectorAll('article picture img')].every(i=>i.complete))
@@ -103,7 +103,7 @@ async function checkProfile(engine){
    for(const [i,[name,w,h,link]] of arr.entries()){
     assert.equal(w,width<=940?720:1240)
     assert.ok(h>0)
-    assert.equal(link,live+['','#register','#change-lab','#feed-recovery'][i])
+    assert.equal(link,live+['','register/','change-lab/','feed-recovery/'][i])
    }
    mode=group
   }

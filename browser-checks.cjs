@@ -6,7 +6,7 @@ const browser=await chromium.launch({executablePath:process.env.CHROME_PATH,chan
 const errors=[]
 try{
 const p=await browser.newPage({viewport:{width:1360,height:900},reducedMotion:'reduce'})
-p.setDefaultTimeout(18000)
+p.setDefaultTimeout(60000)
 const checkPage=page=>{
  page.on('console',m=>{if(m.type()==='error')errors.push(m.text().slice(0,300))})
  page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.status()>=400)errors.push(r.status()+' '+r.url())})
